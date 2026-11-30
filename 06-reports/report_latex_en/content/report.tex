@@ -226,7 +226,7 @@ Owner & Book & Total & HY-MT & Added & Present \\
 Trọng & Bổ di & 236 & 233 & 3 & 236 \\
  & Gia giảm & 229 & 224 & 5 & 229 \\
 Nam & Kinh trị & 168 & 162 & 6 & 168 \\
- & Y học & 274 & 270 & 4 & 274 \\
+ & Y học thuyết nghi & 274 & 270 & 4 & 274 \\
 Tôn & Hoạt thế & 190 & 186 & 4 & 190 \\
  & Thiên kim & 211 & 208 & 3 & 211 \\
  & Đậu trúng & 168 & 151 & 17 & 168 \\
@@ -241,6 +241,17 @@ Chương & Tân san & 233 & 231 & 2 & 233 \\
 The team translated the voted OCR text of nine books with HY-MT v2. Checkpoint resumes and shorter-segment retries where needed brought automated acceptance to \textbf{1,916 of 1,962 segments (97.7\%)}. The recorded translation sessions took about four to just over six hours per member's set of books on two Kaggle T4 GPUs, including reruns. The team filled the remaining \textbf{46 positions} through manual translation, editing or AI-assisted supplementation, using the OCR text and PDF scans for comparison. The review also checked two commentary passages in Bổ di against Su Shi's \emph{Former Ode on the Red Cliff}. All nine final exports contain text for every segment, with zero untranslated markers and zero detectable Han leakage.
 
 Rejected segments included passages with heavy OCR noise, Nôm text, catalog labels such as \emph{R.1963}, and stray Han characters. A targeted \href{https://github.com/buitrong06/Midterm-NLP/blob/main/05-results/report_checks.md}{text audit} flagged 110 lines containing prompt instructions or Vietnamese lead-ins across the nine exports. Two terminology spot checks in the graded Đan Khê reference-input export found \han{川芎} rendered as \emph{Xuyên khung} on page 20 and \han{潤腸丸} as \emph{Nhuận tràng hoàn} on page 21.
+
+\textbf{Trọng.} Both translations are complete, covering all 465 segments. The initial run successfully processed 441 segments in approximately 4 h 13 min. A subsequent run increased the total to 444 in 47 min, and a further repair pass using shorter segments raised it to 457 in approximately 1 h 12 min. The remaining eight segments were translated manually by comparing the OCR text with the scanned pages, with uncertain readings explicitly marked. Two passages from a commentary on the \emph{Former Ode on the Red Cliff} were also checked against Su Shi's original text.
+
+\textbf{Nam.} Both translations used the same HY-MT v2 configuration. Total notebook execution time was 3 h 55 min 34 s. Estimated processing times were 1 h 24 min for the initial pass of \emph{Kinh trị} and 2 h 26 min for \emph{Y học thuyết nghi}, including retries. The notebook total and the per-book estimates cover different scopes and are therefore not directly comparable. The initial run successfully processed 432 of 442 segments. The six remaining segments in \emph{Kinh trị} and four in \emph{Y học thuyết nghi} were subsequently completed. Both final translations contain all segments, with no residual Han characters detected. Issues identified during review included OCR noise, a Nôm passage and the catalogue identifier R.1963.
+
+\textbf{Tôn.} The main run successfully processed 545 of 569 segments. Processing time was 4 h 24 min 42 s, while total notebook execution time was 4 h 26 min 56 s. All 24 remaining segments were completed and checked against their corresponding OCR input and source identifiers, as documented in the \href{https://github.com/buitrong06/Midterm-NLP/blob/main/02-ocr/ton_ocr_logs/dich/doi_chieu_24_doan.jsonl}{segment comparison}. After line-ending normalization, the surrounding text matched the original translations. The completed files contain no untranslated-content markers or detectable Han characters.
+
+\textbf{Chương.} The initial run successfully processed 481 of 486 segments, and a subsequent run increased the total to 482. The remaining four segments were revised against the scanned pages, with each revision appearing exactly once in the final files. SHA-256 verification confirmed that the input matched the two texts in the selected source archive. Combined notebook execution time was 3 h 57 min 05 s. Estimated translation generation times, including retries, were 2 h 00 min 15 s for \emph{Tân san} and 1 h 47 min 09 s for \emph{Tĩnh Vân Trai}.
+
+The nine books have no official Vietnamese references in the grading set. Segment counts measure coverage. Some accepted text still repeats prompt instructions, including examples in both of Chương's books.
+\todo{Audit prompt echoes and add terminology examples paired with source text.}
 \endgroup
 
 \clearpage

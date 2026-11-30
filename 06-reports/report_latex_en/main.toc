@@ -1,0 +1,20 @@
+\contentsline {section}{\numberline {1}Workflow and design choices}{1}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Assigned books}{1}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}OCR and voting}{1}{subsection.1.2}%
+\contentsline {subsection}{\numberline {1.3}Translation and evaluation inputs}{2}{subsection.1.3}%
+\contentsline {section}{\numberline {2}OCR and voting results}{3}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Coverage and CER by book}{3}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Comparison on common pages}{4}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Manual checks and error examples}{5}{subsection.2.3}%
+\contentsline {section}{\numberline {3}Translation results}{6}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Controlled comparison on 20 Đan Khê pages}{6}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Graded book: 161-page evaluation}{6}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Full-book handoffs}{7}{subsection.3.3}%
+\contentsline {section}{\numberline {4}Experiments and improvements}{9}{section.4}%
+\contentsline {section}{\numberline {5}Discussion questions}{10}{section.5}%
+\contentsline {subsection}{\numberline {5.1}Which pages had the highest CER?}{10}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Did the output retain Han characters?}{11}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}How did OCR errors affect translation?}{11}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}What would we test with one more GPU week?}{11}{subsection.5.4}%
+\contentsline {section}{\numberline {6}Contributions and individual reflections}{12}{section.6}%
+\contentsline {section}{Sources and reproducibility}{12}{section*.2}%
