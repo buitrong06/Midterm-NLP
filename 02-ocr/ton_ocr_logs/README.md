@@ -9,11 +9,11 @@
 
 ## HunyuanOCR
 
-Mỗi dòng trong `ocr_raw/<sách>/hunyuan_shard0.jsonl` ứng với một trang, đánh số từ 0. Cộng trường `sec` theo sách. Để tính giây/trang, chia tổng cho số trang. Shard bàn giao ghép văn bản lưu trữ với thời gian của hai shard Kaggle theo sách và trang. Trang 116 của Thiên kim có văn bản lưu trữ khác bản gốc và có ghi chú riêng. [Phiên OCR gốc](https://www.kaggle.com/code/tonhuynhchi/ocr-chuong?scriptVersionId=368426172)
+Mỗi dòng trong `ocr_raw/<sách>/hunyuan_shard0.jsonl` ứng với một trang, đánh số từ 0. Cộng trường `sec` theo sách. Để tính giây/trang, chia tổng cho số trang. Shard bàn giao ghép văn bản lưu trữ với thời gian của hai shard Kaggle theo sách và trang. Trang 116 của Thiên kim có văn bản lưu trữ khác bản gốc và có ghi chú riêng. [Phiên OCR gốc](https://www.kaggle.com/code/tonhuynhchi/cv07-hunyuanocr-ba-sach?scriptVersionId=368426172)
 
 ## PaddleOCR-VL
 
-Hai GPU xử lý song song. Tổng thời gian cộng từ từng trang là 7.298,3 giây (2 giờ 01 phút 38,3 giây). Thời lượng phiên tính đến sự kiện cuối trong log là 4.272,814 giây, làm tròn thành **1 giờ 11 phút 13 giây**. Mốc này bao gồm khởi tạo, OCR và xuất notebook. Tệp `paddle_session_excerpt.jsonl` trích các mốc tiến độ và sự kiện ghi HTML cuối cùng. Trường `time` là giây kể từ đầu phiên. [Phiên PaddleOCR-VL gốc](https://www.kaggle.com/code/tonhuynhchi/paddleocr-vl?scriptVersionId=365896480)
+Hai GPU xử lý song song. Tổng thời gian cộng từ từng trang là 7.298,3 giây (2 giờ 01 phút 38,3 giây). Thời lượng phiên tính đến sự kiện cuối trong log là 4.272,814 giây, làm tròn thành **1 giờ 11 phút 13 giây**. Mốc này bao gồm khởi tạo, OCR và xuất notebook. Tệp `paddle_session_excerpt.jsonl` trích các mốc tiến độ và sự kiện ghi HTML cuối cùng. Trường `time` là giây kể từ đầu phiên. [Phiên PaddleOCR-VL gốc](https://www.kaggle.com/code/tonhuynhchi/cv07-paddleocr-vl-ba-sach?scriptVersionId=365896480)
 
 ## Dịch
 

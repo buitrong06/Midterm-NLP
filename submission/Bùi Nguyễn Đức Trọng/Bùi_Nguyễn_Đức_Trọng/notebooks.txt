@@ -16,8 +16,8 @@ Minh chứng OCR và CLC của hai sách: https://github.com/buitrong06/Midterm-
 
 OCR — Huỳnh Chí Tôn
 CLC: https://www.kaggle.com/code/tonhuynhchi/cv07-clc-ba-sach
-HunyuanOCR: https://www.kaggle.com/code/tonhuynhchi/ocr-chuong?scriptVersionId=368426172
-PaddleOCR-VL: https://www.kaggle.com/code/tonhuynhchi/paddleocr-vl?scriptVersionId=365896480
+HunyuanOCR: https://www.kaggle.com/code/tonhuynhchi/cv07-hunyuanocr-ba-sach?scriptVersionId=368426172
+PaddleOCR-VL: https://www.kaggle.com/code/tonhuynhchi/cv07-paddleocr-vl-ba-sach?scriptVersionId=365896480
 
 OCR và voting — Nguyễn Chánh Chương
 CLC: https://www.kaggle.com/code/nguyenthaoo/nlp-midterm-ocr-clc
