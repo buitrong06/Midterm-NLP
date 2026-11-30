@@ -54,7 +54,7 @@ The selected vote has text for 1,231 of 1,233 pages. Gia giảm pages 113 and 11
 \caption{Page coverage and CER for the assigned books.}
 \begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
 \toprule
-Book & Vote / PDF & Scored & Earlier CER & Selected CER \\
+Book & Vote / PDF & Scored & Replayed B0 CER & Selected CER \\
 \midrule
 Bổ di chân truyền y học nguyên lưu, vol. 7 & 88/88 & 73 & 44.75\% & 35.62\% \\
 Gia giảm thập tam phương & 112/114 & 112 & 10.12\% & 10.00\% \\
@@ -63,16 +63,16 @@ Kinh trị phụ nhân tiểu nhi chư chứng tổng lược & 85/85 & 84 & 29.
 Thiên kim bảo yếu & 211/211 & 211 & 1.06\% & 1.48\% \\
 Tân san phổ tế lương phương & 124/124 & 124 & 7.47\% & 8.33\% \\
 Tĩnh Vân Trai tập nghiệm phương & 123/123 & 123 & 21.39\% & 21.15\% \\
-Y học thuyết nghi & 139/139 & 138 & 7.13\% & 6.88\% \\
+Y học thuyết nghi & 139/139 & 138 & 7.10\% & 6.88\% \\
 Đan Khê tâm pháp & 163/163 & 162 & 0.29\% & 0.29\% \\
 Đậu trúng tạp chứng & 85/85 & 84 & 22.45\% & 22.91\% \\
 \midrule
-\textbf{Corpus} & \textbf{1,231/1,233} & \textbf{1,211} & \textbf{12.9521\%} & \textbf{12.2425\%} \\
+\textbf{Corpus} & \textbf{1,231/1,233} & \textbf{1,211} & \textbf{12.9502\%} & \textbf{12.2425\%} \\
 \bottomrule
 \end{tabularx}
 \end{table}
 
-Replaying the selected rule reproduced all 1,231 vote records, with 57,761 edits over 471,807 normalized reference characters. CER decreased 0.7077 percentage points from the reproduced B0 value of 12.9502\%. Thiên kim, Tân san and Đậu trúng worsened relative to the earlier handoff.
+Replaying the selected rule reproduced all 1,231 vote records, with 57,761 edits over 471,807 normalized reference characters. CER decreased 0.7077 percentage points from the reproduced B0 value of 12.9502\%. Thiên kim, Tân san and Đậu trúng worsened relative to replayed B0.
 
 \clearpage
 \subsection{Comparison on common pages}
@@ -103,7 +103,7 @@ B0 scored 12.79\% CER on the common set, with mean agreement of 73.86\%. Hunyuan
 
 \clearpage
 \subsection{Manual checks and error examples}
-The \href{https://github.com/buitrong06/Midterm-NLP/blob/main/05-results/kiem_tay.csv}{30-position audit} combines 24 earlier judgments, six per member, on pages where the archived vote text is unchanged, and six new scan checks on pages whose text differs from the archived vote. The selected vote differs on 114 pages relative to the archived handoff and on 101 relative to replayed B0. Y học thuyết nghi page 58 differs only relative to the archived handoff. The \href{https://github.com/buitrong06/Midterm-NLP/tree/main/02-ocr/outputs/kiem_tay_low_agreement}{audit folder} provides row-level provenance and full-page scans for the six new judgments.
+The \href{https://github.com/buitrong06/Midterm-NLP/blob/main/05-results/kiem_tay.csv}{30-position audit} combines 24 earlier judgments, six per member, and six new scan checks. The vote text is unchanged relative to replayed B0 on all 24 reused pages. Among the six new checks, five pages have changed vote text. Y học thuyết nghi page 58 has identical vote text. The \href{https://github.com/buitrong06/Midterm-NLP/tree/main/02-ocr/outputs/kiem_tay_low_agreement}{audit folder} provides row-level provenance and full-page scans for the six new judgments.
 
 The vote is correct at 8 positions, the reference at 7, both err at 12 and 3 are unclear. In this selected disagreement sample the reference is wrong or incomplete at 20 of 30 positions.
 
@@ -244,7 +244,7 @@ Pivot only & Export the pivot without character-level voting & 12.8804\% \\
 
 Reversing priority raised CER by 0.0289 percentage points. Dropping character voting raised it by 0.1128 points. On the held-out split, the selected rule lowered CER from 13.0936\% to 12.4311\%, with 1,751 fewer edits. Errors fell on 41 pages, were unchanged on 609 and rose on two. Bổ di accounted for 1,519 fewer edits. Tân san page 83 rose from 18 to 195 errors.
 
-The selected vote changes the text on 101 pages relative to replayed B0. Of the 88 changed pages with scores, 79 improve, 2 tie and 7 worsen. Relative to the archived handoff, 114 pages change. Of the 100 with scores, 87 improve, 4 tie and 9 worsen. The \href{https://github.com/buitrong06/Midterm-NLP/blob/main/02-ocr/outputs/kiem_tay_low_agreement/case_studies_b0_vs_low_agreement.md}{seven scan examples} use official edit counts after OpenCC t2s normalization. Relative to replayed B0, the edit changes are Bổ di p.~28 ($-117$), Hoạt thế p.~16 ($-152$), Kinh trị p.~9 ($-127$), Tĩnh Vân Trai p.~71 ($-21$), Đậu trúng p.~19 ($+301$), Tân san p.~83 ($+177$) and Hoạt thế p.~99 ($+40$).
+The selected vote changes the text on 101 pages relative to replayed B0. Of the 88 changed pages with scores, 79 improve, 2 tie and 7 worsen. The \href{https://github.com/buitrong06/Midterm-NLP/blob/main/02-ocr/outputs/kiem_tay_low_agreement/case_studies_b0_vs_low_agreement.md}{seven scan examples} use official edit counts after OpenCC t2s normalization. Relative to replayed B0, the edit changes are Bổ di p.~28 ($-117$), Hoạt thế p.~16 ($-152$), Kinh trị p.~9 ($-127$), Tĩnh Vân Trai p.~71 ($-21$), Đậu trúng p.~19 ($+301$), Tân san p.~83 ($+177$) and Hoạt thế p.~99 ($+40$).
 
 On the same 20 translation pages, HY-MT v2 improves reference-input corpus chrF++ by 31.40 points and the page mean by 29.27 points, while reducing Han leakage from 36.23\% to zero. OCR-input corpus chrF++ improves by 28.75 points. This comparison measures the combined change in model, prompt, glossary, segmentation and retry.
 

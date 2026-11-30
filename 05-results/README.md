@@ -4,7 +4,7 @@
 
 [Manifest](manifest.json) ghi nguồn từng tệp dịch và số shard theo sách. [Bảng đánh giá](danh_gia_161_trang.json) chứa điểm tổng hợp và theo trang.
 
-- **OCR:** 10 sách, 1.231/1.233 trang có voting. CER toàn tập của low-agreement là **12,2425%**.
+- **OCR:** 10 sách, 1.231/1.233 trang có voting. CER toàn tập giảm từ **12,9502%** ở B0 tái lập xuống **12,2425%** ở low-agreement. Có **101 trang đổi văn bản**. Trong 88 trang có điểm CER, **79 cải thiện, 2 hòa và 7 xấu đi**. [Bảng đối chiếu B0](../02-ocr/outputs/kiem_tay_low_agreement/doi_chieu_voting_theo_moc.csv)
 - **Dịch toàn cuốn:** 9 sách, 1.962/1.962 đoạn có văn bản (0 dấu `[chưa dịch]` sau khi rà soát bổ sung 10 đoạn còn thiếu của hai sách Nam).
 
 | Lượt Đan Khê | Trang | Đoạn đạt | chrF++ toàn tập | chrF++ TB trang | Ký tự Hán sót |

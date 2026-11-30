@@ -1,6 +1,6 @@
 # Bảy ví dụ đối chiếu voting
 
-Dùng cùng CER chuẩn hóa với báo cáo. Cột B0 lấy từ lượt B0 tái lập. Bảy trang này có cùng văn bản ở B0 tái lập và bản bàn giao cũ. Số lỗi lấy từ CSV của lượt chạy. Các ảnh cho phép đối chiếu cách đọc với bản scan.
+Dùng cùng CER chuẩn hóa với báo cáo. Cột B0 lấy từ lượt B0 tái lập. Số lỗi lấy từ CSV chấm với OpenCC t2s của từng lượt. Các ảnh cho phép đối chiếu cách đọc với bản scan.
 
 | Trang | Trục B0 → low-agreement | Lỗi B0 → low-agreement | Chênh lệch |
 | --- | --- | ---: | ---: |
