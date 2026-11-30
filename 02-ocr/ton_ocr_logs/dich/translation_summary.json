@@ -1,0 +1,54 @@
+{
+  "run_id": "95181357be1ad503",
+  "accepted": 545,
+  "books": [
+    {
+      "book": "Hoạt_thế_lương_phương",
+      "total": 190,
+      "accepted": 186,
+      "attempted": 190,
+      "remaining": 4,
+      "unattempted": 0,
+      "rejected": 4
+    },
+    {
+      "book": "Thiên_kim_bảo_yếu",
+      "total": 211,
+      "accepted": 208,
+      "attempted": 211,
+      "remaining": 3,
+      "unattempted": 0,
+      "rejected": 3
+    },
+    {
+      "book": "Đậu_trúng_tạp_chứng",
+      "total": 168,
+      "accepted": 151,
+      "attempted": 168,
+      "remaining": 17,
+      "unattempted": 0,
+      "rejected": 17
+    }
+  ],
+  "total": 569,
+  "attempted": 569,
+  "remaining": 24,
+  "unattempted": 0,
+  "rejected": 24,
+  "limit": null,
+  "incomplete_reasons": [
+    "rejected_outputs"
+  ],
+  "pipeline_version": "hymt1_5_cv07_final",
+  "model": "tencent/HY-MT1.5-7B",
+  "revision": "397085d46158ad0b437ffd74228499e8c2a35c76",
+  "worker_sha256": "85f70ce9f5cb543ce1d297e1678a5efe8ae6855bba0d4943c56f0851e7d446bf",
+  "benchmark": {
+    "total": 6,
+    "language_passed": 6,
+    "anchor_passed": 5,
+    "required_anchor_pass": 5,
+    "decision": "continue"
+  },
+  "status": "partial"
+}
