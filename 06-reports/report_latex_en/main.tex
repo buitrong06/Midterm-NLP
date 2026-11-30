@@ -14,10 +14,8 @@
 \setlist[itemize]{leftmargin=1.6em,itemsep=0.2em,topsep=0.3em}
 \renewcommand{\baselinestretch}{1.30}
 \setlength{\emergencystretch}{2em}
-\definecolor{pending}{HTML}{893B17}
 \definecolor{flowline}{HTML}{B8C5D3}
 \definecolor{flowfill}{HTML}{EFF4F8}
-\newcommand{\todo}[1]{\par\textcolor{pending}{\textbf{[TO COMPLETE]}}\enspace #1\par}
 \newcommand{\code}[1]{\texttt{#1}}
 \newcommand{\td}{\code{test\_dich}}
 \newcommand{\tc}{\code{test\_chuoi}}
@@ -42,7 +40,7 @@
 \setcounter{tocdepth}{1}
 \tableofcontents
 \begin{abstract}
-We combined three OCR engines to transcribe ten historical medical books and translate their Hán text into Vietnamese. The selected vote yielded text for 1,231 of 1,233 assigned pages and a corpus character error rate of 12.2425\%. On the 161 graded Đan Khê pages, the latest available chrF++ scores were 46.22 from reference Hán and 46.04 from voted OCR. The four team handoffs cover all nine books assigned for full-book translation. Their files contain text for 1,952 of 1,962 segments, including 36 filled after automated runs. Ten segments in Nam's two books and the repaired OCR-input evaluation are pending.
+We combined three OCR engines to transcribe ten historical medical books and translate their Hán text into Vietnamese. The selected vote yielded text for 1,231 of 1,233 pages and a corpus character error rate of 12.2425\%. On all 161 graded Đan Khê pages, the final corpus chrF++ scores were 46.22 from reference Hán and 46.12 from voted OCR, with zero detected Han leakage. The nine full-book translations contain all 1,962 segments, including 46 filled after model filtering.
 \end{abstract}
 \clearpage
 \pagenumbering{arabic}

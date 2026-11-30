@@ -14,6 +14,8 @@
 
 [CSV kiểm tay 30 vị trí](kiem_tay.csv) · [Nguồn nhãn, ảnh và kiểm chứng 5 trang CER](../02-ocr/outputs/kiem_tay_low_agreement/README.md)
 
+[Đối chiếu notebook chấm, rà prompt echo và quyền xem Kaggle](report_checks.md)
+
 ## Thư mục con
 
 - [dich](dich/README.md) — dich.
