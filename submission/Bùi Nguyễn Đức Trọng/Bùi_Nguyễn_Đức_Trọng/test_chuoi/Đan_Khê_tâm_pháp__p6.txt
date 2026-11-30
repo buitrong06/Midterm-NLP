@@ -1,0 +1,16 @@
+Tên các bài thuốc phải sử dụng những tên gọi riêng biệt bằng tiếng Việt đã được cung cấp ở trên, không được tổng quát hóa hay sửa đổi. Đừng đoán định hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể nhận diện được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. Chỉ cần cung cấp phần bản dịch mà thôi.
+
+Chúng tôi áp dụng một số bước sau để giải quyết vấn đề với những từ khó trong văn bản y học cổ:
+Bước 1: Chúng tôi sử dụng công nghệ AJAX để cập nhật dữ liệu ngay lập tức. Khi người dùng tải một bài viết y học cổ vào hệ thống, chương trình sẽ tìm kiếm những ký tự không nằm trong bộ mã Unicode hoặc Big5, sau đó truy cập vào cơ sở dữ liệu để tìm mã tương ứng. Sử dụng Java, chương trình sẽ tạo ra dữ liệu XML và truyền về giao diện AJAX của người dùng, hoặc thông qua JavaScript, để hiển thị những ký tự khó đó. Nhờ đó, người dùng không cần phải tải thêm “tệp cập nhật mã ký tự” để xem nội dung, và với tính năng của AJAX, chúng tôi có thể liên tục tải mới các bài viết và nhập chúng vào cơ sở dữ liệu một cách tự động để thực hiện việc tra cứu từ điển.
+
+Bước 2: bảng sau trình bày bảng phân bổ vị trí mã nội bộ cho bảng mã Big5:
+
+0x8140 0x8DFE (Khu vực tạo ký tự cho người dùng)
+0x8E40 0xA0FE (Khu vực tạo ký tự cho người dùng)
+0xA140 0xF9FE (Khu vực chứa bộ ký tự chính của bảng mã Big5)
+Các khoảng mã sau vẫn được giữ nguyên: 0xA3C0 ~ 0xA3FE, 0xC6A1 ~ 0xC8FE
+0xFA40 0xFEFE (Khu vực tạo ký tự cho người dùng)
+
+Các khoảng mã từ 0x8140 ~ 0x8DFE và 0x8E40 ~ 0xA0FE không cần phải được xử lý, bởi vì Java hoặc Win32 API không sử dụng đến các phần mã nội bộ trong những khu vực này. Nếu người dùng không tải xuống hoặc cài đặt “tệp font do Ủy ban Y học Trung y cung cấp”, một số ký tự có thể sẽ hiển thị dưới dạng chuỗi trắng. Khi sử dụng công cụ soạn thảo 16-Hex Editor để xem các ký tự này, người dùng sẽ nhận thấy rằng những chuỗi trắng này không phải do mã nội bộ 0xA140 gây ra, mà là bởi vì cả Unicode lẫn Big5 đều không chứa các ký tự tương ứng với mã nội bộ đó.
+
+Phần mềm “Trung Hoa Y Đại Tự” trên lục địa hiện là phần mềm thương mại về y học Trung Quốc lớn nhất trên thế giới. Cách thức xử lý của nó được mô tả như sau: Họ sử dụng bộ font riêng của mình, và các khối mã nội bộ được sử dụng nằm trong các khu vực 0x8140 ~ 0x8DFE và 0x8E40 ~ 0xA0FE của bộ font do người dùng tự tạo, do đó chúng trùng với các khối mã nội bộ của “Ủy ban Y Dược Trung Quốc”. Nếu muốn khiến phần mềm “Trung Hoa Y Đại Tự” tương thích với bộ font của “Ủy ban Y Dược Trung Quốc”, thì cần phải thực hiện công việc thủ công để so sánh các bảng dữ liệu tương ứng giữa hai bộ font này, và sử dụng phương pháp tra cứu để tìm ra sự tương thích cần thiết. Chỉ khi làm được điều này, phần mềm “Trung Hoa Y Đại Tự” mới có thể hoạt động được với bộ font của “Ủy ban Y Dược Trung Quốc”.

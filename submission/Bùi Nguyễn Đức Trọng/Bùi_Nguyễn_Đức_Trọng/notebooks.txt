@@ -1,0 +1,45 @@
+Nhóm CV07 — Lớp 24A01
+Nhóm trưởng: Bùi Nguyễn Đức Trọng
+MSSV nhóm trưởng: 24125021
+Bản kết quả được đóng gói: https://github.com/buitrong06/Midterm-NLP/commit/47f5588bc5034981ace22c6b894b85139757526f
+
+OCR — Bùi Nguyễn Đức Trọng
+CLC: https://www.kaggle.com/code/trongbui06/ocr-clc-3-han-viet-books
+HunyuanOCR: https://www.kaggle.com/code/trongbui06/ocr-hunyuan-3-han-viet-books
+PaddleOCR-VL: https://www.kaggle.com/code/trongbui06/ocr-paddle-3-han-viet-books
+Voting lượt ba sách: https://www.kaggle.com/code/trongbui06/ocr-voting-3-han-viet-books
+
+OCR — Phạm Hữu Nam
+HunyuanOCR: https://www.kaggle.com/code/ieltsmater/ocr-sach-yhct-nam
+PaddleOCR-VL: https://www.kaggle.com/code/ieltsmater/ocr-paddle-nam-sach
+Minh chứng OCR và CLC của hai sách: https://github.com/buitrong06/Midterm-NLP/tree/47f5588bc5034981ace22c6b894b85139757526f/02-ocr/nam_ocr_logs
+
+OCR — Huỳnh Chí Tôn
+CLC: https://www.kaggle.com/code/tonhuynhchi/cv07-clc-ba-sach
+HunyuanOCR: https://www.kaggle.com/code/tonhuynhchi/ocr-chuong?scriptVersionId=368426172
+PaddleOCR-VL: https://www.kaggle.com/code/tonhuynhchi/paddleocr-vl?scriptVersionId=365896480
+
+OCR và voting — Nguyễn Chánh Chương
+CLC: https://www.kaggle.com/code/nguyenthaoo/nlp-midterm-ocr-clc
+HunyuanOCR: https://www.kaggle.com/code/nguyenthaoo/nlp-midterm-ocr-hunyuan
+HunyuanOCR chạy bổ sung: https://www.kaggle.com/code/nguyenthaoo/nlp-midterm-ocr-last-six-hunyuan
+PaddleOCR-VL: https://www.kaggle.com/code/nguyenthaoo/nlp-midterm-ocr-paddle-vl
+Voting low-agreement: https://www.kaggle.com/code/chubeecode/cv07-low-agreement-voting
+
+Voting và kiểm tay — toàn nhóm
+Notebook và hướng dẫn tái lập voting low-agreement: https://github.com/buitrong06/Midterm-NLP/tree/47f5588bc5034981ace22c6b894b85139757526f/08-notebooks/final-run
+Kết quả vote dùng để nộp: https://github.com/buitrong06/Midterm-NLP/tree/47f5588bc5034981ace22c6b894b85139757526f/05-results/ocr_raw
+Ảnh minh chứng kiểm tay: https://github.com/buitrong06/Midterm-NLP/tree/47f5588bc5034981ace22c6b894b85139757526f/02-ocr/outputs/kiem_tay_low_agreement
+
+Dịch toàn cuốn — HY-MT v2
+Trọng, lượt sửa Bổ di và Gia giảm: https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-books-repair
+Nam, Kinh trị và Y học thuyết nghi: https://www.kaggle.com/code/amnpham/nam-dich-2-sach
+Tôn, Hoạt thế, Thiên kim và Đậu trúng: https://www.kaggle.com/code/tonhuynhchi/hy-mt-v2-d-ch-h-n-vi-t-n-p-b-i-cv07
+Chương, Tân san và Tĩnh Vân Trai, lượt chính: https://www.kaggle.com/code/chubeecode/cv07-low-agreement-hymt-chuong
+Chương, lượt nối: https://www.kaggle.com/code/nguyenthaoo/cv07-low-agreement-hymt-chuong-resume
+
+Đan Khê — đánh giá 161 trang
+Chuẩn bị đầu vào OCR: https://www.kaggle.com/code/trongbui06/prepare-test-chuoi-voting
+Test Dịch, lượt sửa: https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-final-test-dich-repair
+Test Chuỗi, lượt sửa: https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-final-test-chuoi-repair
+Notebook chấm và đối chiếu kết quả: https://github.com/buitrong06/Midterm-NLP/blob/47f5588bc5034981ace22c6b894b85139757526f/05-results/report_checks.md
