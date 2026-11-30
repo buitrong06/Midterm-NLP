@@ -1,6 +1,6 @@
 # Thời gian OCR theo sách
 
-Mỗi ô cộng trường sec của các trang có số đo trong [shard OCR gốc](../05-results/ocr_raw/README.md), làm tròn đến giây. Các GPU có thể chạy song song, nên tổng thời gian xử lý trang có thể dài hơn thời lượng phiên Kaggle.
+Mỗi ô cộng trường sec của các trang có số đo, làm tròn đến giây. Số liệu lấy từ [shard OCR](../05-results/ocr_raw/README.md) và [shard timing Hunyuan của Tôn](ton_ocr_logs/README.md). Các GPU có thể chạy song song, nên tổng thời gian xử lý trang có thể dài hơn thời lượng phiên Kaggle.
 
 | Thành viên | Sách | Trang PDF | HunyuanOCR | PaddleOCR-VL | API CLC |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -11,11 +11,11 @@ Mỗi ô cộng trường sec của các trang có số đo trong [shard OCR g�
 | Nguyễn Chánh Chương | Tĩnh Vân Trai tập nghiệm phương | 123 | 00:41:46 | 00:52:06 | 00:14:49 |
 | Phạm Hữu Nam | Kinh trị phụ nhân tiểu nhi chư chứng tổng lược | 85 | 00:36:49 | 00:36:12 | 00:07:44 |
 | Phạm Hữu Nam | Y học thuyết nghi | 139 | 00:50:17 | 00:48:39 | 00:11:33 |
-| Huỳnh Chí Tôn | Hoạt thế lương phương | 101 | — | 00:33:08 | 00:18:07 |
-| Huỳnh Chí Tôn | Thiên kim bảo yếu | 211 | — | 00:51:46 | 00:20:14 |
-| Huỳnh Chí Tôn | Đậu trúng tạp chứng | 85 | — | 00:36:45 | 00:11:50 |
+| Huỳnh Chí Tôn | Hoạt thế lương phương | 101 | 00:34:09 | 00:33:08 | 00:18:07 |
+| Huỳnh Chí Tôn | Thiên kim bảo yếu | 211 | 00:37:12 | 00:51:46 | 00:20:14 |
+| Huỳnh Chí Tôn | Đậu trúng tạp chứng | 85 | 00:37:05 | 00:36:45 | 00:11:50 |
 
-Dấu — chỉ ba sách của Tôn có văn bản Hunyuan nhưng shard bàn giao thiếu trường sec.
+Ba sách của Tôn có tổng **6.504,9 giây** Hunyuan trên 397 trang. Phiên PaddleOCR-VL trên hai GPU T4 mất **1 giờ 11 phút 13 giây** tính đến dòng xuất HTML cuối trong log. Tổng Paddle cộng theo trang là **7.298,3 giây**. [Log phiên và shard timing](ton_ocr_logs/README.md)
 
 Hai sách của Chương cũng chạy chung trong một phiên mỗi engine. Thời lượng theo log Kaggle:
 **00:42:55** cho Hunyuan, **00:56:49** cho Paddle-VL, **00:33:16** cho CLC, cộng **00:01:48** cho

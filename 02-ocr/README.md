@@ -14,6 +14,7 @@ Xem [bảng thời gian OCR theo sách](OCR_TIMINGS.md) để tra số đo của
 - [ocr_phase_result](ocr_phase_result/README.md) — ocr phase result.
 - [ocr_task](ocr_task/README.md) — ocr task.
 - [outputs](outputs/README.md) — outputs.
+- [ton_ocr_logs](ton_ocr_logs/README.md) — Timing Hunyuan và Paddle cho ba sách của Tôn, kèm đối chiếu 24 đoạn dịch bổ sung.
 
 ## Tệp trong thư mục
 
