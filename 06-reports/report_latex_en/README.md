@@ -17,6 +17,8 @@ Offline evidence:
   records, full score tables, extraction helper and length-ratio CSV.
 - `evidence/ocr_translation/README.txt`: Đan Khê page 42 scan/crop, paired input
   chunks and unmodified translations documenting the 30-to-39 quantity error.
+- `evidence/terminology_presence.csv`: exact source and case-insensitive output
+  matches by page for the ten Đan Khê terms in the reference-input evaluation.
 - `REVIEW_FIXES.txt`: the eight review points and their resolutions.
 
 ## Thư mục con

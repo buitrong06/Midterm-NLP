@@ -1,12 +1,12 @@
 {
   "pdf": {
     "name_in_zip": "bao_cao.pdf",
-    "sha256": "c07fc195bc7fe3f6a96aa38cda291f21a2eb871b6dec2d6a211e64b9037ca582",
+    "sha256": "3498c2f954714aa5ad9e6c2baab6ecf3104574db1fc87a73e90ef1645d76dc89",
     "pages": 20
   },
   "files": {
     "content/README.md": "8266934d3ef9566b8ee98bc5d3b804adb802fc76fd9c8502129b55649c4c01f1",
-    "content/report.tex": "7c5c20c0b6b8a46002302676facd79698eae1a1a4f03dd115f9a7a20ed862ca5",
+    "content/report.tex": "b93642165c1bd178aff7bfb9b96403bb0e05e8b103b65c9f01717b99c809ddec",
     "content/title.tex": "bf3cbbbdedb476c51fdeb1df859fec68525e46e9c13691d6a798589b51c0f49f",
     "evidence/05-results/report_checks.md": "5757bd0c9f62272ebb24e36f714c31e245714935937d88331ade06fae50f6a0f",
     "evidence/engine_profile/manual_audit_30.csv": "6773aace243c74eb00e58596538e09d38b0baa1b3b69ca6016af544129cdcf8d",
@@ -57,10 +57,11 @@
     "img/manual-vote-right.png": "d605da8a35905057d2ec3fbe34903fe80c02a5cc407c4a5f412691d8940bc604",
     "img/README.md": "1b13475f8390ae0cbb573728f0cd791a60664ff17f0066caf126b2c23cccad93",
     "img/top5-cer.jpg": "f11a5b66a04d1274e0b9a197deb7d45456ba283e7755f3dfb3d47d023248657d",
-    "main.tex": "5c6af8e6c417a145503d4d28e1865ea326ac23ae497dbbdb0a5747a32fe5ca9a",
-    "README.md": "8f920612dd13de17c939fc9e18d7d1e1b083e7986645bcbab9678f84aec855b5",
+    "main.tex": "62788978fc81252676be8220466829d0874f2f105ac09f373bf1f5ffb7ae03c1",
+    "README.md": "89dc9c49111fb05d1b77f0f858b15f3ecfb4a7a0a797a1d898f55e9daba18695",
     "report_v0.2.md": "9ad03e5c0187c4b99ce99925657db4da18f9a255bfca174cf60df73ab1e94459",
-    "REVIEW_FIXES.txt": "8849e9d98e57bf59185188cb612ac6a06e928e00cf67a1bf1e555a14a2af5c93"
+    "REVIEW_FIXES.txt": "8849e9d98e57bf59185188cb612ac6a06e928e00cf67a1bf1e555a14a2af5c93",
+    "evidence/terminology_presence.csv": "c85da20e8722addcf67582e0c48767bdccce9d55ed9ce967191eea7e8e302e51"
   },
   "build": "XeLaTeX; clean build; no undefined references, overfull boxes, or missing glyphs",
   "font_requirement": "SimSun or Noto Serif CJK TC/SC; the previous partial Prism font is not used"

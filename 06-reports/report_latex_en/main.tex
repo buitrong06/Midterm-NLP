@@ -5,10 +5,6 @@
 \usepackage{fontspec}
 \setmainfont{Latin Modern Roman}
 % SimSun trên Windows/Overleaf; Noto Serif CJK khi build trên Linux.
-% Trên máy không có SimSun, phép thử dưới đây làm kpathsea in một khối lỗi METAFONT
-% ("I can't find file `SimSun'" / "Emergency stop") vào log. Vô hại: XeLaTeX vẫn
-% dùng nhánh dự phòng và build xong. Chữ Hán trong báo cáo vượt ra ngoài bộ 40 ký tự
-% của fonts/CV07HanSerif-Regular.otf, nên đừng đổi sang font subset đó.
 \IfFontExistsTF{SimSun}{\newfontfamily\hanfont{SimSun}}{%
   \IfFontExistsTF{Noto Serif CJK TC}{\newfontfamily\hanfont{Noto Serif CJK TC}}{%
     \newfontfamily\hanfont{Noto Serif CJK SC}}}
