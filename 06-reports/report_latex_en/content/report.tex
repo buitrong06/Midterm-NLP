@@ -270,7 +270,7 @@ Chương & Tân san & 233 & 231 & 2 & 233 \\
 \end{tabularx}
 \end{table}
 
-The team translated the voted OCR text of nine books with HY-MT v2. Checkpoint resumes and shorter-segment retries where needed brought automated acceptance to \textbf{1,916 of 1,962 segments (97.7\%)}. The recorded translation sessions took about four to just over six hours per member's set of books on two Kaggle T4 GPUs, including reruns. The team filled the remaining \textbf{46 positions} through manual translation, editing or AI-assisted supplementation, using the OCR text and PDF scans for comparison. The review also checked two commentary passages in Bổ di against Su Shi's \emph{Former Ode on the Red Cliff}. All nine final exports contain text for every segment, with zero untranslated markers and zero detectable Han leakage.
+The team translated the voted OCR text of nine books with HY-MT v2. Checkpoint resumes and shorter-segment retries where needed brought automated acceptance to \textbf{1,916 of 1,962 segments (97.7\%)}. The recorded translation sessions took about four to just over six hours per member's set of books on two Kaggle T4 GPUs, including reruns. The team filled the remaining \textbf{46 positions} through manual translation, editing or AI-assisted supplementation, using the OCR text and PDF scans for comparison. The review also checked two commentary passages in Bổ di against Su Shi's \href{https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=882}{\emph{Former Ode on the Red Cliff}}. All nine final exports contain text for every segment, with zero untranslated markers and zero detectable Han leakage.
 
 Rejected segments included passages with heavy OCR noise, Nôm text, catalog labels such as \emph{R.1963}, and stray Han characters. A targeted \href{https://github.com/buitrong06/Midterm-NLP/blob/main/05-results/report_checks.md}{text audit} flagged 110 lines containing prompt instructions or Vietnamese lead-ins across the nine exports. Two terminology spot checks in the graded Đan Khê reference-input export found \han{川芎} rendered as \emph{Xuyên khung} on page 20 and \han{潤腸丸} as \emph{Nhuận tràng hoàn} on page 21.
 \endgroup
@@ -392,9 +392,12 @@ We would compare each variant with the current \emph{low-agreement} output on he
 
 \textbf{Nguyễn Chánh Chương.} Chương ran the whole pipeline for his two assigned books, Tân san and Tĩnh Vân: OCR on all three engines, voting, and translation from the selected vote, with 482 of 486 segments accepted by the model and the remaining four post-edited against the scan. He also contributed the \href{https://www.kaggle.com/code/nguyenthaoo/nlp-midterm-step2-v1}{translation-stage notebook} the team's HY-MT runs are built on. His check on Tĩnh Vân page 36, where the rule re-pivoted to a Hunyuan output covering 31 characters of a 254-character spread, is what Section~\ref{sec:truncation} generalises to the corpus.
 
+\clearpage
 \section*{Sources and reproducibility}
 \addcontentsline{toc}{section}{Sources and reproducibility}
-\textbf{Repository and reproducibility data.} The public project repository is \url{https://github.com/buitrong06/Midterm-NLP}.
+
+\textbf{Repository and reproducibility data.}
+The public project repository is \url{https://github.com/buitrong06/Midterm-NLP}.
 \begin{itemize}[nosep]
 \item \href{https://github.com/buitrong06/Midterm-NLP/blob/main/05-results/README.md}{\code{05-results}} provides the final OCR and translation exports, evaluation scores and cross-checks.
 \item \href{https://github.com/buitrong06/Midterm-NLP/blob/main/02-ocr/README.md}{\code{02-ocr}} indexes manual-check scans and evidence, OCR logs and per-book timings.
@@ -402,17 +405,18 @@ We would compare each variant with the current \emph{low-agreement} output on he
 \item \href{https://github.com/buitrong06/Midterm-NLP/tree/main/04-experiments/evidence/truncation_guard}{\code{04-experiments/evidence/truncation\_guard}} provides the per-page length ratios and the script behind Section~\ref{sec:truncation}.
 \end{itemize}
 
-\textbf{Models, API and evaluation tools.} OCR uses \href{https://huggingface.co/tencent/HunyuanOCR}{\code{tencent/HunyuanOCR}}, \href{https://paddlepaddle.github.io/PaddleX/3.7/en/pipeline_usage/tutorials/ocr_pipelines/PaddleOCR-VL.html}{PaddleOCR-VL} (the repo's OCR notebook selects pipeline v1.6), and the CLC Lab API. HY-MT v2 pins \href{https://huggingface.co/tencent/HY-MT1.5-7B/tree/397085d46158ad0b437ffd74228499e8c2a35c76}{\code{tencent/HY-MT1.5-7B}} to revision \code{397085d46158}. The course notebook \href{https://github.com/buitrong06/Midterm-NLP/blob/main/08-notebooks/final-run/notebooks/4_danh_gia.ipynb}{\code{4\_danh\_gia.ipynb}} uses \href{https://github.com/BYVoid/OpenCC}{OpenCC} t2s for OCR scoring and \href{https://github.com/mjpost/sacrebleu}{SacreBLEU} chrF++ (\code{word\_order=2}) for translation scoring.
+\textbf{Models, API and evaluation tools.}
+OCR uses \href{https://huggingface.co/tencent/HunyuanOCR}{\code{tencent/HunyuanOCR}}, \href{https://paddlepaddle.github.io/PaddleX/3.7/en/pipeline_usage/tutorials/ocr_pipelines/PaddleOCR-VL.html}{PaddleOCR-VL} (the repo's OCR notebook selects pipeline v1.6), and the CLC Lab API. HY-MT v2 pins \href{https://huggingface.co/tencent/HY-MT1.5-7B/tree/397085d46158ad0b437ffd74228499e8c2a35c76}{\code{tencent/HY-MT1.5-7B}} to revision \code{397085d46158}. The course notebook \href{https://github.com/buitrong06/Midterm-NLP/blob/main/08-notebooks/final-run/notebooks/4_danh_gia.ipynb}{\code{4\_danh\_gia.ipynb}} uses \href{https://github.com/BYVoid/OpenCC}{OpenCC} \code{t2s} for OCR scoring and \href{https://github.com/mjpost/sacrebleu}{SacreBLEU} chrF++ (\code{word\_order=2}) for translation scoring.
 
 \textbf{Kaggle notebooks by pipeline stage.}
 \begin{itemize}[nosep]
-\item OCR --- \href{https://www.kaggle.com/code/trongbui06/ocr-hunyuan-3-han-viet-books}{HunyuanOCR}, \href{https://www.kaggle.com/code/trongbui06/ocr-paddle-3-han-viet-books}{PaddleOCR-VL}, \href{https://www.kaggle.com/code/trongbui06/ocr-clc-3-han-viet-books}{CLC Lab API}.
-\item Voting --- \href{https://www.kaggle.com/code/trongbui06/ocr-voting-3-han-viet-books}{three-book voting run}, \href{https://www.kaggle.com/code/chubeecode/cv07-low-agreement-voting}{low-agreement voting}.
-\item Full-book translation --- \href{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-books-repair}{Bổ di and Gia giảm}, \href{https://www.kaggle.com/code/amnpham/nam-dich-2-sach}{Kinh trị and Y học}, \href{https://www.kaggle.com/code/tonhuynhchi/hy-mt-v2-d-ch-h-n-vi-t-n-p-b-i-cv07}{Hoạt thế, Thiên kim and Đậu trúng}, \href{https://www.kaggle.com/code/chubeecode/cv07-low-agreement-hymt-chuong}{Tân san and Tĩnh Vân} (\href{https://www.kaggle.com/code/nguyenthaoo/cv07-low-agreement-hymt-chuong-resume}{checkpoint resume}).
-\item 161-page evaluation --- \href{https://www.kaggle.com/code/trongbui06/prepare-test-chuoi-voting}{OCR input preparation}, \href{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-final-test-dich-repair}{reference-input translation}, \href{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-final-test-chuoi-repair}{OCR-input translation}. Score both runs with \code{4\_danh\_gia.ipynb}.
+\item \emph{OCR} --- \href{https://www.kaggle.com/code/trongbui06/ocr-hunyuan-3-han-viet-books}{HunyuanOCR}, \href{https://www.kaggle.com/code/trongbui06/ocr-paddle-3-han-viet-books}{PaddleOCR-VL}, \href{https://www.kaggle.com/code/trongbui06/ocr-clc-3-han-viet-books}{CLC Lab API}.
+\item \emph{Voting} --- \href{https://www.kaggle.com/code/trongbui06/ocr-voting-3-han-viet-books}{three-book voting run}, \href{https://www.kaggle.com/code/chubeecode/cv07-low-agreement-voting}{low-agreement voting}.
+\item \emph{Full-book translation} --- \href{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-books-repair}{Bổ di and Gia giảm}, \href{https://www.kaggle.com/code/amnpham/nam-dich-2-sach}{Kinh trị and Y học}, \href{https://www.kaggle.com/code/tonhuynhchi/hy-mt-v2-d-ch-h-n-vi-t-n-p-b-i-cv07}{Hoạt thế, Thiên kim and Đậu trúng}, \href{https://www.kaggle.com/code/chubeecode/cv07-low-agreement-hymt-chuong}{Tân san and Tĩnh Vân} (\href{https://www.kaggle.com/code/nguyenthaoo/cv07-low-agreement-hymt-chuong-resume}{checkpoint resume}).
+\item \emph{161-page evaluation} --- \href{https://www.kaggle.com/code/trongbui06/prepare-test-chuoi-voting}{OCR input preparation}, \href{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-final-test-dich-repair}{reference-input translation}, \href{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-final-test-chuoi-repair}{OCR-input translation}. Score both runs with \code{4\_danh\_gia.ipynb}.
 \end{itemize}
-
 The \href{https://github.com/buitrong06/Midterm-NLP/tree/main/submission}{submission ZIP} includes the full notebook URL list in \code{notebooks.txt}, alongside the OCR and translation exports, both evaluation sets, the manual-check CSV and the report PDF (\code{bao\_cao.pdf}).
 
-\textbf{Course materials.} \href{https://github.com/buitrong06/Midterm-NLP/blob/main/08-notebooks/final-run/huong_dan/HUONG_DAN_NOP_BAI.md}{Midterm project submission instructions} and the \href{https://github.com/buitrong06/Midterm-NLP/blob/main/08-notebooks/final-run/huong_dan/HUONG_DAN_BO_SUNG.md}{18 November supplement}.
+\textbf{Course materials.}
+\href{https://github.com/buitrong06/Midterm-NLP/blob/main/08-notebooks/final-run/huong_dan/HUONG_DAN_NOP_BAI.md}{Midterm project submission instructions} and the \href{https://github.com/buitrong06/Midterm-NLP/blob/main/08-notebooks/final-run/huong_dan/HUONG_DAN_BO_SUNG.md}{18 November supplement}.
 \endgroup
