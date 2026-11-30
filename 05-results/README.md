@@ -28,3 +28,6 @@
 
 - [danh_gia_161_trang.json](danh_gia_161_trang.json)
 - [manifest.json](manifest.json)
+- [kiem_tay.csv](kiem_tay.csv)
+- [prompt_echo_audit.csv](prompt_echo_audit.csv)
+- [report_checks.md](report_checks.md)
