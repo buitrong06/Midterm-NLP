@@ -1,0 +1,18 @@
+Review corrections (30 November 2026)
+1. Dense Bo di p38 is separated from four cover/title pages. Unsupported reference
+   text is attributed to Gia giam p114 and Tinh Van p123, not to dense Bo di p38.
+2. Figure 1(b) is identified as Tinh Van p70, 青 -> 黄; small-note examples use their
+   own page identifiers and the audit scan folder.
+3. The selected 30-position disagreement audit establishes reference errors but
+   cannot estimate their contribution to the corpus CER gap. Real text loss is acknowledged.
+4. Paddle's vague stability claim is replaced by page36 coverage evidence and
+   the page55 character substitution. Coverage is distinguished from accuracy.
+5. The paired Dan Khe page42 trace shows scan/reference 三十丸 -> OCR 三十九,
+   test_dich 30 pills -> test_chuoi 39 pills. Actual input chunks and full outputs are bundled.
+   Sampling and segmentation remain limitations. Hoat the p1 is not attributed to OCR.
+6. The truncation calculation was rerun. Offline inputs, helper, original and
+   path-adapted scripts, and all 88 ratios are bundled. Eight blocked pages save 1112 edits;
+   estimated CER 12.0068%. This threshold remains retrospective and unvalidated on new data.
+7. Score both runs now links explicitly to 08-notebooks/final-run/notebooks/4_danh_gia.ipynb.
+8. All three report ZIPs contain bao_cao.pdf with exactly the same SHA-256 and page
+   count as CV07_Midterm_Report_EN.pdf. Source and evidence are included alongside it.

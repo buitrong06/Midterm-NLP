@@ -13,7 +13,7 @@
   \IfFontExistsTF{Noto Serif CJK TC}{\newfontfamily\hanfont{Noto Serif CJK TC}}{%
     \newfontfamily\hanfont{Noto Serif CJK SC}}}
 \newcommand{\han}[1]{{\hanfont #1}}
-\usepackage{amsmath,graphicx,xcolor,booktabs,tabularx,array,enumitem,tocloft}
+\usepackage{amsmath,graphicx,xcolor,booktabs,tabularx,longtable,array,enumitem,tocloft}
 \renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
 \setlength{\cftbeforesecskip}{0.55em}
 \setlength{\cftbeforesubsecskip}{0.2em}
@@ -31,6 +31,7 @@
 \newcommand{\tc}{\code{test\_chuoi}}
 \newcommand{\flowbox}[1]{\fcolorbox{flowline}{flowfill}{\parbox[c][13mm][c]{.15\linewidth}{\centering\small #1}}}
 \newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
 \newcommand{\tabletext}{\small\linespread{1.1}\selectfont\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.13}}
 \newcommand{\coursename}{Introduction to Natural Language Processing}
 \newcommand{\reportname}{Midterm Project Report}

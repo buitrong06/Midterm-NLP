@@ -132,11 +132,11 @@ The replayed voting baseline scored 12.79\% CER on the common set, with mean agr
 \subsubsection*{Where voting helps, and where it does not}
 Voting beats CLC and Paddle on all ten books: 6.78 points below Paddle and 12.42 points below CLC on the corpus. Against Hunyuan it wins on one book only, Đan Khê, at 0.29\% versus 0.31\%, which is also the book with the highest agreement at 95.67\%. On the other nine books the vote trails Hunyuan by between 0.04 points on Thiên kim and 1.04 points on Tân san, and by 0.48 points on the corpus.
 
-The ordering follows from how the reference was built. HunyuanOCR produced it, so a character where Hunyuan differs from the other two engines is scored as a vote error even when the vote matches the scan. The 30-position audit measures that bias directly: the reference is wrong or incomplete at 20 of the 30 audited positions. The two tables therefore say something narrower than their numbers suggest. Voting reliably removes the weaker engines' errors, while the residual gap to Hunyuan is in large part an artefact of the reference rather than lost text. Agreement marks where that reading is safe. On the three books above 82\% agreement, Đan Khê, Thiên kim and Y học, the vote is within 0.41 points of Hunyuan. On Bổ di at 25.72\% agreement the two differ by 0.78 points and both exceed 33\% CER, so on that book neither number describes the text well.
+HunyuanOCR generated the reference, creating a risk that CER favors its own readings. The reference is wrong or incomplete at 20 of the 30 manually audited positions, confirming that reference errors occur. These positions were selected from disagreements, however, rather than sampled randomly from the corpus. The audit therefore cannot quantify how much of the corpus CER gap to Hunyuan is explained by reference bias. Real text loss also occurs, as the truncated-column cases in Section~\ref{sec:truncation} show. On the three books above 82\% agreement, Đan Khê, Thiên kim and Y học, the vote is within 0.41 points of Hunyuan; this association does not establish scan fidelity. On Bổ di at 25.72\% agreement the two differ by 0.78 points and both exceed 33\% CER, requiring scan checks of both outputs.
 
 \clearpage
 \subsection{Engine strengths and weaknesses}
-Table~\ref{tab:engine-profile} summarises each engine on the 1,194 common pages. Every failure mode below is taken from a row of the 30-position audit in Section~\ref{sec:manual-checks}, so each one can be checked against the scan in the \href{https://github.com/buitrong06/Midterm-NLP/tree/main/02-ocr/outputs/kiem_tay_low_agreement}{audit folder}; each is named with the PDF page where it is visible.
+Table~\ref{tab:engine-profile} summarises each engine on the 1,194 common pages. The examples below identify the PDF page and observed character or coverage difference. Evidence comes from the 30-position audit in Section~\ref{sec:manual-checks} and the truncation analysis in Section~\ref{sec:truncation}; the \href{https://github.com/buitrong06/Midterm-NLP/tree/main/02-ocr/outputs/kiem_tay_low_agreement}{audit folder} contains the scan judgments.
 
 \begin{table}[!ht]
 \centering\tabletext
@@ -147,7 +147,7 @@ Table~\ref{tab:engine-profile} summarises each engine on the 1,194 common pages.
 Engine & Corpus CER & Strength & Weakness \\
 \midrule
 HunyuanOCR & 11.60\% & Lowest of the three engines on every book. & Truncates on two-page spreads; it also produced the reference, so its score is optimistically biased. \\
-PaddleOCR-VL & 18.86\% & Stable: no book departs from its own range. & Consistently behind Hunyuan on all ten books. \\
+PaddleOCR-VL & 18.86\% & Retains the left-page \han{嘔吐門} block on Tĩnh Vân p.~36 that Hunyuan omits (254 vs. 31 extracted characters). & Character substitutions remain: on Tĩnh Vân p.~55 it reads \han{向} for \han{而}, reinforcing CLC's wrong majority. \\
 CLC Lab API & 24.50\% & Keeps variant glyph forms as drawn. & Widest spread: 2.95\% on Thiên kim against 88.11\% on Bổ di. \\
 \bottomrule
 \end{tabularx}
@@ -155,11 +155,13 @@ CLC Lab API & 24.50\% & Keeps variant glyph forms as drawn. & Widest spread: 2.9
 
 \textbf{Hunyuan truncation.} On Tĩnh Vân page 36 the Hunyuan output covers only the right half of a two-page spread: 31 characters against 254 for the baseline pivot. Tân san pages 83 and 104 show the same shape at 190/404 and 183/427 characters. Section~\ref{sec:truncation} measures this failure across the corpus.
 
+\textbf{Paddle coverage.} On Tĩnh Vân page 36, Paddle retains the left block but reads \han{有物無聲謂之止} for the scan's \han{有物無聲謂之吐}. Broader coverage does not imply correct characters. The 254/31 lengths use the same line extraction as the truncation audit.
+
 \textbf{CLC keeps variant forms.} On Tân san page 109 CLC reproduces the variant graph drawn for \han{緊} in \han{縛緊片刻}, where the vote reads \han{縶}. The same property makes CLC noisy on damaged pages, which is why it loses on Bổ di.
 
 \textbf{Two engines agreeing on the same error.} Character voting cannot recover a character that two engines misread the same way, and which two they are decides the outcome. On Tĩnh Vân page 55 CLC and Paddle both read \han{向} while Hunyuan and the scan read \han{而} in \han{屈弱而拳體}, so the vote keeps the wrong \han{向}. On Tĩnh Vân page 70 the error runs the other way: Hunyuan and Paddle both read \han{黄} where the scan and the reference read \han{青}, and the vote follows the majority into the error. Majority voting over three engines has no defence against a two-to-one majority that is wrong.
 
-\textbf{Small annotations beside the main column.} Interlinear notes are where all three engines fail together. On Đậu trúng page 24 two small boxed characters, \han{又方}, sit sideways before \han{家傳}, and both the vote and the reference collapse them into a single character. On Y học page 58 a small note in the right column reads \han{能勝濕}; the vote reads \han{能腾温} and the reference reads \han{肚膊濕}, so both are wrong by two characters. Figure~\ref{fig:manual-crops}(b) shows one of these cases on the scan.
+\textbf{Small annotations beside the main column.} On Đậu trúng page 24 the boxed \han{又方} sits sideways before \han{家傳}; vote and reference collapse it into one character. On Y học page 58 a note reads \han{能勝濕}, against vote \han{能腾温} and reference \han{肚膊濕}: both miss two characters. Its scan is in the audit folder. Figure~\ref{fig:manual-crops}(b) illustrates a different error, \han{青}/\han{黄} on Tĩnh Vân page 70.
 
 \clearpage
 \subsection{Manual checks and error examples}\label{sec:manual-checks}
@@ -209,16 +211,17 @@ Agreement between the three engines predicts difficulty almost by itself. Đan K
 
 The cleanest controlled pair is Chương's two books, run by the same person with the same configuration and the same render parameters. Tân san is printed in even columns, reaches 81.25\% agreement and 8.33\% CER. Tĩnh Vân Trai is written by hand in connected strokes, with small interlinear notes and red marks crossing the main column, and falls to 58.16\% agreement and 21.15\% CER. Script style, not book length, drives the difference: Tĩnh Vân is the shorter of the two by one page.
 
-Sorting the failures by what the scan shows gives four classes, in rough order of how much CER they cost:
+Sorting the failures by what the scan shows gives five overlapping classes. Their corpus-wide frequencies have not been estimated:
 
 \begin{itemize}
-\item \textbf{Pages with no running text.} Covers, title leaves and colour charts. All five pages in Table~\ref{tab:worst-cer}, discussed in Section~\ref{sec:worst-cer}, are of this kind, and three of them are scored against a reference that itself invented text. Cheap to detect and worth excluding before scoring.
-\item \textbf{Truncated engine output.} One source stops early and the vote loses a column block. Section~\ref{sec:truncation} measures it: the single largest avoidable loss we found, at 1,112 edits.
+\item \textbf{Covers and title leaves with little or no running text.} Four pages in Table~\ref{tab:worst-cer} belong here: Gia giảm 114, Kinh trị 83, Tĩnh Vân 123 and Hoạt thế 100. The reference contains unsupported text on the blank covers Gia giảm 114 and Tĩnh Vân 123. Kinh trị 83 has a real title plus ruler/chart contamination; Hoạt thế 100 has a real shelf label, but the vote generates unrelated text. Such pages need a declared scoring policy and source review.
+\item \textbf{Dense text with recognition and column-order errors.} Bổ di 38 is a text-rich page with two blocks of vertical columns, not a blank cover. Both vote and reference misread or omit content; these are transcription and coverage errors, distinct from generating text on blank pages.
+\item \textbf{Truncated engine output.} One source stops early and the vote loses a column block. The retrospective guard in Section~\ref{sec:truncation} would remove 1,112 edits on the archived outputs; its threshold still needs independent validation.
 \item \textbf{Shared misreads.} Two engines read the same character the same wrong way, so character voting confirms the error rather than fixing it, as on Tĩnh Vân pages 55 and 70. Only a third independent reading or a scan check helps here.
 \item \textbf{Small annotations beside the main column.} Interlinear notes and boxed asides misread or merged into the running text, as on Đậu trúng page 24 and Y học page 58. Individually these cost one or two characters, but they are the errors that change meaning, and they are invisible in any aggregate CER.
 \end{itemize}
 
-Handwriting raises the rate of the last three classes together. On Tĩnh Vân the three engines agree on 58.16\% of characters, so the vote is deciding 42\% of the page from disagreeing sources; on Tân san it decides 19\%.
+On Tĩnh Vân the three engines agree on 58.16\% of character positions, leaving about 42\% without unanimous agreement; on Tân san about 19\% lack unanimity. These agreement rates do not separately measure the frequency of each failure class.
 
 \clearpage
 \section{Translation results}
@@ -322,27 +325,85 @@ Section~\ref{sec:graded-book} reports length ratios of 1.3758 to 1.3818 against 
 
 \clearpage
 \section{Experiments and improvements}
-The voting ablation holds OCR shards, filtering and scoring fixed. Each variant changes one component of the assigned voting baseline. There are 559 scored development pages and 652 held-out test pages.
+\subsection{Voting ablations: mechanisms and selection}
+The voting ablation holds OCR shards, filtering and scoring fixed. Each variant changes one component of the assigned voting baseline; the variants are not combined. There are 559 scored development pages (207,471 normalized reference characters) and 652 held-out test pages (264,336 characters). Selection uses development CER only. The 1,231 output texts in the supplied \code{runs\_ocr/thu\_1\_voting/low\_agreement} archive match the combined development and test low-agreement outputs exactly.
 
-\begin{table}[!ht]
-\centering\tabletext
-\caption{One-factor voting ablations on the development split.}
-\begin{tabularx}{\linewidth}{@{}lYr@{}}
+{\tabletext
+\begin{longtable}{@{}P{0.27\linewidth}rrP{0.29\linewidth}@{}}
+\caption{Development results and decisions. $\Delta$ is variant minus baseline CER in percentage points; lower is better.}\label{tab:voting-ablation}\\
 \toprule
-Setup & Change relative to the voting baseline & Dev CER \\
+Setup & Dev CER & $\Delta$ (pp) & Decision \\
 \midrule
-Voting baseline & Assigned voting method & 12.7676\% \\
-Reversed priority & Paddle, then CLC, then Hunyuan & 12.7965\% \\
-Low-agreement & Switch to the Hunyuan pivot under the low-agreement conditions & \textbf{12.0022\%} \\
-Normalized distance & Divide edit distance by the longer input length when choosing the pivot & 12.1978\% \\
-Pivot only & Export the pivot without character-level voting & 12.8804\% \\
+Voting baseline & 12.7676\% & 0.0000 & Retain as control and fallback \\
+Reversed priority & 12.7965\% & $+0.0289$ & Reject; 60 added edits \\
+Normalized distance & 12.1978\% & $-0.5697$ & Not selected; 406 more edits than low-agreement \\
+Pivot only & 12.8804\% & $+0.1128$ & Reject; 234 added edits \\
+Low-agreement & \textbf{12.0022\%} & $-0.7654$ & Select; 1,588 fewer edits \\
 \bottomrule
-\end{tabularx}
-\end{table}
+\end{longtable}}
 
-Reversing priority raised CER by 0.0289 percentage points. Dropping character voting raised it by 0.1128 points. On the held-out split, the selected rule lowered CER from 13.0936\% to 12.4311\%, with 1,751 fewer edits. Errors fell on 41 pages, were unchanged on 609 and rose on two. Bổ di accounted for 1,519 fewer edits. Tân san page 83 rose from 18 to 195 errors.
+{\tabletext
+\begin{longtable}{@{}P{0.16\linewidth}P{0.39\linewidth}P{\dimexpr0.45\linewidth-4\tabcolsep\relax}@{}}
+\caption{How each voting configuration works and why it is retained or rejected.}\label{tab:voting-mechanisms}\\
+\toprule
+Setup & Mechanism & Rationale for the decision \\
+\midrule
+\endfirsthead
+\toprule
+Setup & Mechanism & Rationale for the decision \\
+\midrule
+\endhead
+Voting baseline & With three valid sources, choose the pivot minimizing summed Levenshtein distance over normalized Han strings. Align to it and vote at each character; the pivot breaks character ties. Hunyuan $>$ CLC $>$ Paddle resolves pivot ties and two-source choices. & Retain as the controlled reference and the default outside the low-agreement trigger. The central string anchors alignment, while voting can correct individual pivot errors. Its limitation is that agreement with two engines does not guarantee fidelity to the scan. \\
+\addlinespace
+Reversed priority & Change the engine order to Paddle $>$ CLC $>$ Hunyuan. This affects tied pivot scores and choices with two valid sources; it does not reverse an unambiguous three-source majority. & Reject: the new order adds 60 dev edits. It gives weaker measured engines precedence in these fallback cases. This is consistent with their common-set CER, although engine ranking alone does not prove the cause of every changed error. \\
+\addlinespace
+Normalized distance & Choose the pivot by summing $d(s_i,s_j)/\max(|s_i|,|s_j|)$ instead of raw edit distances. Filtering, priority and character voting stay fixed. & A useful alternative: length scaling reduces the influence of long string pairs on pivot selection and removes 1,182 dev edits. Do not select it for export: low-agreement removes 406 more edits. No held-out result is reported for this alternative, and combining both rules remains untested. \\
+\addlinespace
+Pivot only & Keep the baseline pivot-selection rule but export the chosen source unchanged, omitting character-level corrections from the other sources. & Reject: choosing a representative source alone leaves its recognition errors uncorrected. Removing voting adds 234 dev edits overall. Some pages improve when harmful majority corrections disappear, but the net result supports retaining character voting. \\
+\addlinespace
+Low-agreement & Run the baseline first. Only when all three sources are valid, baseline agreement is below 55\%, and the pivot is CLC or Paddle, realign around Hunyuan and repeat the three-source vote. & Select: lowest dev CER, with improvement confirmed on held-out pages. The trigger targets uncertain alignments while preserving baseline behavior elsewhere. Hunyuan supplies the new alignment anchor, but the other sources still vote. A truncated Hunyuan anchor can lose columns; Section~\ref{sec:truncation} quantifies that failure. \\
+\bottomrule
+\end{longtable}}
 
-The selected vote changes the text on 101 pages relative to the replayed voting baseline. Of the 88 changed pages with scores, 79 improve, 2 tie and 7 worsen. The \href{https://github.com/buitrong06/Midterm-NLP/blob/main/02-ocr/outputs/kiem_tay_low_agreement/case_studies_b0_vs_low_agreement.md}{seven scan examples} use official edit counts after OpenCC t2s normalization. Relative to the replayed voting baseline, the edit changes there are Bổ di p.~28 ($-117$), Hoạt thế p.~16 ($-152$), Kinh trị p.~9 ($-127$), Tĩnh Vân p.~71 ($-21$), Đậu trúng p.~19 ($+301$), Tân san p.~83 ($+177$) and Hoạt thế p.~99 ($+40$). That set covers only three of the seven pages that worsen. The complete list, in descending order, is Đậu trúng p.~19 ($+301$), Tân san p.~104 ($+201$), Tân san p.~83 ($+177$), Tĩnh Vân p.~36 ($+165$), Thiên kim p.~38 ($+133$), Đậu trúng p.~63 ($+95$) and Hoạt thế p.~99 ($+40$): 1,112 added edits in total against 4,451 removed on the 79 pages that improve.
+These mechanisms explain what each intervention can change; the aggregate CER differences establish the measured net effect. They do not establish that every pivot change is correct. In particular, the Hunyuan-generated reference can favor Hunyuan anchoring, so the scan audit remains necessary. Only the development winner is evaluated as the selected rule on the held-out split.
+
+{\tabletext
+\begin{longtable}{@{}P{0.48\linewidth}rr@{}}
+\caption{Held-out confirmation of the development winner on 652 scored pages.}\label{tab:voting-test}\\
+\toprule
+Measure & Voting baseline & Low-agreement \\
+\midrule
+Corpus CER & 13.0936\% & \textbf{12.4311\%} \\
+Summed capped edits & 34,611 & 32,860 \\
+CER change (percentage points) & --- & $-0.6624$ \\
+Pages with fewer / equal / more edits & --- & 41 / 609 / 2 \\
+\bottomrule
+\end{longtable}}
+
+The selected rule removes 1,751 test edits; Bổ di accounts for 1,519 of them. Tân san page 83 rises from 18 to 195 errors, illustrating why a lower corpus CER does not remove the need to inspect missing columns. Counts and deltas above use the replayed baseline on the same pages, rather than the older archived vote.
+
+The selected vote changes the text on 101 pages relative to the replayed voting baseline. Of the 88 changed pages with scores, 79 improve, 2 tie and 7 worsen: 4,451 edits are removed and 1,112 added. Table~\ref{tab:voting-cases} separates the four improving examples in the \href{https://github.com/buitrong06/Midterm-NLP/blob/main/02-ocr/outputs/kiem_tay_low_agreement/case_studies_b0_vs_low_agreement.md}{seven scan examples} from the complete list of worsening pages. All edit counts use the official OpenCC t2s normalization.
+
+{\tabletext
+\begin{longtable}{@{}P{0.31\linewidth}rP{0.43\linewidth}@{}}
+\caption{Page-level changes relative to the replayed baseline, over both splits. Negative edit changes are improvements.}\label{tab:voting-cases}\\
+\toprule
+Book and PDF page & Edit change & Coverage of this table \\
+\midrule
+Bổ di 28 & $-117$ & Improving scan example \\
+Hoạt thế 16 & $-152$ & Improving scan example \\
+Kinh trị 9 & $-127$ & Improving scan example \\
+Tĩnh Vân 71 & $-21$ & Improving scan example \\
+\midrule
+Đậu trúng 19 & $+301$ & Worsening scan example \\
+Tân san 104 & $+201$ & Additional worsening page \\
+Tân san 83 & $+177$ & Worsening scan example \\
+Tĩnh Vân 36 & $+165$ & Additional worsening page \\
+Thiên kim 38 & $+133$ & Additional worsening page \\
+Đậu trúng 63 & $+95$ & Additional worsening page \\
+Hoạt thế 99 & $+40$ & Worsening scan example \\
+\bottomrule
+\end{longtable}}
 
 \subsection{Why those seven pages worsen}\label{sec:truncation}
 All seven share one mechanism. The selected rule re-pivots to Hunyuan on a page where the Hunyuan output is itself truncated, so the new vote loses a whole column block. The signal is measurable without opening a scan: for each of the 88 changed scored pages we divide the length of the Hunyuan output by the length of the baseline pivot, reusing the line extraction of \code{ocr\_worker.py} on the archived shards.
@@ -363,11 +424,22 @@ Guard threshold & Pages blocked & Of which improve & Edits removed & Corpus CER 
 \end{tabularx}
 \end{table}
 
-The per-page ratios and the script that produces them are archived in the \href{https://github.com/buitrong06/Midterm-NLP/tree/main/04-experiments/evidence/truncation_guard}{truncation-guard directory}. We have not rerun the full pipeline with the guard in place, so the figure is an estimate over the archived text and holds only if every other page is unchanged. It does give the measurement that Section~\ref{sec:next-gpu} asks for when it proposes flagging pages with truncated output.
+The per-page ratios and the script that produces them are archived in the \href{https://github.com/buitrong06/Midterm-NLP/tree/main/04-experiments/evidence/truncation_guard}{truncation-guard directory} and bundled with this report under \code{evidence/truncation\_guard}, together with the input records, score tables and extraction helper needed to reproduce the calculation locally. The script was rerun against these archived inputs. This is still a retrospective threshold analysis over both development and test outcomes: the guard has not been validated on a new held-out set or used to rerun the full pipeline. The estimated CER holds only if every other page is unchanged.
 
-Relative to the Qwen2.5 translation baseline on the same 20 pages, HY-MT v2 improves reference-input corpus chrF++ by 31.40 points and the page mean by 29.27 points, while reducing Han leakage from 36.23\% to zero. OCR-input corpus chrF++ improves by 28.75 points. This comparison measures the combined change in model, prompt, glossary, segmentation and retry.
+\subsection{Translation experiments}
+Table~\ref{tab:translation-experiments} separates the paired 20-page comparison from Nam's descriptive whole-book handoff. The paired comparison measures the combined change in model, prompt, glossary, segmentation and retry; it does not isolate model choice. The shared HY-MT settings are documented in Section~\ref{sec:translation-inputs}.
 
-Nam's handoff reports Kinh trị Han leakage of 29.99\% with Qwen2.5-7B-Instruct (the comparison baseline), 9.78\% with SeaLLMs-v3-7B-Chat and zero detectable leakage in his HY-MT export. He also reports repetition and prompt echo with SeaLLMs. The handoff gives model names and leakage rates for the two older runs. The shared HY-MT settings are documented in Section~\ref{sec:translation-inputs}. Treat the whole-book results as descriptive.
+{\tabletext
+\begin{longtable}{@{}P{0.20\linewidth}P{0.37\linewidth}P{\dimexpr0.43\linewidth-4\tabcolsep\relax}@{}}
+\caption{Translation experiment results and their interpretation.}\label{tab:translation-experiments}\\
+\toprule
+Scope & Measured outcome & Decision and limitation \\
+\midrule
+Same 20 pages: HY-MT v2 vs. Qwen2.5 baseline & Reference-input corpus chrF++: $+31.40$ points; page mean: $+29.27$ points. OCR-input corpus chrF++: $+28.75$ points. Han leakage: 36.23\% to zero. & Retain the HY-MT pipeline: higher translation scores and no detected Han copying on this pilot. The gains belong to the combined pipeline change. \\
+\addlinespace
+Kinh trị: Nam's whole-book handoff & Han leakage: Qwen2.5-7B-Instruct 29.99\%; SeaLLMs-v3-7B-Chat 9.78\%; HY-MT export zero detectable leakage. SeaLLMs also showed repetition and prompt echo. & Retain HY-MT for the delivered export. Lower leakage alone does not establish better semantic accuracy; these handoff results are descriptive rather than a controlled model ablation. \\
+\bottomrule
+\end{longtable}}
 
 \clearpage
 \section{Discussion questions}
@@ -402,7 +474,19 @@ The Qwen2.5 translation baseline frequently copied Han text, as on Đan Khê pag
 \subsection{How did OCR errors affect translation?}
 On the 20-page pilot, voted OCR had a higher corpus chrF++ than reference Hán for both the Qwen2.5 translation baseline (19.51 vs. 16.49) and HY-MT v2 (48.26 vs. 47.89). On the full 161-page HY-MT v2 evaluation after repair, reference Hán leads by 0.10 points (46.22 vs. 46.12). At page level, OCR scores higher on 77 pages, lower on 83 and ties on one. The direction of the difference depends on the evaluation set. On page 57 of the 20-page experiment, voting CER was about 0.3\%, but the Qwen2.5 translation baseline fell from 17.19 to 4.00 and copied Han text. HY-MT scored 48.39 and 47.59 on that page. Page 18 of the 161-page run had identical Hán inputs but scored 39.14 and 34.78. Sampling therefore also affects page-level differences.
 
-Tôn's Hoạt thế page 1 example shows a different error. In its printing context, \han{叶力恭刋} means jointly and respectfully engraved for printing. The translation treated the opening words as a person's name and lost the reference to printing.
+Table~\ref{tab:ocr-translation-chain} traces one localized OCR error into the actual paired HY-MT outputs on Đan Khê PDF page 42. The scan reads \han{每三十丸空心米飲吞下}; replacing \han{丸} (pill) by \han{九} (nine) joins the numeral into \han{三十九}. The OCR-input translation then changes 30 pills to 39. The table quotes the archived outputs verbatim and assesses only this quantity, not the correctness of the rest of either translation.
+
+{\tabletext
+\begin{longtable}{@{}P{0.17\linewidth}P{0.24\linewidth}P{0.24\linewidth}P{\dimexpr0.35\linewidth-6\tabcolsep\relax}@{}}
+\caption{Observed OCR-to-translation error chain on Đan Khê page 42.}\label{tab:ocr-translation-chain}\\
+\toprule
+Scan & OCR-input change & \td{} output & \tc{} output \\
+\midrule
+\han{每三十丸}: 30 pills & Reference input: \han{每三十丸}; voted OCR input: \han{每三十九}. The pill unit becomes the digit nine. & ``mỗi lần uống 30 viên, nuốt cùng nước gạo khi bụng đói'' & ``uống mỗi lần 39 viên với nước'' \\
+\bottomrule
+\end{longtable}}
+
+The paired source chunks, output excerpts and page crop are bundled under \path{evidence/ocr_translation}. This lexical correspondence supports an OCR contribution to this specific quantity error. It does not isolate the causal effect of OCR over the corpus: sampling and changed segmentation can also alter outputs, and the identical-input page 18 is a direct control showing such variation. Tôn's Hoạt thế page 1 example is a separate translation interpretation error; without a paired input/output trace it is not evidence that OCR caused it.
 
 \subsection{What would we test with one more GPU week?}\label{sec:next-gpu}
 We would spend most of the extra GPU time on targeted OCR retries. We would flag pages with low agreement, missing columns or truncated output, then rerender the suspect regions at higher resolution. Overlapping crops would give the recognizer more detail for small annotations, with column order and overlap checked before voting. On a fixed development set, we would first test the higher-resolution crops with the current recognizer, then test a larger OCR-capable vision model on the same crops as a separate change.
@@ -442,7 +526,7 @@ OCR uses \href{https://huggingface.co/tencent/HunyuanOCR}{\code{tencent/HunyuanO
 \item \emph{OCR} --- \href{https://www.kaggle.com/code/trongbui06/ocr-hunyuan-3-han-viet-books}{HunyuanOCR}, \href{https://www.kaggle.com/code/trongbui06/ocr-paddle-3-han-viet-books}{PaddleOCR-VL}, \href{https://www.kaggle.com/code/trongbui06/ocr-clc-3-han-viet-books}{CLC Lab API}.
 \item \emph{Voting} --- \href{https://www.kaggle.com/code/trongbui06/ocr-voting-3-han-viet-books}{three-book voting run}, \href{https://www.kaggle.com/code/chubeecode/cv07-low-agreement-voting}{low-agreement voting}.
 \item \emph{Full-book translation} --- \href{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-books-repair}{Bổ di and Gia giảm}, \href{https://www.kaggle.com/code/amnpham/nam-dich-2-sach}{Kinh trị and Y học}, \href{https://www.kaggle.com/code/tonhuynhchi/hy-mt-v2-d-ch-h-n-vi-t-n-p-b-i-cv07}{Hoạt thế, Thiên kim and Đậu trúng}, \href{https://www.kaggle.com/code/chubeecode/cv07-low-agreement-hymt-chuong}{Tân san and Tĩnh Vân} (\href{https://www.kaggle.com/code/nguyenthaoo/cv07-low-agreement-hymt-chuong-resume}{checkpoint resume}).
-\item \emph{161-page evaluation} --- \href{https://www.kaggle.com/code/trongbui06/prepare-test-chuoi-voting}{OCR input preparation}, \href{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-final-test-dich-repair}{reference-input translation}, \href{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-final-test-chuoi-repair}{OCR-input translation}. Score both runs with \code{4\_danh\_gia.ipynb}.
+\item \emph{161-page evaluation} --- \href{https://www.kaggle.com/code/trongbui06/prepare-test-chuoi-voting}{OCR input preparation}, \href{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-final-test-dich-repair}{reference-input translation}, \href{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-final-test-chuoi-repair}{OCR-input translation}. Score both runs with \href{https://github.com/buitrong06/Midterm-NLP/blob/main/08-notebooks/final-run/notebooks/4_danh_gia.ipynb}{\code{4\_danh\_gia.ipynb}}.
 \end{itemize}
 The \href{https://github.com/buitrong06/Midterm-NLP/tree/main/submission}{submission ZIP} includes the full notebook URL list in \code{notebooks.txt}, alongside the OCR and translation exports, both evaluation sets, the manual-check CSV and the report PDF (\code{bao\_cao.pdf}).
 
