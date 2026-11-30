@@ -8,6 +8,10 @@
 \newcommand{\han}[1]{{\hanfont #1}}
 \usepackage{amsmath,graphicx,xcolor,booktabs,tabularx,array,enumitem}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+% Resolve links from the source PDF; override with '.' for the submitted PDF.
+\providecommand{\submissionroot}{../../submission/Bùi Nguyễn Đức Trọng/Bùi_Nguyễn_Đức_Trọng}
+\newcommand{\submissionref}[2]{\href{run:\submissionroot/#1}{#2}}
+\usepackage[section]{placeins}
 \usepackage{fancyhdr}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{0.55em}
@@ -35,12 +39,11 @@
 \hypersetup{pdftitle={CV07 Midterm Project Report},pdfauthor={Team CV07}}
 \begin{document}
 \input{content/title}
-\clearpage
 \pagenumbering{roman}
 \setcounter{tocdepth}{1}
 \tableofcontents
 \begin{abstract}
-We combined three OCR engines to transcribe ten historical medical books and translate their Hán text into Vietnamese. The selected vote yielded text for 1,231 of 1,233 pages and a corpus character error rate of 12.2425\%. On all 161 graded pages of Đan Khê tâm pháp, the final corpus chrF++ scores were 46.22 from reference Hán and 46.12 from voted OCR, with zero detected Han leakage. The nine full-book translations contain all 1,962 segments, including 46 filled after model filtering.
+We combined three OCR engines to transcribe ten historical medical books and translate their Hán text into Vietnamese. The selected vote yielded text for 1,231 of 1,233 pages and a corpus character error rate of 12.2425\%. On all 161 graded pages of \emph{Đan Khê tâm pháp} (Đan Khê), the final corpus chrF++ scores were 46.22 from reference Hán and 46.12 from voted OCR, with zero detected Han leakage. The nine full-book translations contain all 1,962 segments, including 46 filled after model filtering.
 \end{abstract}
 \clearpage
 \pagenumbering{arabic}
