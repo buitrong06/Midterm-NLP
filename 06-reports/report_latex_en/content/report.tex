@@ -1,10 +1,10 @@
 \section{Workflow and design choices}
 \subsection{Assigned books}
-The team was assigned ten books with 1,233 PDF pages. Table~\ref{tab:assigned-books} gives the full titles, scanned page counts and two-word short titles used throughout the report.
+The team was assigned ten books with 1,233 PDF pages. Table~\ref{tab:assigned-books} gives the full titles, scanned page counts and two-word short titles used throughout the report. The course supplied one Hán reference file covering all 1,233 pages, and Vietnamese references for 161 pages of one of the ten, \emph{Đan Khê tâm pháp}. That book is therefore not an eleventh: it is both an ordinary member of the ten for OCR and the graded book for translation, which is why its CER appears in Table~\ref{tab:coverage-cer} with the rest while its translation is reported in Section~\ref{sec:graded-book} instead of the nine-book table in Section~\ref{sec:full-book}.
 
 \begin{table}[!ht]
 \centering\tabletext
-\caption{Assigned books and short titles. Page counts refer to the source PDFs.}
+\caption{Assigned books and short titles. Page counts refer to the source PDFs. $^{\dagger}$ also the graded book for translation.}
 \label{tab:assigned-books}
 \begin{tabularx}{\linewidth}{@{}Yrl@{}}
 \toprule
@@ -12,7 +12,7 @@ Full title & PDF pages & Short title \\
 \midrule
 Bổ di chân truyền y học nguyên lưu - quyển 7 & 88 & Bổ di \\
 Gia giảm thập tam phương & 114 & Gia giảm \\
-Đan Khê tâm pháp & 163 & Đan Khê \\
+Đan Khê tâm pháp$^{\dagger}$ & 163 & Đan Khê \\
 Hoạt thế lương phương & 101 & Hoạt thế \\
 Kinh trị phụ nhân tiểu nhi chư chứng tổng lược & 85 & Kinh trị \\
 Thiên kim bảo yếu & 211 & Thiên kim \\
@@ -79,6 +79,7 @@ The selected vote has text for 1,231 of 1,233 pages. Gia giảm pages 113 and 11
 \begin{table}[!ht]
 \centering\tabletext
 \caption{Page coverage and CER for the assigned books.}
+\label{tab:coverage-cer}
 \begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
 \toprule
 Book & Vote / PDF & Scored & Voting baseline CER & Selected CER \\
@@ -224,7 +225,7 @@ Voted OCR & HY-MT v2 & 48.26 & 47.62 & 0\% & 1.308 \\
 
 On page 151, the Qwen2.5 translation baseline mostly copied the Hán input and scored 0.00 chrF++, while HY-MT yielded Vietnamese and scored 43.52. HY-MT still missed a named formula in its anchor check. It rendered \han{潤腸丸} as \emph{Viên bổ ruột}, roughly bowel tonic pill, instead of preserving the glossary form \emph{Nhuận tràng hoàn}.
 
-\subsection{Graded book: 161-page evaluation}
+\subsection{Graded book: 161-page evaluation}\label{sec:graded-book}
 The available archives contain the same 161 IDs. We used SacreBLEU \code{CHRF(word\_order=2)} with the same Vietnamese references. The corpus score aggregates n-gram statistics. The page mean weights each page equally. Pages with missing segments remain in the evaluation.
 
 \begin{table}[!ht]
@@ -247,7 +248,7 @@ The reference-input repair recovered three segments on pages 6, 111 and 155 in a
 \clearpage
 \begingroup
 \linespread{1.17}\selectfont
-\subsection{Full-book handoffs}
+\subsection{Full-book handoffs}\label{sec:full-book}
 \begin{table}[!ht]
 \centering\tabletext
 \caption{Translation coverage for all nine full books on 30 November 2026. Đan Khê is reported in the separate graded evaluation.}
