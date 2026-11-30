@@ -2,6 +2,8 @@
 \subsection{OCR and voting}
 The corpus contains 1,233 PDF pages across ten books. We retain page-level JSONL shards from HunyuanOCR, PaddleOCR-VL and the CLC Lab API. The Hunyuan and Paddle worker defaults render in RGB at 200 DPI and cap the long edge at 1,600 pixels. Trọng's three-book runs took about 1 h 45 min for Hunyuan, 2 h 18 min for Paddle and 1 h 3 min for CLC. The corresponding voting run took under one minute.
 
+For Tôn's three books, the recorded HunyuanOCR page times sum to 2,048.6 s for Hoạt thế, 2,231.7 s for Thiên kim and 2,224.6 s for Đậu trúng (6,504.9 s across 397 pages). The PaddleOCR-VL notebook on two Kaggle T4 GPUs reached its final HTML export after 1 h 11 min 13 s. The Paddle page times sum to 7,298.3 s across the two workers. The \href{https://github.com/buitrong06/Midterm-NLP/tree/main/02-ocr/ton_ocr_logs}{timing evidence} lists the run versions and records the last log timestamp.
+
 The default rule (B0) filters empty outputs, outputs that hit the generation cap and outputs with a repetition ratio above 0.30. With three valid strings, it chooses as pivot the string with the smallest total edit distance, aligns the other strings and votes character by character. The pivot breaks character ties. Hunyuan, CLC and Paddle is the priority order for a tied pivot or a choice between two outputs. A sole valid output is retained. The selected \emph{low-agreement} rule realigns around Hunyuan when there are three valid outputs, B0 agreement is below 55\%, and B0 selected CLC or Paddle. All three engines then vote again. This variant gave the lowest development CER, and its improvement held on the test split.
 
 \begin{center}
@@ -16,7 +18,7 @@ The default rule (B0) filters empty outputs, outputs that hit the generation cap
 HY-MT v2 uses Tencent HY-MT1.5-7B, revision \code{397085d46158}, in FP16 on two Kaggle T4 GPUs with batch size 4. The configuration targets segments of roughly 300 characters, with temperature 0.7, top-$p$ 0.6, top-$k$ 20 and seed 42. The prompt and glossary guide names, quantities and historical units. The worker flags empty, truncated, short or non-Vietnamese generations, stray Han characters and commentary, then retries failed segments. The 20-page comparison motivated this pipeline choice.
 
 \td{} translates the supplied Hán reference. \tc{} translates voted Hán OCR for the same 161 Đan Khê pages. Both are scored against the same Vietnamese references. The selected vote differs from the earlier Đan Khê vote only on page 1, outside the 161 evaluation IDs. Full-book translation starts from the voted book text.
-\todo{Confirm rendering settings for CLC and other OCR runs. Collect missing per-book timings and verify instructor access to Kaggle notebooks.}
+\todo{Verify OCR render settings and instructor access on Kaggle.}
 
 \clearpage
 \section{OCR and voting results}
@@ -153,7 +155,7 @@ Chương & Tân san & 233 & 231 & 2 & 233 \\
 
 \textbf{Nam.} His handoff identifies the selected vote and the shared HY-MT v2 configuration. Notebook wall time was 3 h 55 min 34 s. He estimates 1 h 24 min for the Kinh trị first pass and 2 h 26 min for Y học thuyết nghi with its retries. The two timings use different scopes. The exported files contain six and four untranslated markers, respectively, and no detectable Han characters. The diagnostics include OCR noise, a Nôm passage and the catalog label R.1963.
 
-\textbf{Tôn.} The notebook accepted 545 of 569 segments. The speed log reports 4 h 24 min 42 s for the worker and 4 h 26 min 56 s of notebook wall time. The three files under \code{codex\_dich\_bo\_sung/} fill all 24 missing positions. The surrounding text matches the base files after line-ending normalization. The supplemented files have no untranslated markers or detectable Han characters.
+\textbf{Tôn.} The notebook accepted 545 of 569 segments. The speed log reports 4 h 24 min 42 s for the worker and 4 h 26 min 56 s of notebook wall time. The three files under \code{codex\_dich\_bo\_sung/} fill all 24 missing positions. The \href{https://github.com/buitrong06/Midterm-NLP/blob/main/02-ocr/ton_ocr_logs/dich/doi_chieu_24_doan.jsonl}{segment comparison} links those additions to their OCR input and source IDs. The surrounding text matches the base files after line-ending normalization. The supplemented files have no untranslated markers or detectable Han characters.
 
 \textbf{Chương.} The first run passed 481 of 486 segments and the resume raised that to 482. Four rejected segments were edited against the scans. All four edits occur exactly once in the final files. The input SHA-256 matches the two texts in the selected voting archive. The handoff reports 3 h 57 min 05 s of combined notebook wall time and estimates 2 h 00 min 15 s of generation for Tân san and 1 h 47 min 09 s for Tĩnh Vân Trai, including retries.
 
