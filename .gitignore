@@ -17,3 +17,7 @@ CLC_USER
 CLC_PASS
 .DS_Store
 Thumbs.db
+submission/**/
+*.aux
+*.log
+*.toc
