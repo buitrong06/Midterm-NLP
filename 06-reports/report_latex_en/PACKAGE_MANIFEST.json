@@ -1,12 +1,12 @@
 {
   "pdf": {
     "name_in_zip": "bao_cao.pdf",
-    "sha256": "3498c2f954714aa5ad9e6c2baab6ecf3104574db1fc87a73e90ef1645d76dc89",
+    "sha256": "41a149322bac6d4969954f649ad7677243998a1cead4839da2b1043256cf9a6d",
     "pages": 20
   },
   "files": {
     "content/README.md": "8266934d3ef9566b8ee98bc5d3b804adb802fc76fd9c8502129b55649c4c01f1",
-    "content/report.tex": "b93642165c1bd178aff7bfb9b96403bb0e05e8b103b65c9f01717b99c809ddec",
+    "content/report.tex": "da45bbd91bdc0b89ed6eb5668a123b9688f4ddf46c9e326f40e89453c857931e",
     "content/title.tex": "bf3cbbbdedb476c51fdeb1df859fec68525e46e9c13691d6a798589b51c0f49f",
     "evidence/05-results/report_checks.md": "5757bd0c9f62272ebb24e36f714c31e245714935937d88331ade06fae50f6a0f",
     "evidence/engine_profile/manual_audit_30.csv": "6773aace243c74eb00e58596538e09d38b0baa1b3b69ca6016af544129cdcf8d",

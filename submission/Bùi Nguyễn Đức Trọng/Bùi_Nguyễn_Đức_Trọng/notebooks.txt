@@ -32,6 +32,7 @@ Kết quả vote dùng để nộp: https://github.com/buitrong06/Midterm-NLP/tr
 Ảnh minh chứng kiểm tay: https://github.com/buitrong06/Midterm-NLP/tree/47f5588bc5034981ace22c6b894b85139757526f/02-ocr/outputs/kiem_tay_low_agreement
 
 Dịch toàn cuốn — HY-MT v2
+Chương, notebook nền cho bước dịch: https://www.kaggle.com/code/nguyenthaoo/nlp-midterm-step2-v1
 Trọng, lượt sửa Bổ di và Gia giảm: https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-books-repair
 Nam, Kinh trị và Y học thuyết nghi: https://www.kaggle.com/code/amnpham/nam-dich-2-sach
 Tôn, Hoạt thế, Thiên kim và Đậu trúng: https://www.kaggle.com/code/tonhuynhchi/hy-mt-v2-d-ch-h-n-vi-t-n-p-b-i-cv07
