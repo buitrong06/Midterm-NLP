@@ -136,7 +136,7 @@ The ordering follows from how the reference was built. HunyuanOCR produced it, s
 
 \clearpage
 \subsection{Engine strengths and weaknesses}
-Table~\ref{tab:engine-profile} summarises each engine on the 1,194 common pages. The failure modes below come from the two-book voting audit and from the scan checks in Section~\ref{sec:manual-checks}; each is named with the PDF page where it is visible.
+Table~\ref{tab:engine-profile} summarises each engine on the 1,194 common pages. Every failure mode below is taken from a row of the 30-position audit in Section~\ref{sec:manual-checks}, so each one can be checked against the scan in the \href{https://github.com/buitrong06/Midterm-NLP/tree/main/02-ocr/outputs/kiem_tay_low_agreement}{audit folder}; each is named with the PDF page where it is visible.
 
 \begin{table}[!ht]
 \centering\tabletext
@@ -146,7 +146,7 @@ Table~\ref{tab:engine-profile} summarises each engine on the 1,194 common pages.
 \toprule
 Engine & Corpus CER & Strength & Weakness \\
 \midrule
-HunyuanOCR & 11.60\% & Lowest CER on every book. & Truncates on two-page spreads; it also produced the reference, so its score is optimistically biased. \\
+HunyuanOCR & 11.60\% & Lowest of the three engines on every book. & Truncates on two-page spreads; it also produced the reference, so its score is optimistically biased. \\
 PaddleOCR-VL & 18.86\% & Stable: no book departs from its own range. & Consistently behind Hunyuan on all ten books. \\
 CLC Lab API & 24.50\% & Keeps variant glyph forms as drawn. & Widest spread: 2.95\% on Thiên kim against 88.11\% on Bổ di. \\
 \bottomrule
@@ -157,9 +157,9 @@ CLC Lab API & 24.50\% & Keeps variant glyph forms as drawn. & Widest spread: 2.9
 
 \textbf{CLC keeps variant forms.} On Tân san page 109 CLC reproduces the variant graph drawn for \han{緊} in \han{縛緊片刻}, where the vote reads \han{縶}. The same property makes CLC noisy on damaged pages, which is why it loses on Bổ di.
 
-\textbf{Two engines agreeing on the same error.} Character voting cannot recover a character that two engines misread the same way. On Tĩnh Vân page 45 CLC and Paddle both read \han{理} while Hunyuan and the scan read \han{韭} in \han{生韭汁}, and the vote keeps \han{理}. On page 96 CLC alone reads \han{童} correctly, while Hunyuan and Paddle both read \han{重}, so the vote keeps \han{重}.
+\textbf{Two engines agreeing on the same error.} Character voting cannot recover a character that two engines misread the same way, and which two they are decides the outcome. On Tĩnh Vân page 55 CLC and Paddle both read \han{向} while Hunyuan and the scan read \han{而} in \han{屈弱而拳體}, so the vote keeps the wrong \han{向}. On Tĩnh Vân page 70 the error runs the other way: Hunyuan and Paddle both read \han{黄} where the scan and the reference read \han{青}, and the vote follows the majority into the error. Majority voting over three engines has no defence against a two-to-one majority that is wrong.
 
-\textbf{Characters dropped at column boundaries.} On Tân san page 49 the vote drops the \han{治} that opens the main column after the small interlinear note \han{亦安胎}. On Tĩnh Vân page 74 it drops the \han{愈} that closes \han{即愈}. These losses are invisible in an aggregate CER because they cost one character each.
+\textbf{Small annotations beside the main column.} Interlinear notes are where all three engines fail together. On Đậu trúng page 24 two small boxed characters, \han{又方}, sit sideways before \han{家傳}, and both the vote and the reference collapse them into a single character. On Y học page 58 a small note in the right column reads \han{能勝濕}; the vote reads \han{能腾温} and the reference reads \han{肚膊濕}, so both are wrong by two characters. Figure~\ref{fig:manual-crops}(b) shows one of these cases on the scan.
 
 \clearpage
 \subsection{Manual checks and error examples}\label{sec:manual-checks}
@@ -202,6 +202,23 @@ Figure~\ref{fig:manual-crops} shows a correct vote and a vote error. On Y học 
 \caption{Scan crops rendered at 300 DPI for two judgments in the 30-position audit. The boxes mark the relevant columns.}
 \label{fig:manual-crops}
 \end{figure}
+
+\clearpage
+\subsection{Which books were harder, and why}\label{sec:harder-books}
+Agreement between the three engines predicts difficulty almost by itself. Đan Khê reaches 95.67\% agreement and 0.29\% CER; Bổ di sits at 25.72\% agreement and 34.41\%. Across the ten books the ranking by agreement and the ranking by CER are the same except for one adjacent swap.
+
+The cleanest controlled pair is Chương's two books, run by the same person with the same configuration and the same render parameters. Tân san is printed in even columns, reaches 81.25\% agreement and 8.33\% CER. Tĩnh Vân Trai is written by hand in connected strokes, with small interlinear notes and red marks crossing the main column, and falls to 58.16\% agreement and 21.15\% CER. Script style, not book length, drives the difference: Tĩnh Vân is the shorter of the two by one page.
+
+Sorting the failures by what the scan shows gives four classes, in rough order of how much CER they cost:
+
+\begin{itemize}
+\item \textbf{Pages with no running text.} Covers, title leaves and colour charts. All five pages in Table~\ref{tab:worst-cer}, discussed in Section~\ref{sec:worst-cer}, are of this kind, and three of them are scored against a reference that itself invented text. Cheap to detect and worth excluding before scoring.
+\item \textbf{Truncated engine output.} One source stops early and the vote loses a column block. Section~\ref{sec:truncation} measures it: the single largest avoidable loss we found, at 1,112 edits.
+\item \textbf{Shared misreads.} Two engines read the same character the same wrong way, so character voting confirms the error rather than fixing it, as on Tĩnh Vân pages 55 and 70. Only a third independent reading or a scan check helps here.
+\item \textbf{Small annotations beside the main column.} Interlinear notes and boxed asides misread or merged into the running text, as on Đậu trúng page 24 and Y học page 58. Individually these cost one or two characters, but they are the errors that change meaning, and they are invisible in any aggregate CER.
+\end{itemize}
+
+Handwriting raises the rate of the last three classes together. On Tĩnh Vân the three engines agree on 58.16\% of characters, so the vote is deciding 42\% of the page from disagreeing sources; on Tân san it decides 19\%.
 
 \clearpage
 \section{Translation results}
@@ -275,6 +292,33 @@ The team translated the voted OCR text of nine books with HY-MT v2. Checkpoint r
 
 Rejected segments included passages with heavy OCR noise, Nôm text, catalog labels such as \emph{R.1963}, and stray Han characters. A targeted \href{https://github.com/buitrong06/Midterm-NLP/blob/main/05-results/report_checks.md}{text audit} flagged 110 lines containing prompt instructions or Vietnamese lead-ins across the nine exports. Two terminology spot checks in the graded Đan Khê reference-input export found \han{川芎} rendered as \emph{Xuyên khung} on page 20 and \han{潤腸丸} as \emph{Nhuận tràng hoàn} on page 21.
 \endgroup
+
+\clearpage
+\subsection{The translation beside the reference}\label{sec:side-by-side}
+All four examples below come from \td{}, so both columns translate the same Hán and any difference is the model's. Page 18 is a short passage of medical philosophy; page 25 is a formula list.
+
+\textbf{Rendered correctly.} For \han{陰陽者，天地之道也} on page 18 the reference reads \emph{âm dương là đạo của trời đất} and ours reads \emph{âm dương chính là đạo lý của trời đất}. The following clauses, \emph{thụ giáo nơi Kỳ Bá, truyền đạo cho Lôi Công}, carry both proper names correctly. Ordinary classical prose is handled well.
+
+\textbf{Wrong meaning.} Two failures on the same page, both involving a named entity read as a common noun. \han{明堂} is the Hall of Light, and the reference gives \emph{ngồi trên đài Minh Đường}; ours gives \emph{ngồi ở nơi cao ráo}, a generic dry high place, so the name disappears. The treatise title \han{至真要大論} becomes \emph{Đại luận về chân lý tối thượng}, a literal gloss, where the reference keeps the Sino-Vietnamese \emph{Chí chân yếu đại luận}. A third case reverses a modality: \han{蓋} marks a supposition and the reference gives \emph{có lẽ có thần không lường được}, while ours asserts \emph{Chắc chắn có những thế lực thần bí}.
+
+\textbf{Omitted.} On page 25 the \han{潤腸丸} entry lists twelve ingredients. Ours keeps seven and drops five: \han{歸尾}, \han{枳實}, \han{陳皮}, \han{木香} and \han{檳榔}. The reference keeps all twelve. The model also slides into the ingredient list of the preceding formula and mislabels \han{藿香} as \emph{Hồi hương} instead of \emph{Hoắc hương}. Long comma-separated lists are where it loses material; running prose is not.
+
+\textbf{Added.} The Hán of page 18 opens without a subject. The reference follows it, \emph{Trong đó, ngồi trên đài Minh Đường}; ours invents one, \emph{Trong số đó, có người ngồi}, and then adds \emph{Người này nói rằng}. For \han{有求之無者求之} it writes \emph{Khi cái cần tìm không có ở đó, thì hãy tìm ở nơi khác}, where \emph{ở nơi khác} has no counterpart in the source.
+
+\subsubsection*{Terminology consistency}
+We counted, for each of ten common drug names, the pages whose Hán contains the name and whose Vietnamese output uses the expected Sino-Vietnamese form. Eight of the ten sit at 99--100\%: \han{人參} \emph{Nhân sâm} 104/104, \han{半夏} \emph{Bán hạ} 103/103, \han{黃連} \emph{Hoàng liên} 88/88, \han{茯苓} \emph{Phục linh} 105/105, \han{白朮} \emph{Bạch truật} 99/99, \han{川芎} \emph{Xuyên khung} 86/87, \han{甘草} \emph{Cam thảo} 130/131, \han{當歸} \emph{Đương quy} 88/89.
+
+Two are not consistent, and both drift the same way, from the Sino-Vietnamese name toward a plain Vietnamese or foreign gloss:
+
+\begin{itemize}[nosep]
+\item \han{陳皮} appears on 97 pages. \emph{Trần bì} is used on 64 of them and \emph{vỏ quýt}, tangerine peel, on 49, with both forms on the same page in some cases. The reference uses \emph{Trần bì} on all 97.
+\item \han{滑石} appears on 46 pages. \emph{Hoạt thạch} is used on only 15, and on nine pages the output is the English word \emph{Talc}.
+\end{itemize}
+
+A drug name that varies between two forms inside one document is a real defect for a parallel corpus even when it costs nothing in chrF++, because a reader cannot tell whether two names denote one ingredient. The glossary pins the terms it lists; these two show what happens where it does not reach. Pinning the remaining names, and rejecting any non-Vietnamese token in the output, is the cheapest improvement we can name.
+
+\subsubsection*{Length}
+Section~\ref{sec:graded-book} reports length ratios of 1.3758 to 1.3818 against the Vietnamese reference. Measured per page over all 161 pages, no page is materially shorter than the reference, the minimum being 0.97 on page 47, while the maximum reaches 1.83 on page 36. The distribution is one-sided: this pipeline expands, it does not compress. The expansion is explanatory rather than substantive, as the added clauses on page 18 show, and the one omission we found on page 25 occurs on a page that is still longer than the reference overall. Length alone therefore does not flag dropped content, which is why the ingredient check above is done against the Hán and not against the token count.
 
 \clearpage
 \section{Experiments and improvements}
@@ -351,22 +395,6 @@ Hoạt thế 100 & 5/5 & Vote. The cover shows the reference label R.1788. The s
 \includegraphics[width=0.98\linewidth]{img/top5-cer.jpg}\\
 \small PDF scans in ranking order. Full-size images are available with the audit.
 \end{center}
-
-\subsection{Which books were harder, and why?}
-Agreement between the three engines predicts difficulty almost by itself. Đan Khê reaches 95.67\% agreement and 0.29\% CER; Bổ di sits at 25.72\% agreement and 34.41\%. Across the ten books the ranking by agreement and the ranking by CER are the same except for one adjacent swap.
-
-The cleanest controlled pair is Chương's two books, run by the same person with the same configuration and the same render parameters. Tân san is printed in even columns, reaches 81.25\% agreement and 8.33\% CER. Tĩnh Vân Trai is written by hand in connected strokes, with small interlinear notes and red marks crossing the main column, and falls to 58.16\% agreement and 21.15\% CER. Script style, not book length, drives the difference: Tĩnh Vân is the shorter of the two by one page.
-
-Sorting the failures by what the scan shows gives four classes, in rough order of how much CER they cost:
-
-\begin{itemize}
-\item \textbf{Pages with no running text.} Covers, title leaves and colour charts. All five pages in Table~\ref{tab:worst-cer} are of this kind, and three of them are scored against a reference that itself invented text. Cheap to detect and worth excluding before scoring.
-\item \textbf{Truncated engine output.} One source stops early and the vote loses a column block. This is the whole of Section~\ref{sec:truncation} and the single largest avoidable loss we measured, at 1,112 edits.
-\item \textbf{Shared misreads.} Two engines read the same character the same wrong way, so character voting confirms the error rather than fixing it, as on Tĩnh Vân pages 45 and 96. Only a third independent reading or a scan check helps here.
-\item \textbf{Column-boundary drops.} Single characters lost where a small note meets a main column, as on Tân san page 49 and Tĩnh Vân page 74. Individually negligible, but they are the errors that change meaning, and they are invisible in any aggregate CER.
-\end{itemize}
-
-Handwriting raises the rate of the last three classes together. On Tĩnh Vân the three engines agree on 58.16\% of characters, so the vote is deciding 42\% of the page from disagreeing sources; on Tân san it decides 19\%.
 
 \subsection{Did the output retain Han characters?}
 The Qwen2.5 translation baseline frequently copied Han text, as on Đan Khê page 151. HY-MT's filter and retry reduced this leakage. Both final 161-page exports have zero detected leakage under the scoring range. Rejected candidates sometimes contained Han text, and some accepted candidates repeated Vietnamese prompt instructions.

@@ -36,10 +36,26 @@ Các cụm phát hiện gồm chỉ thị chỉ cung cấp bản dịch tiếng 
 
 ## Quyền xem notebook Kaggle
 
-Kiểm tra trạng thái ngày 30/11/2026 bằng tài khoản Kaggle của phiên làm việc. Bảy notebook trong danh mục báo cáo trả về COMPLETE. Ba notebook sau trả về lỗi quyền truy cập.
+Kiểm lại ngày 30/11/2026 bằng HTTP **không đăng nhập** trên cả 22 link notebook trong báo cáo và
+trong `notebooks.txt`. **Cả 22 link trả về 200 kèm đúng tiêu đề notebook**, nên người ngoài nhóm mở
+được. Notebook không tồn tại trả về 404, nên phép thử này phân biệt được hai trường hợp.
 
-- [Voting của Chương](https://www.kaggle.com/code/chubeecode/cv07-low-agreement-voting)
-- [Dịch lượt chính của Chương](https://www.kaggle.com/code/chubeecode/cv07-low-agreement-hymt-chuong)
-- [Dịch lượt nối của Chương](https://www.kaggle.com/code/nguyenthaoo/cv07-low-agreement-hymt-chuong-resume)
+Lần kiểm trước đó cùng ngày ghi ba notebook của Chương lỗi quyền truy cập
+([voting](https://www.kaggle.com/code/chubeecode/cv07-low-agreement-voting),
+[dịch lượt chính](https://www.kaggle.com/code/chubeecode/cv07-low-agreement-hymt-chuong),
+[dịch lượt nối](https://www.kaggle.com/code/nguyenthaoo/cv07-low-agreement-hymt-chuong-resume)).
+Cả ba đã được bật công khai, lần kiểm này đều trả 200.
 
-GitHub có [minh chứng của Chương](../02-ocr/chuong_ocr_logs/README.md) và [gói đầu ra dùng chấm](README.md). Chủ notebook cần chia sẻ cho giảng viên và kiểm tra bằng tài khoản chấm bài.
+Hai notebook của Tôn đã đổi slug; link cũ còn chuyển hướng 302 nhưng nên dùng slug hiện hành:
+
+| Link cũ | Slug hiện hành |
+| --- | --- |
+| `tonhuynhchi/ocr-chuong` | [`tonhuynhchi/cv07-hunyuanocr-ba-sach`](https://www.kaggle.com/code/tonhuynhchi/cv07-hunyuanocr-ba-sach) |
+| `tonhuynhchi/paddleocr-vl` | [`tonhuynhchi/cv07-paddleocr-vl-ba-sach`](https://www.kaggle.com/code/tonhuynhchi/cv07-paddleocr-vl-ba-sach) |
+
+Ba dataset Kaggle (`cv07-low-agreement-ocr`, `cv07-low-agreement-chuong-books`,
+`cv07-final-dan-khe-golden`) trả về 404 khi không đăng nhập. Golden là dữ liệu môn học do giảng viên
+cấp nên không công khai. Hai dataset còn lại chỉ là bản sao của
+[05-results/ocr_raw](ocr_raw/README.md) trên GitHub, nên không chặn việc chấm.
+
+GitHub có [minh chứng của Chương](../02-ocr/chuong_ocr_logs/README.md) và [gói đầu ra dùng chấm](README.md).
