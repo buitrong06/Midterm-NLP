@@ -87,7 +87,8 @@
       "file": "05-results/dich/Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược.txt",
       "source_zip": "07-handoffs/tong_hop_teammate/Pham_Huu_Nam_Ban_Giao.zip",
       "source_member": "Pham_Huu_Nam_Ban_Giao/dich/Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược.txt",
-      "missing_markers": 6
+      "missing_markers": 0,
+      "manual_completed_chunks": 6
     },
     {
       "owner": "Nam",
@@ -95,7 +96,8 @@
       "file": "05-results/dich/Y_học_thuyết_nghi.txt",
       "source_zip": "07-handoffs/tong_hop_teammate/Pham_Huu_Nam_Ban_Giao.zip",
       "source_member": "Pham_Huu_Nam_Ban_Giao/dich/Y_học_thuyết_nghi.txt",
-      "missing_markers": 4
+      "missing_markers": 0,
+      "manual_completed_chunks": 4
     },
     {
       "owner": "Tôn",

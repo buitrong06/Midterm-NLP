@@ -1,0 +1,13 @@
+{
+  "python": "3.12.10",
+  "packages": {
+    "rapidfuzz": "3.14.6",
+    "opencc-python-reimplemented": "0.1.7"
+  },
+  "priority": [
+    "hunyuan",
+    "clc",
+    "paddle"
+  ],
+  "voting_notebook_sha256": "8fce31bdabe08c835afba981b910a20e8dda45f158d743729593fbe37a242c92"
+}

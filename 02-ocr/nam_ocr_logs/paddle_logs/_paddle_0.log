@@ -1,0 +1,238 @@
+[paddle#0] 2 trang, đã xong 0, chạy 2
+/tmp/venv_paddle/lib/python3.11/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[32mCreating model: ('PP-DocLayoutV3', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PP-DocLayoutV3`.[0m
+[32mCreating model: ('PaddleOCR-VL-1.6-0.9B', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PaddleOCR-VL-1.6`.[0m
+[33mBucketed engine_config has no entry for resolved engine 'paddle_dynamic'; using an empty config for that engine.[0m
+[32mLoading configuration file /root/.paddlex/official_models/PaddleOCR-VL-1.6/config.json[0m
+[32mLoading weights file /root/.paddlex/official_models/PaddleOCR-VL-1.6/model.safetensors[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+/tmp/venv_paddle/lib/python3.11/site-packages/paddle/utils/decorator_utils.py:420: Warning: 
+Non compatible API. Please refer to https://www.paddlepaddle.org.cn/documentation/docs/en/develop/guides/model_convert/convert_from_pytorch/api_difference/torch/torch.split.html first.
+  warnings.warn(
+[32mLoaded weights file from disk, setting weights to model.[0m
+[32mAll model checkpoint weights were used when initializing PaddleOCRVLForConditionalGeneration.
+[0m
+[32mAll the weights of PaddleOCRVLForConditionalGeneration were initialized from the model checkpoint at /root/.paddlex/official_models/PaddleOCR-VL-1.6.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use PaddleOCRVLForConditionalGeneration for predictions without further training.[0m
+[32mLoading configuration file /root/.paddlex/official_models/PaddleOCR-VL-1.6/generation_config.json[0m
+/tmp/venv_paddle/lib/python3.11/site-packages/paddle/tensor/creation.py:1088: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach(), rather than paddle.to_tensor(sourceTensor).
+  return tensor(
+/tmp/venv_paddle/lib/python3.11/site-packages/paddle/utils/decorator_utils.py:420: Warning: 
+Non compatible API. Please refer to https://www.paddlepaddle.org.cn/documentation/docs/en/develop/guides/model_convert/convert_from_pytorch/api_difference/torch/torch.max.html first.
+  warnings.warn(
+[paddle#0] 1/2 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.29: 19.9s, 411 ký tự | còn ~0 phút
+[paddle#0] 2/2 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.43: 19.4s, 422 ký tự | còn ~0 phút
+[paddle#0] 112 trang, đã xong 111, chạy 1
+/tmp/venv_paddle/lib/python3.11/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[32mCreating model: ('PP-DocLayoutV3', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PP-DocLayoutV3`.[0m
+[32mCreating model: ('PaddleOCR-VL-1.6-0.9B', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PaddleOCR-VL-1.6`.[0m
+[33mBucketed engine_config has no entry for resolved engine 'paddle_dynamic'; using an empty config for that engine.[0m
+[32mLoading configuration file /root/.paddlex/official_models/PaddleOCR-VL-1.6/config.json[0m
+[32mLoading weights file /root/.paddlex/official_models/PaddleOCR-VL-1.6/model.safetensors[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+/tmp/venv_paddle/lib/python3.11/site-packages/paddle/utils/decorator_utils.py:420: Warning: 
+Non compatible API. Please refer to https://www.paddlepaddle.org.cn/documentation/docs/en/develop/guides/model_convert/convert_from_pytorch/api_difference/torch/torch.split.html first.
+  warnings.warn(
+[32mLoaded weights file from disk, setting weights to model.[0m
+[32mAll model checkpoint weights were used when initializing PaddleOCRVLForConditionalGeneration.
+[0m
+[32mAll the weights of PaddleOCRVLForConditionalGeneration were initialized from the model checkpoint at /root/.paddlex/official_models/PaddleOCR-VL-1.6.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use PaddleOCRVLForConditionalGeneration for predictions without further training.[0m
+[32mLoading configuration file /root/.paddlex/official_models/PaddleOCR-VL-1.6/generation_config.json[0m
+/tmp/venv_paddle/lib/python3.11/site-packages/paddle/tensor/creation.py:1088: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach(), rather than paddle.to_tensor(sourceTensor).
+  return tensor(
+/tmp/venv_paddle/lib/python3.11/site-packages/paddle/utils/decorator_utils.py:420: Warning: 
+Non compatible API. Please refer to https://www.paddlepaddle.org.cn/documentation/docs/en/develop/guides/model_convert/convert_from_pytorch/api_difference/torch/torch.max.html first.
+  warnings.warn(
+[paddle#0] 1/1 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.1: 3.6s, 16 ký tự | còn ~0 phút
+[paddle#0] 112 trang, đã xong 3, chạy 109
+/tmp/venv_paddle/lib/python3.11/site-packages/paddle/utils/cpp_extension/extension_utils.py:718: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+[32mCreating model: ('PP-DocLayoutV3', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PP-DocLayoutV3`.[0m
+[32mCreating model: ('PaddleOCR-VL-1.6-0.9B', None, None)[0m
+[32mModel files already exist. Using cached files. To redownload, please delete the directory manually: `/root/.paddlex/official_models/PaddleOCR-VL-1.6`.[0m
+[33mBucketed engine_config has no entry for resolved engine 'paddle_dynamic'; using an empty config for that engine.[0m
+[32mLoading configuration file /root/.paddlex/official_models/PaddleOCR-VL-1.6/config.json[0m
+[32mLoading weights file /root/.paddlex/official_models/PaddleOCR-VL-1.6/model.safetensors[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+[32muse GQA - num_heads: 16- num_key_value_heads: 2[0m
+/tmp/venv_paddle/lib/python3.11/site-packages/paddle/utils/decorator_utils.py:420: Warning: 
+Non compatible API. Please refer to https://www.paddlepaddle.org.cn/documentation/docs/en/develop/guides/model_convert/convert_from_pytorch/api_difference/torch/torch.split.html first.
+  warnings.warn(
+[32mLoaded weights file from disk, setting weights to model.[0m
+[32mAll model checkpoint weights were used when initializing PaddleOCRVLForConditionalGeneration.
+[0m
+[32mAll the weights of PaddleOCRVLForConditionalGeneration were initialized from the model checkpoint at /root/.paddlex/official_models/PaddleOCR-VL-1.6.
+If your task is similar to the task the model of the checkpoint was trained on, you can already use PaddleOCRVLForConditionalGeneration for predictions without further training.[0m
+[32mLoading configuration file /root/.paddlex/official_models/PaddleOCR-VL-1.6/generation_config.json[0m
+/tmp/venv_paddle/lib/python3.11/site-packages/paddle/tensor/creation.py:1088: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach(), rather than paddle.to_tensor(sourceTensor).
+  return tensor(
+/tmp/venv_paddle/lib/python3.11/site-packages/paddle/utils/decorator_utils.py:420: Warning: 
+Non compatible API. Please refer to https://www.paddlepaddle.org.cn/documentation/docs/en/develop/guides/model_convert/convert_from_pytorch/api_difference/torch/torch.max.html first.
+  warnings.warn(
+[paddle#0] 1/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.3: 26.4s, 548 ký tự | còn ~48 phút
+[paddle#0] 2/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.5: 34.6s, 782 ký tự | còn ~54 phút
+[paddle#0] 3/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.7: 27.7s, 612 ký tự | còn ~52 phút
+[paddle#0] 4/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.9: 25.6s, 563 ký tự | còn ~50 phút
+[paddle#0] 5/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.11: 28.5s, 582 ký tự | còn ~50 phút
+[paddle#0] 6/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.13: 26.9s, 556 ký tự | còn ~49 phút
+[paddle#0] 7/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.15: 25.9s, 529 ký tự | còn ~48 phút
+[paddle#0] 8/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.17: 22.1s, 309 ký tự | còn ~46 phút
+[paddle#0] 9/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.19: 27.8s, 584 ký tự | còn ~45 phút
+[paddle#0] 10/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.21: 26.7s, 548 ký tự | còn ~45 phút
+[paddle#0] 11/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.23: 22.7s, 462 ký tự | còn ~44 phút
+[paddle#0] 12/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.25: 22.3s, 416 ký tự | còn ~43 phút
+[paddle#0] 13/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.27: 7.9s, 99 ký tự | còn ~40 phút
+[paddle#0] 14/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.31: 18.8s, 337 ký tự | còn ~39 phút
+[paddle#0] 15/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.33: 18.7s, 333 ký tự | còn ~38 phút
+[paddle#0] 16/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.35: 22.3s, 399 ký tự | còn ~37 phút
+[paddle#0] 17/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.37: 17.3s, 342 ký tự | còn ~36 phút
+[paddle#0] 18/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.39: 18.1s, 354 ký tự | còn ~35 phút
+[paddle#0] 19/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.41: 19.3s, 376 ký tự | còn ~35 phút
+[paddle#0] 20/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.45: 20.6s, 385 ký tự | còn ~34 phút
+[paddle#0] 21/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.47: 21.8s, 428 ký tự | còn ~34 phút
+[paddle#0] 22/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.49: 18.8s, 370 ký tự | còn ~33 phút
+[paddle#0] 23/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.51: 17.3s, 346 ký tự | còn ~32 phút
+[paddle#0] 24/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.53: 24.2s, 402 ký tự | còn ~32 phút
+[paddle#0] 25/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.55: 16.1s, 319 ký tự | còn ~31 phút
+[paddle#0] 26/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.57: 19.0s, 383 ký tự | còn ~31 phút
+[paddle#0] 27/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.59: 21.6s, 425 ký tự | còn ~30 phút
+[paddle#0] 28/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.61: 24.9s, 430 ký tự | còn ~30 phút
+[paddle#0] 29/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.63: 23.9s, 435 ký tự | còn ~30 phút
+[paddle#0] 30/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.65: 22.9s, 460 ký tự | còn ~29 phút
+[paddle#0] 31/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.67: 24.2s, 441 ký tự | còn ~29 phút
+[paddle#0] 32/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.69: 23.9s, 458 ký tự | còn ~29 phút
+[paddle#0] 33/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.71: 24.1s, 480 ký tự | còn ~29 phút
+[paddle#0] 34/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.73: 23.7s, 501 ký tự | còn ~28 phút
+[paddle#0] 35/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.75: 20.7s, 434 ký tự | còn ~28 phút
+[paddle#0] 36/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.77: 18.8s, 400 ký tự | còn ~27 phút
+[paddle#0] 37/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.79: 23.3s, 467 ký tự | còn ~27 phút
+[paddle#0] 38/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.81: 23.1s, 441 ký tự | còn ~27 phút
+[paddle#0] 39/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.83: 192.1s, 166 ký tự | còn ~31 phút
+[paddle#0] 40/109 Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược tr.85: 202.8s, 5318 ký tự | còn ~36 phút
+[paddle#0] 41/109 Y_học_thuyết_nghi tr.2: 18.7s, 357 ký tự | còn ~35 phút
+[paddle#0] 42/109 Y_học_thuyết_nghi tr.4: 31.3s, 763 ký tự | còn ~34 phút
+[paddle#0] 43/109 Y_học_thuyết_nghi tr.6: 16.4s, 397 ký tự | còn ~34 phút
+[paddle#0] 44/109 Y_học_thuyết_nghi tr.8: 17.9s, 400 ký tự | còn ~33 phút
+[paddle#0] 45/109 Y_học_thuyết_nghi tr.10: 18.6s, 407 ký tự | còn ~32 phút
+[paddle#0] 46/109 Y_học_thuyết_nghi tr.12: 18.1s, 399 ký tự | còn ~31 phút
+[paddle#0] 47/109 Y_học_thuyết_nghi tr.14: 17.3s, 412 ký tự | còn ~30 phút
+[paddle#0] 48/109 Y_học_thuyết_nghi tr.16: 18.3s, 383 ký tự | còn ~30 phút
+[paddle#0] 49/109 Y_học_thuyết_nghi tr.18: 21.3s, 454 ký tự | còn ~29 phút
+[paddle#0] 50/109 Y_học_thuyết_nghi tr.20: 17.7s, 364 ký tự | còn ~28 phút
+[paddle#0] 51/109 Y_học_thuyết_nghi tr.22: 19.1s, 376 ký tự | còn ~28 phút
+[paddle#0] 52/109 Y_học_thuyết_nghi tr.24: 22.2s, 424 ký tự | còn ~27 phút
+[paddle#0] 53/109 Y_học_thuyết_nghi tr.26: 21.3s, 522 ký tự | còn ~27 phút
+[paddle#0] 54/109 Y_học_thuyết_nghi tr.28: 21.5s, 473 ký tự | còn ~26 phút
+[paddle#0] 55/109 Y_học_thuyết_nghi tr.30: 18.9s, 414 ký tự | còn ~25 phút
+[paddle#0] 56/109 Y_học_thuyết_nghi tr.32: 18.3s, 369 ký tự | còn ~25 phút
+[paddle#0] 57/109 Y_học_thuyết_nghi tr.34: 17.9s, 386 ký tự | còn ~24 phút
+[paddle#0] 58/109 Y_học_thuyết_nghi tr.36: 21.9s, 454 ký tự | còn ~24 phút
+[paddle#0] 59/109 Y_học_thuyết_nghi tr.38: 18.8s, 408 ký tự | còn ~23 phút
+[paddle#0] 60/109 Y_học_thuyết_nghi tr.40: 22.1s, 673 ký tự | còn ~22 phút
+[paddle#0] 61/109 Y_học_thuyết_nghi tr.42: 17.7s, 511 ký tự | còn ~22 phút
+[paddle#0] 62/109 Y_học_thuyết_nghi tr.44: 19.9s, 566 ký tự | còn ~21 phút
+[paddle#0] 63/109 Y_học_thuyết_nghi tr.46: 23.9s, 561 ký tự | còn ~21 phút
+[paddle#0] 64/109 Y_học_thuyết_nghi tr.48: 25.4s, 570 ký tự | còn ~20 phút
+[paddle#0] 65/109 Y_học_thuyết_nghi tr.50: 19.7s, 380 ký tự | còn ~20 phút
+[paddle#0] 66/109 Y_học_thuyết_nghi tr.52: 18.8s, 371 ký tự | còn ~19 phút
+[paddle#0] 67/109 Y_học_thuyết_nghi tr.54: 19.7s, 399 ký tự | còn ~19 phút
+[paddle#0] 68/109 Y_học_thuyết_nghi tr.56: 20.7s, 407 ký tự | còn ~18 phút
+[paddle#0] 69/109 Y_học_thuyết_nghi tr.58: 22.1s, 424 ký tự | còn ~18 phút
+[paddle#0] 70/109 Y_học_thuyết_nghi tr.60: 19.3s, 445 ký tự | còn ~17 phút
+[paddle#0] 71/109 Y_học_thuyết_nghi tr.62: 22.2s, 564 ký tự | còn ~17 phút
+[paddle#0] 72/109 Y_học_thuyết_nghi tr.64: 20.5s, 435 ký tự | còn ~16 phút
+[paddle#0] 73/109 Y_học_thuyết_nghi tr.66: 19.8s, 417 ký tự | còn ~16 phút
+[paddle#0] 74/109 Y_học_thuyết_nghi tr.68: 18.4s, 390 ký tự | còn ~15 phút
+[paddle#0] 75/109 Y_học_thuyết_nghi tr.70: 17.8s, 398 ký tự | còn ~15 phút
+[paddle#0] 76/109 Y_học_thuyết_nghi tr.72: 17.8s, 381 ký tự | còn ~14 phút
+[paddle#0] 77/109 Y_học_thuyết_nghi tr.74: 18.0s, 345 ký tự | còn ~14 phút
+[paddle#0] 78/109 Y_học_thuyết_nghi tr.76: 20.9s, 402 ký tự | còn ~13 phút
+[paddle#0] 79/109 Y_học_thuyết_nghi tr.78: 19.2s, 400 ký tự | còn ~13 phút
+[paddle#0] 80/109 Y_học_thuyết_nghi tr.80: 21.9s, 457 ký tự | còn ~12 phút
+[paddle#0] 81/109 Y_học_thuyết_nghi tr.82: 22.3s, 479 ký tự | còn ~12 phút
+[paddle#0] 82/109 Y_học_thuyết_nghi tr.84: 21.3s, 468 ký tự | còn ~11 phút
+[paddle#0] 83/109 Y_học_thuyết_nghi tr.86: 18.7s, 355 ký tự | còn ~11 phút
+[paddle#0] 84/109 Y_học_thuyết_nghi tr.88: 17.6s, 410 ký tự | còn ~11 phút
+[paddle#0] 85/109 Y_học_thuyết_nghi tr.90: 19.5s, 364 ký tự | còn ~10 phút
+[paddle#0] 86/109 Y_học_thuyết_nghi tr.92: 18.7s, 369 ký tự | còn ~10 phút
+[paddle#0] 87/109 Y_học_thuyết_nghi tr.94: 15.9s, 301 ký tự | còn ~9 phút
+[paddle#0] 88/109 Y_học_thuyết_nghi tr.96: 18.0s, 392 ký tự | còn ~9 phút
+[paddle#0] 89/109 Y_học_thuyết_nghi tr.98: 18.9s, 394 ký tự | còn ~8 phút
+[paddle#0] 90/109 Y_học_thuyết_nghi tr.100: 20.8s, 396 ký tự | còn ~8 phút
+[paddle#0] 91/109 Y_học_thuyết_nghi tr.102: 16.7s, 362 ký tự | còn ~7 phút
+[paddle#0] 92/109 Y_học_thuyết_nghi tr.104: 20.3s, 379 ký tự | còn ~7 phút
+[paddle#0] 93/109 Y_học_thuyết_nghi tr.106: 14.7s, 300 ký tự | còn ~7 phút
+[paddle#0] 94/109 Y_học_thuyết_nghi tr.108: 17.4s, 378 ký tự | còn ~6 phút
+[paddle#0] 95/109 Y_học_thuyết_nghi tr.110: 17.9s, 357 ký tự | còn ~6 phút
+[paddle#0] 96/109 Y_học_thuyết_nghi tr.112: 18.5s, 376 ký tự | còn ~5 phút
+[paddle#0] 97/109 Y_học_thuyết_nghi tr.114: 18.2s, 377 ký tự | còn ~5 phút
+[paddle#0] 98/109 Y_học_thuyết_nghi tr.116: 19.0s, 376 ký tự | còn ~4 phút
+[paddle#0] 99/109 Y_học_thuyết_nghi tr.118: 19.1s, 398 ký tự | còn ~4 phút
+[paddle#0] 100/109 Y_học_thuyết_nghi tr.120: 19.7s, 381 ký tự | còn ~4 phút
+[paddle#0] 101/109 Y_học_thuyết_nghi tr.122: 18.9s, 378 ký tự | còn ~3 phút
+[paddle#0] 102/109 Y_học_thuyết_nghi tr.124: 18.6s, 408 ký tự | còn ~3 phút
+[paddle#0] 103/109 Y_học_thuyết_nghi tr.126: 19.2s, 384 ký tự | còn ~2 phút
+[paddle#0] 104/109 Y_học_thuyết_nghi tr.128: 18.2s, 384 ký tự | còn ~2 phút
+[paddle#0] 105/109 Y_học_thuyết_nghi tr.130: 17.1s, 360 ký tự | còn ~2 phút
+[paddle#0] 106/109 Y_học_thuyết_nghi tr.132: 18.6s, 396 ký tự | còn ~1 phút
+[paddle#0] 107/109 Y_học_thuyết_nghi tr.134: 4.2s, 83 ký tự | còn ~1 phút
+[paddle#0] 108/109 Y_học_thuyết_nghi tr.136: 18.6s, 376 ký tự | còn ~0 phút
+[paddle#0] 109/109 Y_học_thuyết_nghi tr.138: 14.8s, 327 ký tự | còn ~0 phút

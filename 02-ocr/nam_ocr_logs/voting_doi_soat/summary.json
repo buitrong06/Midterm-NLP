@@ -1,0 +1,326 @@
+{
+  "books": [
+    "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+    "Y_học_thuyết_nghi"
+  ],
+  "pages": 224,
+  "coverage": [
+    {
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "engine": "hunyuan",
+      "records": 85,
+      "usable": 84,
+      "missing_pages": "",
+      "rejected_pages": "84"
+    },
+    {
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "engine": "paddle",
+      "records": 83,
+      "usable": 83,
+      "missing_pages": "4,6",
+      "rejected_pages": ""
+    },
+    {
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "engine": "clc",
+      "records": 85,
+      "usable": 84,
+      "missing_pages": "",
+      "rejected_pages": "85"
+    },
+    {
+      "book": "Y_học_thuyết_nghi",
+      "engine": "hunyuan",
+      "records": 139,
+      "usable": 139,
+      "missing_pages": "",
+      "rejected_pages": ""
+    },
+    {
+      "book": "Y_học_thuyết_nghi",
+      "engine": "paddle",
+      "records": 139,
+      "usable": 138,
+      "missing_pages": "",
+      "rejected_pages": "139"
+    },
+    {
+      "book": "Y_học_thuyết_nghi",
+      "engine": "clc",
+      "records": 139,
+      "usable": 138,
+      "missing_pages": "",
+      "rejected_pages": "139"
+    }
+  ],
+  "metrics": [
+    {
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "scope": "all",
+      "engine": "hunyuan",
+      "pages": 84,
+      "errors": 9247,
+      "characters": 32841,
+      "cer": 0.2815687707438872
+    },
+    {
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "scope": "all",
+      "engine": "paddle",
+      "pages": 84,
+      "errors": 16418,
+      "characters": 32841,
+      "cer": 0.4999238756432508
+    },
+    {
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "scope": "all",
+      "engine": "clc",
+      "pages": 84,
+      "errors": 16482,
+      "characters": 32841,
+      "cer": 0.50187265917603
+    },
+    {
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "scope": "all",
+      "engine": "vote",
+      "pages": 84,
+      "errors": 9790,
+      "characters": 32841,
+      "cer": 0.2981029810298103
+    },
+    {
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "scope": "common",
+      "engine": "hunyuan",
+      "pages": 81,
+      "errors": 8906,
+      "characters": 31454,
+      "cer": 0.28314363832898837
+    },
+    {
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "scope": "common",
+      "engine": "paddle",
+      "pages": 81,
+      "errors": 15031,
+      "characters": 31454,
+      "cer": 0.47787244865517897
+    },
+    {
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "scope": "common",
+      "engine": "clc",
+      "pages": 81,
+      "errors": 15821,
+      "characters": 31454,
+      "cer": 0.502988491129904
+    },
+    {
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "scope": "common",
+      "engine": "vote",
+      "pages": 81,
+      "errors": 9449,
+      "characters": 31454,
+      "cer": 0.3004069434730082
+    },
+    {
+      "book": "Y_học_thuyết_nghi",
+      "scope": "all",
+      "engine": "hunyuan",
+      "pages": 138,
+      "errors": 3328,
+      "characters": 51474,
+      "cer": 0.06465400007770913
+    },
+    {
+      "book": "Y_học_thuyết_nghi",
+      "scope": "all",
+      "engine": "paddle",
+      "pages": 138,
+      "errors": 5350,
+      "characters": 51474,
+      "cer": 0.10393596767299997
+    },
+    {
+      "book": "Y_học_thuyết_nghi",
+      "scope": "all",
+      "engine": "clc",
+      "pages": 138,
+      "errors": 8793,
+      "characters": 51474,
+      "cer": 0.17082410537358667
+    },
+    {
+      "book": "Y_học_thuyết_nghi",
+      "scope": "all",
+      "engine": "vote",
+      "pages": 138,
+      "errors": 3657,
+      "characters": 51474,
+      "cer": 0.07104557640750671
+    },
+    {
+      "book": "Y_học_thuyết_nghi",
+      "scope": "common",
+      "engine": "hunyuan",
+      "pages": 137,
+      "errors": 3328,
+      "characters": 51469,
+      "cer": 0.06466028094581204
+    },
+    {
+      "book": "Y_học_thuyết_nghi",
+      "scope": "common",
+      "engine": "paddle",
+      "pages": 137,
+      "errors": 5345,
+      "characters": 51469,
+      "cer": 0.10384891876663623
+    },
+    {
+      "book": "Y_học_thuyết_nghi",
+      "scope": "common",
+      "engine": "clc",
+      "pages": 137,
+      "errors": 8788,
+      "characters": 51469,
+      "cer": 0.1707435543725349
+    },
+    {
+      "book": "Y_học_thuyết_nghi",
+      "scope": "common",
+      "engine": "vote",
+      "pages": 137,
+      "errors": 3657,
+      "characters": 51469,
+      "cer": 0.0710524781907556
+    }
+  ],
+  "experiments": [
+    {
+      "experiment": "baseline",
+      "priority": "hunyuan,clc,paddle",
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "pages": 81,
+      "evaluated_pages": 81,
+      "errors": 9449,
+      "characters": 31454,
+      "cer": 0.3004069434730082,
+      "changed_pages": 0
+    },
+    {
+      "experiment": "baseline",
+      "priority": "hunyuan,clc,paddle",
+      "book": "Y_học_thuyết_nghi",
+      "pages": 138,
+      "evaluated_pages": 137,
+      "errors": 3657,
+      "characters": 51469,
+      "cer": 0.0710524781907556,
+      "changed_pages": 0
+    },
+    {
+      "experiment": "clc_first",
+      "priority": "clc,hunyuan,paddle",
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "pages": 81,
+      "evaluated_pages": 81,
+      "errors": 9449,
+      "characters": 31454,
+      "cer": 0.3004069434730082,
+      "changed_pages": 0
+    },
+    {
+      "experiment": "clc_first",
+      "priority": "clc,hunyuan,paddle",
+      "book": "Y_học_thuyết_nghi",
+      "pages": 138,
+      "evaluated_pages": 137,
+      "errors": 3657,
+      "characters": 51469,
+      "cer": 0.0710524781907556,
+      "changed_pages": 0
+    },
+    {
+      "experiment": "paddle_first",
+      "priority": "paddle,hunyuan,clc",
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "pages": 81,
+      "evaluated_pages": 81,
+      "errors": 9485,
+      "characters": 31454,
+      "cer": 0.30155147199084376,
+      "changed_pages": 1
+    },
+    {
+      "experiment": "paddle_first",
+      "priority": "paddle,hunyuan,clc",
+      "book": "Y_học_thuyết_nghi",
+      "pages": 138,
+      "evaluated_pages": 137,
+      "errors": 3677,
+      "characters": 51469,
+      "cer": 0.0714410616099011,
+      "changed_pages": 6
+    }
+  ],
+  "timing": [
+    {
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "engine": "hunyuan",
+      "timed_records": 85,
+      "total_seconds": 2208.7,
+      "mean_seconds": 25.984705882352937
+    },
+    {
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "engine": "paddle",
+      "timed_records": 83,
+      "total_seconds": 2098.0,
+      "mean_seconds": 25.27710843373494
+    },
+    {
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "engine": "clc",
+      "timed_records": 85,
+      "total_seconds": 463.6,
+      "mean_seconds": 5.4541176470588235
+    },
+    {
+      "book": "Y_học_thuyết_nghi",
+      "engine": "hunyuan",
+      "timed_records": 139,
+      "total_seconds": 3017.1,
+      "mean_seconds": 21.705755395683454
+    },
+    {
+      "book": "Y_học_thuyết_nghi",
+      "engine": "paddle",
+      "timed_records": 139,
+      "total_seconds": 2919.2,
+      "mean_seconds": 21.001438848920863
+    },
+    {
+      "book": "Y_học_thuyết_nghi",
+      "engine": "clc",
+      "timed_records": 139,
+      "total_seconds": 693.3,
+      "mean_seconds": 4.987769784172661
+    }
+  ],
+  "changed_pages": 17,
+  "manual_counts": {
+    "vote": 13,
+    "ca_hai_sai": 5,
+    "tham_chieu": 12
+  },
+  "manual_context_missing": [],
+  "agreement": {
+    "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược": 0.44129448655644227,
+    "Y_học_thuyết_nghi": 0.8267538495440264
+  }
+}

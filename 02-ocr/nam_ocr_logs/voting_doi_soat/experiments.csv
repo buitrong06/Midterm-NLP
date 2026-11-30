@@ -1,0 +1,7 @@
+﻿experiment,priority,book,pages,evaluated_pages,errors,characters,cer,changed_pages
+baseline,"hunyuan,clc,paddle",Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược,81,81,9449,31454,0.3004069434730082,0
+baseline,"hunyuan,clc,paddle",Y_học_thuyết_nghi,138,137,3657,51469,0.0710524781907556,0
+clc_first,"clc,hunyuan,paddle",Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược,81,81,9449,31454,0.3004069434730082,0
+clc_first,"clc,hunyuan,paddle",Y_học_thuyết_nghi,138,137,3657,51469,0.0710524781907556,0
+paddle_first,"paddle,hunyuan,clc",Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược,81,81,9485,31454,0.30155147199084376,1
+paddle_first,"paddle,hunyuan,clc",Y_học_thuyết_nghi,138,137,3677,51469,0.0714410616099011,6

@@ -1,0 +1,62 @@
+[
+  {
+    "source": "05_Bai_Nop/Bùi_Nguyễn_Đức_Trọng/ocr_raw/Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược/clc_shard0.jsonl",
+    "sha256": "fc862354f0a2795a0eaf9400de525a9d5b8323881d4751c902082b1476cd28af",
+    "role": "raw_source"
+  },
+  {
+    "source": "05_Bai_Nop/Bùi_Nguyễn_Đức_Trọng/ocr_raw/Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược/hunyuan_shard0.jsonl",
+    "sha256": "5b3b2bb6b03b305e5199701306e749caa3258d3090d323dfa9ccb0c80efbc92e",
+    "role": "raw_source"
+  },
+  {
+    "source": "05_Bai_Nop/Bùi_Nguyễn_Đức_Trọng/ocr_raw/Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược/hunyuan_shard1.jsonl",
+    "sha256": "653ae073ba744088b5744b63295785017d8e09e8f406cdc34607cbe53fdae89a",
+    "role": "raw_source"
+  },
+  {
+    "source": "05_Bai_Nop/Bùi_Nguyễn_Đức_Trọng/ocr_raw/Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược/paddle_shard0.jsonl",
+    "sha256": "ca6475f0554c9c50f395b461557a613bbac2638c843ff9543a684e79ef35da2b",
+    "role": "raw_source"
+  },
+  {
+    "source": "05_Bai_Nop/Bùi_Nguyễn_Đức_Trọng/ocr_raw/Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược/paddle_shard1.jsonl",
+    "sha256": "fd7d47711e8c4b0f0620292f863bdf3257e3bb594eb016be31d58096f878a280",
+    "role": "raw_source"
+  },
+  {
+    "source": "05_Bai_Nop/Bùi_Nguyễn_Đức_Trọng/ocr_raw/Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược/vote_shard0.jsonl",
+    "sha256": "87a79d02c9b3fb3569780367bf84b63261bbc3a9712bf88188ed0572e5cc2053",
+    "role": "previous_vote"
+  },
+  {
+    "source": "05_Bai_Nop/Bùi_Nguyễn_Đức_Trọng/ocr_raw/Y_học_thuyết_nghi/clc_shard0.jsonl",
+    "sha256": "6f8651e00f97c9be2d407749be8f34af5b8a24be0246d14ef4af10e08d8e9b32",
+    "role": "raw_source"
+  },
+  {
+    "source": "05_Bai_Nop/Bùi_Nguyễn_Đức_Trọng/ocr_raw/Y_học_thuyết_nghi/hunyuan_shard0.jsonl",
+    "sha256": "85d4c5f32b6565fd7fd5de092a0ffa2c3328330a33ed03d0e98bd252c3c9b32e",
+    "role": "raw_source"
+  },
+  {
+    "source": "05_Bai_Nop/Bùi_Nguyễn_Đức_Trọng/ocr_raw/Y_học_thuyết_nghi/hunyuan_shard1.jsonl",
+    "sha256": "98ee829643cd483a149d0edea7e3b304baffc38dee21807f59909220daf39832",
+    "role": "raw_source"
+  },
+  {
+    "source": "05_Bai_Nop/Bùi_Nguyễn_Đức_Trọng/ocr_raw/Y_học_thuyết_nghi/paddle_shard0.jsonl",
+    "sha256": "e3cef2bc307d76d3ddbafa03ae5478667babb78b33631db82a3761c31369637c",
+    "role": "raw_source"
+  },
+  {
+    "source": "05_Bai_Nop/Bùi_Nguyễn_Đức_Trọng/ocr_raw/Y_học_thuyết_nghi/paddle_shard1.jsonl",
+    "sha256": "3b1d9916fbcfef96585ba2e66e93cd48cd88a02a7f712ece3c11acb71a5b5f8c",
+    "role": "raw_source"
+  },
+  {
+    "source": "05_Bai_Nop/Bùi_Nguyễn_Đức_Trọng/ocr_raw/Y_học_thuyết_nghi/vote_shard0.jsonl",
+    "sha256": "ecf370e070f26298d4bd8b0f94d3a77b62d63dba46d6c66943fe5f63bfa3b966",
+    "role": "previous_vote"
+  }
+]
