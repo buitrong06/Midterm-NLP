@@ -1,0 +1,21 @@
+golden.jsonl: 1233 trang | cuốn chấm dịch: Đan_Khê_tâm_pháp (161 trang)
+Engine tìm thấy: ['clc', 'hunyuan', 'paddle', 'vote'] | đang đo: vote
+sách                                                          CER   số chữ
+Tân_san_phổ_tế_lương_phương                                 0.075    41503
+Tĩnh_Vân_Trai_tập_nghiệm_phương                             0.214    48039
+TỔNG                                                        0.149    89542
+
+Trang có golden mà nhóm chưa OCR (tính CER = 1): 0 []
+10 trang CER cao nhất:
+(0.464, 'Tân_san_phổ_tế_lương_phương__p115')
+(0.411, 'Tĩnh_Vân_Trai_tập_nghiệm_phương__p46')
+(0.408, 'Tĩnh_Vân_Trai_tập_nghiệm_phương__p98')
+(0.388, 'Tĩnh_Vân_Trai_tập_nghiệm_phương__p35')
+(0.379, 'Tĩnh_Vân_Trai_tập_nghiệm_phương__p75')
+(0.36, 'Tĩnh_Vân_Trai_tập_nghiệm_phương__p95')
+(0.348, 'Tĩnh_Vân_Trai_tập_nghiệm_phương__p57')
+(0.339, 'Tân_san_phổ_tế_lương_phương__p116')
+(0.333, 'Tĩnh_Vân_Trai_tập_nghiệm_phương__p82')
+(0.331, 'Tĩnh_Vân_Trai_tập_nghiệm_phương__p58')
+test_dich  : KHÔNG THẤY -> bỏ qua
+test_chuoi : KHÔNG THẤY -> bỏ qua

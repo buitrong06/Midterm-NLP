@@ -1,0 +1,138 @@
+# nlp-midterm-ocr-paddle-vl | 159 dòng log | thời lượng phiên ≈ 0:56:49
+
+Đã đối chiếu SHA-256 của hai PDF gốc.
+> /usr/bin/python3 -m pip install -q pypdfium2 uv
+
+> /usr/bin/python3 -m uv venv --seed --python 3.11 /tmp/venv_paddle
+ + setuptools==84.2.1
+ + wheel==0.48.0
+Activate with: source /tmp/venv_paddle/bin/activate
+> /tmp/venv_paddle/bin/python -m pip install -q "paddlepaddle-gpu==3.2.1" -i https://www.paddlepaddle.org.cn/packages/stable/cu126/ --extra-index-url ht
+
+> /tmp/venv_paddle/bin/python -m pip install -q "paddleocr[doc-parser]" pypdfium2 pillow
+
+> /tmp/venv_paddle/bin/python -c "import paddle; paddle.utils.run_check()"
+I1123 09:07:30.695749   150 process_group_nccl.cc:162] ProcessGroupNCCL destruct 
+I1123 09:07:30.700500   151 process_group_nccl.cc:162] ProcessGroupNCCL destruct 
+I1123 09:07:30.745702   168 tcp_store.cc:292] receive shutdown event and so quit from MasterDaemon run loop
+Writing /kaggle/working/ocr_worker.py
+Tân_san_phổ_tế_lương_phương                          121 trang
+Tĩnh_Vân_Trai_tập_nghiệm_phương                      120 trang
+Tổng 241 trang, 2 GPU
+Nạp lại 0 file kết quả cũ
+Tân_san_phổ_tế_lương_phương — trang 41: 7 khung: 1.vertical_text, 2.vertical_text, 3.vertical_text, 4.number, 5.vertical_text, 6.vertical_text, 7.vertical_text
+Tĩnh_Vân_Trai_tập_nghiệm_phương — trang 41: 10 khung: 1.vertical_text, 2.vertical_text, 3.vertical_text, 4.vertical_text, 5.vertical_text, 6.vertical_text, 7.vertical_text, 8.vertical_text, 9.number, 10.header
+Tân_san_phổ_tế_lương_phương — trang 61: 9 khung: 1.paragraph_title, 2.vertical_text, 3.vertical_text, 4.vertical_text, 5.vertical_text, 6.vertical_text, 7.vertical_text, 8.vertical_text, 9.vertical_text
+--- Tân_san_phổ_tế_lương_phương — trang 41 (21.4s) ---
+凍瘡
+冬瓜皮
+茄根煎
+水洗
+鴿子屎煎
+水洗俱效
+于足凍裂 蘿筍㓜空貯滿柏油火上熬透冷擦
+又方見
+杖傷下
+瘰癧
+并結梭在
+胸者俱治
+生何首烏日日嚼食外用葉研爛敷 又方
+野菊根搗爛酒煎服以渣敷自消 又夏枯草當茶飲 又
+方 真川貝母
+去心
+八兩
+竹瀝
+兩大碗淡
+竹者更佳
+取生竹截作每段尺餘
+長水浸一二日去兩頭節用兩磚架起中用炭火炙則竹瀝
+從兩頭流出 以貝母入竹瀝浸透取出隂乾再浸再乾以
+瀝盡爲度研成細末每日食遠後淡薑湯服二錢四十日必
+愈 潰者以濃茶蘸青紬洗不必貼膏藥肌膚如舊並無癥
+瘡毒 各症
+著漢良才
+痕又方肥皂子仁去黑皮夏枯草斤玄参共為細末蜜丸桐子大食遠後每服三錢至重者二劑必愈忌食栗子猪頭肉肝腸醋及一切發物
+擦癧潰爛
+荆芥梗煎濃湯溫洗良久看爛處紫黑以針刺去
+血再洗三四次用樟腦雄黃等分爲末麻油調掃出毒水次
+日再洗再掃以愈爲度即延至胸前腋下及兩肩四五年
+不愈者俱治其效如神愈後未遠戒食羊肉
+頭頸後結核或赤腫硬痛生山藥一條去皮菟麻子二個同
+研貼極效愈後戒食鱔魚
+
+--- Tĩnh_Vân_Trai_tập_nghiệm_phương — trang 41 (20.6s) ---
+預製以救人最效
+治膈食屡驗方
+小兒腔變面
+以陰陽瓦燈焦
+存性研細末
+陳酒送下
+即愈神故
+治反胃轉食方大雪梨以
+利入梨肉濕氣包四五重煨熟食神
+法朝食暮止暮食朝止方
+此胃而然非胃寒也人錯治始固效
+熟地四兩 棗皮三兩二味用水五碗煎至一碗加肉桂之微盛煎至
+七分一氣定心服之二日一劑十日即愈 又有食物下喉內即吐者
+乃胃中筋極也亦由脾胃火症也亦用此方但不加肉桂而加麥門五
+減煎服亦十日即愈後用六味地黃花吞服二日則血不散矣神方
+也若湿热而吐乃中有蟲已俗以知為濕熱之症吐必有痰涎先作
+積氣者是也用黑鹽尿加八童便並菜汁少許即愈
+九仙奪命世
+浴潤胃噎食
+其效如神
+人参
+甘草
+冬
+戊
+南木香
+南星
+靈藥各
+二枚
+羊辰
+五
+五
+祝党
+白
+簽
+微
+豆豉
+冬
+同
+厚朴
+麥
+五
+五
+以上九味為末以人參厚朴為均調糊為
+丸每服一兩用平胃數煎湯送下直加山查名十聖摩令丹加糧越
+肉尤效切忌滿般生冷及酒無有不效者屋安驗
+定心丸治食物不下或無味腹中飽悶隔食隔音翻胃嘔吐惡
+心痛肚疼氣脹濕腹虛滯一切背滃
+
+[  2.0 phút] [paddle#0] 7/118 Tân_san_phổ_tế_lương_phương tr.15: 18.7s, 417 ký tự | còn ~27 phút | [paddle#1] 7/118 Tân_san_phổ_tế_lương_phương tr.16: 16.9s, 396 ký tự | còn ~27 phút
+[  4.0 phút] [paddle#0] 13/118 Tân_san_phổ_tế_lương_phương tr.27: 17.2s, 405 ký tự | còn ~29 phút | [paddle#1] 13/118 Tân_san_phổ_tế_lương_phương tr.28: 18.6s, 434 ký tự | còn ~29 phút
+[  6.0 phút] [paddle#0] 19/118 Tân_san_phổ_tế_lương_phương tr.39: 21.2s, 470 ký tự | còn ~29 phút | [paddle#1] 19/118 Tân_san_phổ_tế_lương_phương tr.40: 21.6s, 458 ký tự | còn ~29 phút
+[  8.0 phút] [paddle#0] 26/118 Tân_san_phổ_tế_lương_phương tr.55: 16.5s, 363 ký tự | còn ~27 phút | [paddle#1] 26/118 Tân_san_phổ_tế_lương_phương tr.54: 19.1s, 413 ký tự | còn ~28 phút
+[ 10.0 phút] [paddle#0] 32/118 Tân_san_phổ_tế_lương_phương tr.69: 19.2s, 410 ký tự | còn ~26 phút | [paddle#1] 32/118 Tân_san_phổ_tế_lương_phương tr.66: 19.9s, 427 ký tự | còn ~26 phút
+[ 12.0 phút] [paddle#0] 39/118 Tân_san_phổ_tế_lương_phương tr.83: 17.5s, 404 ký tự | còn ~24 phút | [paddle#1] 39/118 Tân_san_phổ_tế_lương_phương tr.80: 18.9s, 410 ký tự | còn ~24 phút
+[ 14.0 phút] [paddle#0] 45/118 Tân_san_phổ_tế_lương_phương tr.95: 17.4s, 414 ký tự | còn ~22 phút | [paddle#1] 45/118 Tân_san_phổ_tế_lương_phương tr.92: 18.7s, 407 ký tự | còn ~22 phút
+[ 16.0 phút] [paddle#0] 52/118 Tân_san_phổ_tế_lương_phương tr.109: 17.5s, 378 ký tự | còn ~20 phút | [paddle#1] 51/118 Tân_san_phổ_tế_lương_phương tr.104: 20.7s, 426 ký tự | còn ~21 phút
+[ 18.0 phút] [paddle#0] 57/118 Tân_san_phổ_tế_lương_phương tr.119: 25.3s, 425 ký tự | còn ~19 phút | [paddle#1] 57/118 Tân_san_phổ_tế_lương_phương tr.116: 28.6s, 497 ký tự | còn ~19 phút
+[ 20.0 phút] [paddle#0] 63/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.10: 22.3s, 543 ký tự | còn ~17 phút | [paddle#1] 57/118 Tân_san_phổ_tế_lương_phương tr.116: 28.6s, 497 ký tự | còn ~19 phút
+[ 22.0 phút] [paddle#0] 68/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.20: 24.1s, 572 ký tự | còn ~16 phút | [paddle#1] 60/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.1: 19.0s, 361 ký tự | còn ~21 phút
+[ 24.0 phút] [paddle#0] 73/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.30: 19.9s, 434 ký tự | còn ~14 phút | [paddle#1] 66/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.13: 25.5s, 645 ký tự | còn ~19 phút
+[ 26.0 phút] [paddle#0] 73/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.30: 19.9s, 434 ký tự | còn ~14 phút | [paddle#1] 71/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.23: 20.1s, 451 ký tự | còn ~17 phút
+[ 28.0 phút] [paddle#0] 78/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.40: 19.9s, 434 ký tự | còn ~14 phút | [paddle#1] 78/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.37: 19.5s, 436 ký tự | còn ~14 phút
+[ 30.0 phút] [paddle#0] 80/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.44: 17.0s, 389 ký tự | còn ~13 phút | [paddle#1] 84/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.51: 19.0s, 454 ký tự | còn ~12 phút
+[ 32.0 phút] [paddle#0] 81/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.46: 199.5s, 333 ký tự | còn ~14 phút | [paddle#1] 91/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.65: 18.3s, 372 ký tự | còn ~9 phút
+[ 34.0 phút] [paddle#0] 86/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.56: 17.1s, 401 ký tự | còn ~12 phút | [paddle#1] 97/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.77: 19.5s, 420 ký tự | còn ~7 phút
+[ 36.0 phút] [paddle#0] 86/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.56: 17.1s, 401 ký tự | còn ~12 phút | [paddle#1] 103/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.89: 23.0s, 490 ký tự | còn ~5 phút
+[ 38.0 phút] [paddle#0] 91/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.66: 21.4s, 462 ký tự | còn ~11 phút | [paddle#1] 109/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.101: 20.3s, 430 ký tự | còn ~3 phút
+[ 40.0 phút] [paddle#0] 98/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.80: 18.4s, 443 ký tự | còn ~8 phút | [paddle#1] 116/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.115: 17.9s, 319 ký tự | còn ~1 phút
+[ 42.0 phút] [paddle#0] 103/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.90: 21.4s, 504 ký tự | còn ~6 phút | [paddle#1] 118/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.119: 18.8s, 418 ký tự | còn ~0 phút
+[ 44.0 phút] [paddle#0] 110/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.104: 19.1s, 422 ký tự | còn ~3 phút | [paddle#1] 118/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.119: 18.8s, 418 ký tự | còn ~0 phút
+[ 46.0 phút] [paddle#0] 116/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.116: 20.4s, 411 ký tự | còn ~1 phút | [paddle#1] 118/118 Tĩnh_Vân_Trai_tập_nghiệm_phương tr.119: 18.8s, 418 ký tự | còn ~0 phút
+Tân_san_phổ_tế_lương_phương                        121/121 trang
+Tĩnh_Vân_Trai_tập_nghiệm_phương                    120/120 trang
+
+Kết quả: /kaggle/working/txt/*.txt và txt.zip. Thiếu trang (hết giờ / lỗi): *Add Input* = Output của phiên này rồi Run All lại, trang đã xong không chạy lại.
