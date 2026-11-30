@@ -15,6 +15,10 @@ Mỗi ô cộng trường sec của các trang có số đo, làm tròn đến g
 | Huỳnh Chí Tôn | Thiên kim bảo yếu | 211 | 00:37:12 | 00:51:46 | 00:20:14 |
 | Huỳnh Chí Tôn | Đậu trúng tạp chứng | 85 | 00:37:05 | 00:36:45 | 00:11:50 |
 
+Tổng số bản ghi có thời gian là **1.233 CLC**, **1.232 Hunyuan** và **1.230 Paddle**. Thời gian cộng theo trang lần lượt là **9.694,4**, **27.890,9** và **28.926,4 giây**. [CSV theo sách và model](ocr_timings_all_10_books.csv)
+
+Paddle Kinh trị dùng shard bàn giao sau chạy bù, gồm 85 trang. [Log đối soát 83 trang trước chạy bù](nam_ocr_logs/README.md)
+
 Ba sách của Tôn có tổng **6.504,9 giây** Hunyuan trên 397 trang. Phiên PaddleOCR-VL trên hai GPU T4 mất **1 giờ 11 phút 13 giây** tính đến dòng xuất HTML cuối trong log. Tổng Paddle cộng theo trang là **7.298,3 giây**. [Log phiên và shard timing](ton_ocr_logs/README.md)
 
 Hai sách của Chương cũng chạy chung trong một phiên mỗi engine. Thời lượng theo log Kaggle:

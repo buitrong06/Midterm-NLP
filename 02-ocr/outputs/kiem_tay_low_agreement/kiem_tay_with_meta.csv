@@ -1,0 +1,31 @@
+id,ngu_canh,vote,tham_chieu,clc,hunyuan,paddle,ben_dung,ghi_chu,_owner,_group,_source
+Gia_giảm_thập_tam_phương__p70,一夜百晒乾又【浸】三日煖煖黑防,浸,後,(không có),浸,浸,vote,Ảnh thể hiện 乾又浸三日.,Trọng,unchanged_vs_archived_vote,TRONG_NLP#27
+Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7__p58,參和為君化以【肆尊】加枳实青皮山,肆尊,辣蓴,(không có),肆尊,輝導,ca_hai_sai,Đọc đúng: 以四君加枳實青皮; ký tự là 四君.,Trọng,unchanged_vs_archived_vote,TRONG_NLP#14
+Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7__p52,温酒下五六十【氏】或塩場亦耳神,氏,凡,嗇,氏,匹,ca_hai_sai,Đọc đúng: 五六十丸; ký tự là 丸.,Trọng,unchanged_vs_archived_vote,TRONG_NLP#12
+Gia_giảm_thập_tam_phương__p17,痛者復元通氣【散】治無頭疽疔腫,散,㪚,散,㪚,散,vote,Tiêu đề là 復元通氣散; ký tự cuối là 散.,Trọng,unchanged_vs_archived_vote,TRONG_NLP#21
+Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7__p78,所謂九虫者著【曰】食人商藏曰伏,曰,𰀄,豆,曰,巨,vote,Ảnh thể hiện 所謂九蟲者一曰伏蟲; có 曰 rõ.,Trọng,unchanged_vs_archived_vote,TRONG_NLP#20
+Gia_giảm_thập_tam_phương__p7,姜水煎服槐花【㪚】治腸凡藏毒下,㪚,散,㪚,㪚,散,tham_chieu,Tiêu đề là 槐花散.,Trọng,unchanged_vs_archived_vote,TRONG_NLP#26
+Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược__p57,刂甘草二刄加白术二,刄,可,,,,ca_hai_sai,"Kiểm tay Nam (ảnh scan anh_kiem_tay/, dong 5, kiểu replace).",Nam,unchanged_vs_archived_vote,Nam_NLP#5
+Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược__p80,下一治脾𭻃不和腷漲,𭻃,胃,,,,tham_chieu,"Kiểm tay Nam (ảnh scan anh_kiem_tay/, dong 25, kiểu replace).",Nam,unchanged_vs_archived_vote,Nam_NLP#25
+Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược__p61,汁竹茹竹诬益服風痰吐,诬益,酒蒸,,,,tham_chieu,"Kiểm tay Nam (ảnh scan anh_kiem_tay/, dong 4, kiểu replace).",Nam,unchanged_vs_archived_vote,Nam_NLP#4
+Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược__p37,下乾姜湯治下痢出,,口,,,,vote,"Kiểm tay Nam (ảnh scan anh_kiem_tay/, dong 23, kiểu insert).",Nam,unchanged_vs_archived_vote,Nam_NLP#23
+Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược__p53,番黑猺鼍爭爭罨共秘峪虎,爭爭罨,爐罨爐,,,,ca_hai_sai,"Kiểm tay Nam (ảnh scan anh_kiem_tay/, dong 28, kiểu replace).",Nam,unchanged_vs_archived_vote,Nam_NLP#28
+Y_học_thuyết_nghi__p49,水不及四椎有滿涸坑,椎,維,,,,tham_chieu,"Kiểm tay Nam (ảnh scan anh_kiem_tay/, dong 18, kiểu replace).",Nam,unchanged_vs_archived_vote,Nam_NLP#18
+Hoạt_thế_lương_phương__p46,籤自身不知度【全】憑聖力难恐逢,全,仝,全,全,全,vote,"Ảnh ghi 全憑, thấy 王 dưới mái của 全.",Tôn,unchanged_vs_archived_vote,outputs#3
+Đậu_trúng_tạp_chứng__p43,薩底蓮絏烯枯【㘴】同欒冬花皋同,㘴,亾,匠,㘴,臣,ca_hai_sai,"Sau 枯 là ký hiệu dạng 匹 có khung hở bên phải, ngay trước 同. Khác hai phương án.",Tôn,unchanged_vs_archived_vote,outputs#19
+Đậu_trúng_tạp_chứng__p24,磨鹿葦犀角服【放】家傳碾砂硃砂,放,汉,放,放,故,ca_hai_sai,"Trước 家傳 là hai chữ nhỏ đóng khung 又方, đặt ngang. Cả hai phương án đều gộp thành một chữ.",Tôn,unchanged_vs_archived_vote,outputs#14
+Hoạt_thế_lương_phương__p36,浅石生枯若叁【浅】淡豆鼓壺用右,浅,成,底,浅,(không có),khong_ro,"Giữa 叁 và 淡豆. Dạng viết tắt, không xác định chắc bộ bên trái.",Tôn,unchanged_vs_archived_vote,outputs#2
+Hoạt_thế_lương_phương__p22,大危劇南星式【浅】白苓陳皮水娄,浅,㶸,疾,浅,紫,khong_ro,"Sau 式, trước 白苓. Chữ hẹp, nét bên trái và chân chữ không đủ rõ.",Tôn,unchanged_vs_archived_vote,outputs#1
+Đậu_trúng_tạp_chứng__p81,宗喻嘉言先生【温】補脾肾是又共,温,湿,温,湿,溫,vote,"Cột ghi 先生溫補. Chữ trước 補 có dạng 溫, tương ứng 温.",Tôn,unchanged_vs_archived_vote,outputs#30
+Tĩnh_Vân_Trai_tập_nghiệm_phương__p102,不語如醉名曰【此】潰延醫治之百,此,血,𬼘,血,此,tham_chieu,Hai cột nối thành 名曰血潰. Ảnh có chữ 血 cuối cột.,Chương,unchanged_vs_archived_vote,Chuong_NLP#7
+Tĩnh_Vân_Trai_tập_nghiệm_phương__p109,洗二十日後用【乳】若浚藥白石脂,乳,亂,乳,亂,乳,vote,"Ở cột 人面瘡, sau 洗二十日後用 là 乳.",Chương,unchanged_vs_archived_vote,Chuong_NLP#8
+Tĩnh_Vân_Trai_tập_nghiệm_phương__p55,腿足必脚屈弱【向】举體轉筋肢節,向,而,向,而,向,tham_chieu,Đầu cột kế tiếp ghi 屈弱而拳體. Chữ nối là 而.,Chương,unchanged_vs_archived_vote,Chuong_NLP#18
+Tĩnh_Vân_Trai_tập_nghiệm_phương__p69,麥門冬黄茋蜜【煉】身炒黄芩白芍,煉,𧼪,姊,煉,婦,khong_ro,"Đã khoanh chữ nhỏ trong cột 麥門冬、黄茋, ngay trước 身炒黄芩. Dấu đỏ và nét chồng lên nhau nên chưa phân biệt chắc.",Chương,unchanged_vs_archived_vote,Chuong_NLP#21
+Tân_san_phổ_tế_lương_phương__p109,盃盖之用帕縛【縶】片刻即通治肚,縶,繄,𦂳,縶,縻,ca_hai_sai,Cột giữa ảnh ghi 縛緊片刻. CLC giữ dị thể 𦂳; voting và golden dùng chữ khác.,Chương,unchanged_vs_archived_vote,Chuong_NLP#1
+Tĩnh_Vân_Trai_tập_nghiệm_phương__p58,梧子大每服一【减】治夜不得睡用,减,歲,减,减,减,ca_hai_sai,Ảnh ghi 大每服一錢. Cả hai bản đều thay sai đơn vị.,Chương,unchanged_vs_archived_vote,Chuong_NLP#19
+Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7__p28,云腹痛師弦傷【壹用】本事曰用供作,壹用,臺同,与用,壹用,長用,ca_hai_sai,"Cột giữa ảnh ghi 元戎云腹痛脈弦傷...用本事: chữ thứ hai rõ là 用 (tham chiếu 同 sai), chữ đầu nét mờ dạng 臺/壹 không khớp hẳn cả hai vế.",Trọng,changed_vs_archived_vote,low_agreement_final
+Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7__p84,歲雨虫号廿当【与】前同極号五百,与,方,号,与,當,vote,"Chú nhỏ cột trái dưới 二十丸日三服 ghi rõ 当与前同 (chữ 与 viết giản/thảo rõ nét, khác chữ 方 ở dòng 極方 bên dưới); vote đúng.",Trọng,changed_vs_archived_vote,low_agreement_final
+Y_học_thuyết_nghi__p58,湿令而風至風【能腾温】則反矣人爲得,能腾温,肚膊濕,能膊惟,能腾温,註膚濕,ca_hai_sai,"Chú nhỏ cột phải dưới 寒以至反者孕乃死 ghi rõ 由濕令而風至風能勝濕則反矣 (cụm 能勝濕). Vote sai 2 chữ (腾温), tham chiếu sai 2 chữ (肚膊).",Nam,changed_vs_archived_vote,low_agreement_final
+Đậu_trúng_tạp_chứng__p40,這冷肾囊揪吏【初栖】空群脉趨或我,初栖,𥘉輒,𥘉栖,初栖,初秞,ca_hai_sai,Văn bản Nôm ghi 初秞 (bộ 禾 bên trái rất rõ). Vote đọc nhầm bộ 木 thành 栖; tham chiếu đọc nhầm thành 𥘉輒.,Tôn,changed_vs_archived_vote,low_agreement_final
+Tĩnh_Vân_Trai_tập_nghiệm_phương__p70,花一錢半家用【黄】者量使浸物乾,黄,青,(lệch đoạn),黄,黄,tham_chieu,"Chú nhỏ dưới 甘菊花 ghi 一錢半家園青者佳. Cuối cột nhỏ bên phải rõ là chữ 青 (trên 龶 dưới 月); tham chiếu đúng, vote nhầm thành 黄.",Chương,changed_vs_archived_vote,low_agreement_final
+Tĩnh_Vân_Trai_tập_nghiệm_phương__p73,多是出牙以胡【檳榔】花椒妙治走馬,檳榔,撲探,樓控,檳榔,楹撲,ca_hai_sai,Cột trái sau 疼多是虫牙 ghi 以胡椒…花椒妙 (chữ đầu là 椒 giống 花椒 bên dưới). Cả vote (檳榔) và tham chiếu (撲探) đều đọc sai.,Chương,changed_vs_archived_vote,low_agreement_final

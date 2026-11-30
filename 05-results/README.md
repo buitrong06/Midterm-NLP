@@ -12,6 +12,8 @@
 | test_dich | 161 | 620/620 | 46,22 | 46,30 | 0 |
 | test_chuoi | 161 | 619/619 | 46,12 | 46,20 | 0 |
 
+[CSV kiểm tay 30 vị trí](kiem_tay.csv) · [Nguồn nhãn, ảnh và kiểm chứng 5 trang CER](../02-ocr/outputs/kiem_tay_low_agreement/README.md)
+
 ## Thư mục con
 
 - [dich](dich/README.md) — dich.

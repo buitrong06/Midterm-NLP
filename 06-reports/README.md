@@ -1,6 +1,6 @@
 # Báo cáo Việt và Anh
 
-Các phiên bản báo cáo PDF, Markdown và nguồn LaTeX. Dùng bảng kết quả hiện tại trong 05-results để đối chiếu các điểm thay đổi sau khi báo cáo được biên dịch.
+Dùng [báo cáo tiếng Anh đã đồng bộ](report_latex_en/CV07_Midterm_Report_EN.pdf) và [minh chứng kiểm tay](../02-ocr/outputs/kiem_tay_low_agreement/README.md) cho kết quả chốt. Các bản PDF, Markdown và LaTeX tiếng Việt bên dưới lưu tiến độ các phiên bản trước.
 
 ## Thư mục con
 
