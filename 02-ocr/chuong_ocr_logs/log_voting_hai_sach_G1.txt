@@ -1,0 +1,22 @@
+sách                                               trang  model                      <3 model  đồng ý
+Tân_san_phổ_tế_lương_phương                          121  clc,hunyuan,paddle                0     81%
+Tĩnh_Vân_Trai_tập_nghiệm_phương                      120  clc,hunyuan,paddle                0     58%
+
+'đồng ý' = tỉ lệ chữ mà mọi model đọc giống nhau. Output: ocr_raw/ (đủ các model + vote), txt/ từ bản voting.
+sách                                               số trang       clc   hunyuan    paddle      vote
+Tân_san_phổ_tế_lương_phương                             121     0.173     0.073     0.134     0.075
+Tĩnh_Vân_Trai_tập_nghiệm_phương                         120     0.370     0.204     0.307     0.214
+Chỉ so trên các trang mà mọi model của sách đó đều có kết quả, để không model nào bị thiệt vì thiếu trang.
+Lưu ý: chữ Hán tham chiếu được đọc bằng HunyuanOCR nên HunyuanOCR có lợi thế khi so; chỗ voting khác tham chiếu
+cần mở ảnh trang xem bên nào đúng, dùng file kiem_tay.csv ở cell dưới.
+Có 9322 chỗ bản voting khác chữ tham chiếu, đã lấy ngẫu nhiên 30 chỗ vào kiem_tay.csv.
+Mở ảnh từng trang, tìm đoạn ở cột ngu_canh, điền cột ben_dung: vote, tham_chieu, ca_hai_sai hoặc khong_ro.
+Voting: 241/241 trang có kết quả, 241 trang đủ ba model.
+hunyuan: 241/241 trang hợp lệ
+clc: 241/241 trang hợp lệ
+paddle: 241/241 trang hợp lệ
+Đồng thuận theo cặp trên 241 trang chung có chữ Hán:
+clc / hunyuan: 72.79%
+clc / paddle: 70.09%
+hunyuan / paddle: 78.22%
+Đã ghi ocr_evaluation.json và txt.zip.

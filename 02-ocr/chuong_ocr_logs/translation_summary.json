@@ -1,0 +1,50 @@
+{
+ "status": "complete_after_post_editing",
+ "run_id": "7a9e71cafb7d0e45",
+ "source_sha256": "a82d31912e26d7b6f093b7b08a2e800fa541ca19f08d1b16c3dab860cb964531",
+ "upstream_notebook": "https://www.kaggle.com/code/nguyenthaoo/cv07-low-agreement-hymt-chuong-resume",
+ "upstream_version": 2,
+ "total": 486,
+ "model_accepted": 482,
+ "post_edited": 4,
+ "remaining": 0,
+ "books": [
+  {
+   "book": "Tân_san_phổ_tế_lương_phương",
+   "total": 233,
+   "model_accepted": 231,
+   "post_edited": 2,
+   "remaining": 0
+  },
+  {
+   "book": "Tĩnh_Vân_Trai_tập_nghiệm_phương",
+   "total": 253,
+   "model_accepted": 251,
+   "post_edited": 2,
+   "remaining": 0
+  }
+ ],
+ "prompt_echo_cleanup": {
+  "run_id": "7a9e71cafb7d0e45",
+  "scope": "accepted segments only; the 4 rejected-segment edits stay in post_editing.jsonl",
+  "method": "prompt instructions echoed by HY-MT removed by hand; no model re-run",
+  "total_edits": 14,
+  "by_book": {
+   "Tân_san_phổ_tế_lương_phương": {
+    "edits": 6,
+    "sha256_before": "736a770f14492d0b0ef75c4b3b3495d73f90e885ac4077c3a6ddd862e9c6644c",
+    "sha256_after": "7b40f8250f1bf6feedfa874fa031fb38dc40ba51e5cab59637535c646b118ba3",
+    "bytes_before": 374082,
+    "bytes_after": 371768
+   },
+   "Tĩnh_Vân_Trai_tập_nghiệm_phương": {
+    "edits": 8,
+    "sha256_before": "ae85b2f336fa790e2bc7c2ec4cc8b7f4e2500524ceb213f317d016aacb418eee",
+    "sha256_after": "f99345da243596d4aea3faf80dc74ce04ce57671dea90a432cbcce2c3a6d0274",
+    "bytes_before": 393297,
+    "bytes_after": 389802
+   }
+  },
+  "log": "prompt_echo_cleanup.jsonl"
+ }
+}

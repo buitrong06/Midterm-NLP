@@ -1,0 +1,17 @@
+﻿sach,engine,shard,luot,phien_kaggle,so_trang,trang_0based,tong_giay_ocr,hh_mm_ss,giay_tb_moi_trang
+Tân_san_phổ_tế_lương_phương,clc,clc_shard0.jsonl,chinh,nguyenthaoo/nlp-midterm-ocr-clc,121,0-120,1010.5,0:16:51,8.4
+Tân_san_phổ_tế_lương_phương,clc,clc_shard_bo_sung.jsonl,bo_sung,KHONG_CO_PHIEN_KAGGLE,3,121-123,12.9,0:00:13,4.3
+Tân_san_phổ_tế_lương_phương,hunyuan,hunyuan_shard0.jsonl,chinh,nguyenthaoo/nlp-midterm-ocr-hunyuan,61,0-120,1117.0,0:18:37,18.3
+Tân_san_phổ_tế_lương_phương,hunyuan,hunyuan_shard1.jsonl,chinh,nguyenthaoo/nlp-midterm-ocr-hunyuan,60,1-119,1058.7,0:17:39,17.6
+Tân_san_phổ_tế_lương_phương,hunyuan,hunyuan_shard_bo_sung.jsonl,bo_sung,nguyenthaoo/nlp-midterm-ocr-last-six-hunyuan,3,121-123,16.6,0:00:17,5.5
+Tân_san_phổ_tế_lương_phương,paddle,paddle_shard0.jsonl,chinh,nguyenthaoo/nlp-midterm-ocr-paddle-vl,61,0-120,1121.7,0:18:42,18.4
+Tân_san_phổ_tế_lương_phương,paddle,paddle_shard1.jsonl,chinh,nguyenthaoo/nlp-midterm-ocr-paddle-vl,60,1-119,1288.8,0:21:29,21.5
+Tân_san_phổ_tế_lương_phương,paddle,paddle_shard_bo_sung.jsonl,bo_sung,KHONG_CO_PHIEN_KAGGLE,3,121-123,63.2,0:01:03,21.1
+Tĩnh_Vân_Trai_tập_nghiệm_phương,clc,clc_shard0.jsonl,chinh,nguyenthaoo/nlp-midterm-ocr-clc,120,0-119,864.9,0:14:25,7.2
+Tĩnh_Vân_Trai_tập_nghiệm_phương,clc,clc_shard_bo_sung.jsonl,bo_sung,KHONG_CO_PHIEN_KAGGLE,3,120-122,23.6,0:00:24,7.9
+Tĩnh_Vân_Trai_tập_nghiệm_phương,hunyuan,hunyuan_shard0.jsonl,chinh,nguyenthaoo/nlp-midterm-ocr-hunyuan,60,1-119,1260.2,0:21:00,21.0
+Tĩnh_Vân_Trai_tập_nghiệm_phương,hunyuan,hunyuan_shard1.jsonl,chinh,nguyenthaoo/nlp-midterm-ocr-hunyuan,60,0-118,1225.5,0:20:25,20.4
+Tĩnh_Vân_Trai_tập_nghiệm_phương,hunyuan,hunyuan_shard_bo_sung.jsonl,bo_sung,nguyenthaoo/nlp-midterm-ocr-last-six-hunyuan,3,120-122,20.1,0:00:20,6.7
+Tĩnh_Vân_Trai_tập_nghiệm_phương,paddle,paddle_shard0.jsonl,chinh,nguyenthaoo/nlp-midterm-ocr-paddle-vl,60,1-119,1706.7,0:28:27,28.4
+Tĩnh_Vân_Trai_tập_nghiệm_phương,paddle,paddle_shard1.jsonl,chinh,nguyenthaoo/nlp-midterm-ocr-paddle-vl,60,0-118,1170.1,0:19:30,19.5
+Tĩnh_Vân_Trai_tập_nghiệm_phương,paddle,paddle_shard_bo_sung.jsonl,bo_sung,KHONG_CO_PHIEN_KAGGLE,3,120-122,248.9,0:04:09,83.0

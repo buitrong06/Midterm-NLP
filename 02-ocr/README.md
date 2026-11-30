@@ -8,6 +8,8 @@ Xem [bảng thời gian OCR theo sách](OCR_TIMINGS.md) để tra số đo của
 
 ## Thư mục con
 
+- [chuong_ocr_logs](chuong_ocr_logs/README.md) — Log phiên Kaggle, bảng thời gian, minh chứng 6 trang
+  chạy bù và 4 đoạn hiệu đính cho hai sách của Chương.
 - [manual_review_inputs](manual_review_inputs/README.md) — Ảnh đầu vào kiểm tay.
 - [ocr_phase_result](ocr_phase_result/README.md) — ocr phase result.
 - [ocr_task](ocr_task/README.md) — ocr task.

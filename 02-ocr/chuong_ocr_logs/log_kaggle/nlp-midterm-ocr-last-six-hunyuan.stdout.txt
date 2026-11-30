@@ -1,0 +1,14 @@
+# nlp-midterm-ocr-last-six-hunyuan | 31 dòng log | thời lượng phiên ≈ 0:01:48
+
+Đã đối chiếu SHA-256 của hai PDF gốc.
+> /usr/bin/python3 -m pip install -q -U "transformers>=4.57" accelerate pypdfium2
+
+Writing /kaggle/working/ocr_worker.py
+Tân_san_phổ_tế_lương_phương                            3 trang
+Tĩnh_Vân_Trai_tập_nghiệm_phương                        3 trang
+Tổng 6 trang, 2 GPU
+Nạp lại 0 file kết quả cũ
+Tân_san_phổ_tế_lương_phương                        3/3 trang
+Tĩnh_Vân_Trai_tập_nghiệm_phương                    3/3 trang
+
+Kết quả: /kaggle/working/txt/*.txt và txt.zip. Thiếu trang (hết giờ / lỗi): *Add Input* = Output của phiên này rồi Run All lại, trang đã xong không chạy lại.

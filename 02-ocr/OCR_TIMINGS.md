@@ -17,4 +17,11 @@ Mỗi ô cộng trường sec của các trang có số đo trong [shard OCR g�
 
 Dấu — chỉ ba sách của Tôn có văn bản Hunyuan nhưng shard bàn giao thiếu trường sec.
 
+Hai sách của Chương cũng chạy chung trong một phiên mỗi engine. Thời lượng theo log Kaggle:
+**00:42:55** cho Hunyuan, **00:56:49** cho Paddle-VL, **00:33:16** cho CLC, cộng **00:01:48** cho
+lượt Hunyuan chạy bù 6 trang cuối. Các số này tính từ mốc `time` của dòng log cuối nên đã gồm cài
+thư viện, tải model và render PDF — vì vậy lớn hơn tổng `sec` ở cột CLC và nhỏ hơn tổng `sec` ở hai
+cột GPU (hai worker chạy song song). Log gốc và `id_no` từng notebook:
+[chuong_ocr_logs](chuong_ocr_logs/README.md).
+
 Ba sách của Trọng được chạy chung. Thời lượng theo log Kaggle khoảng **1 giờ 45 phút** cho Hunyuan, **2 giờ 18 phút** cho Paddle, **1 giờ 3 phút** cho CLC và **46 giây** cho voting. Chưa có số đo thời lượng voting riêng từng sách. [Log OCR](ocr_task/artifacts/sources/README.md) · [Log voting](ocr_phase_result/voting.log)
