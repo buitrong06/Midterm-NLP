@@ -36,6 +36,8 @@ Các cụm phát hiện gồm chỉ thị chỉ cung cấp bản dịch tiếng 
 
 ## Quyền xem notebook Kaggle
 
+**Trạng thái cập nhật 30/11/2026:** theo xác nhận mới nhất của nhóm, Chương đã bật công khai cả ba notebook voting, dịch lượt chính và dịch lượt nối được liệt kê bên dưới. Các lỗi quyền truy cập ở lần kiểm trước chỉ còn là lịch sử. Ghi chú cập nhật này dựa trên xác nhận của nhóm; các kết quả HTTP bên dưới là biên bản đã lưu, không phải một lần kiểm tra mới khi sửa báo cáo.
+
 Kiểm lại ngày 30/11/2026 bằng HTTP **không đăng nhập** trên cả 22 link notebook trong báo cáo và
 trong `notebooks.txt`. **Cả 22 link trả về 200 kèm đúng tiêu đề notebook**, nên người ngoài nhóm mở
 được. Notebook không tồn tại trả về 404, nên phép thử này phân biệt được hai trường hợp.

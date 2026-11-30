@@ -1,15 +1,16 @@
 {
   "pdf": {
     "name_in_zip": "bao_cao.pdf",
-    "sha256": "ada28bd9923e3d1c554f43ab962931b55c7edfb87456f529ccea393330914629",
-    "pages": 23
+    "sha256": "c07fc195bc7fe3f6a96aa38cda291f21a2eb871b6dec2d6a211e64b9037ca582",
+    "pages": 20
   },
   "files": {
     "content/README.md": "8266934d3ef9566b8ee98bc5d3b804adb802fc76fd9c8502129b55649c4c01f1",
-    "content/report.tex": "e4301193b4191c025c6669fa03119989fe188fed5de2930275207ad85ed8ba15",
+    "content/report.tex": "7c5c20c0b6b8a46002302676facd79698eae1a1a4f03dd115f9a7a20ed862ca5",
     "content/title.tex": "bf3cbbbdedb476c51fdeb1df859fec68525e46e9c13691d6a798589b51c0f49f",
+    "evidence/05-results/report_checks.md": "5757bd0c9f62272ebb24e36f714c31e245714935937d88331ade06fae50f6a0f",
     "evidence/engine_profile/manual_audit_30.csv": "6773aace243c74eb00e58596538e09d38b0baa1b3b69ca6016af544129cdcf8d",
-    "evidence/engine_profile/README.txt": "8f2a2154a07b8b21ace36a2b8cf732bff0868d6b9af6448872128802f2ef5ca1",
+    "evidence/engine_profile/README.txt": "706fefe4205e923fc6d5f5c029746323d9b5ce02f161e866d9833085f811264e",
     "evidence/engine_profile/tinh-van-p36.png": "f6b5db9cf0407beddd296057c768034f470dd1d85f4c76c9ab4271f1b2a466a7",
     "evidence/ocr_translation/dan-khe-p42-quantity-crop.png": "bd6752980d56b028e1676d7947814d44e3e0d4fe372080765cfc90cf4d518e64",
     "evidence/ocr_translation/dan-khe-p42.png": "d4780dd9b7792abe8bf3fa30835bc68397d70048357c677412b7dec9787d7b0b",
@@ -56,9 +57,10 @@
     "img/manual-vote-right.png": "d605da8a35905057d2ec3fbe34903fe80c02a5cc407c4a5f412691d8940bc604",
     "img/README.md": "1b13475f8390ae0cbb573728f0cd791a60664ff17f0066caf126b2c23cccad93",
     "img/top5-cer.jpg": "f11a5b66a04d1274e0b9a197deb7d45456ba283e7755f3dfb3d47d023248657d",
-    "main.tex": "2cbf05b189bba85754bf65ae84430ac4b21dd7ccf1b08d88b7318a472c45450f",
+    "main.tex": "5c6af8e6c417a145503d4d28e1865ea326ac23ae497dbbdb0a5747a32fe5ca9a",
     "README.md": "8f920612dd13de17c939fc9e18d7d1e1b083e7986645bcbab9678f84aec855b5",
-    "REVIEW_FIXES.txt": "860f58d7ca46ce6481efdb4c7239cff797cd47f14e1213236fb403a8f6f2ba80"
+    "report_v0.2.md": "9ad03e5c0187c4b99ce99925657db4da18f9a255bfca174cf60df73ab1e94459",
+    "REVIEW_FIXES.txt": "8849e9d98e57bf59185188cb612ac6a06e928e00cf67a1bf1e555a14a2af5c93"
   },
   "build": "XeLaTeX; clean build; no undefined references, overfull boxes, or missing glyphs",
   "font_requirement": "SimSun or Noto Serif CJK TC/SC; the previous partial Prism font is not used"

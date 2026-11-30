@@ -16,3 +16,9 @@ Review corrections (30 November 2026)
 7. Score both runs now links explicitly to 08-notebooks/final-run/notebooks/4_danh_gia.ipynb.
 8. All three report ZIPs contain bao_cao.pdf with exactly the same SHA-256 and page
    count as CV07_Midterm_Report_EN.pdf. Source and evidence are included alongside it.
+Follow-up: all three Chuong notebooks are public according to the team's latest
+confirmation on 30 November 2026. The Markdown report and saved-check history
+distinguish this status from earlier access failures. The LaTeX report retains
+its original access-check reference without the added public-status statement. This edit
+does not claim a fresh HTTP verification. Twelve content clearpage commands were
+removed; only the two front-matter breaks remain. Floats stay within sections.

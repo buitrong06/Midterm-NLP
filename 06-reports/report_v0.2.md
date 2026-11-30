@@ -3,7 +3,7 @@
 **Đề tài:** Xây dựng ngữ liệu song song Hán–Việt từ sách y học cổ truyền Việt Nam  
 **Lớp:** 24A01  
 **Thành viên:** Bùi Nguyễn Đức Trọng, Nguyễn Chánh Chương, Phạm Hữu Nam, Huỳnh Chí Tôn  
-**Cập nhật:** 29/11/2026
+**Cập nhật:** 30/11/2026
 
 > Các mục **[CHỜ BỔ SUNG]** ghi rõ số liệu hoặc minh chứng còn thiếu. Kết quả thử nghiệm dịch trên 20 trang và kết quả dịch toàn cuốn được trình bày theo phạm vi tương ứng.
 
@@ -16,7 +16,9 @@ Nhóm xử lý 10 cuốn với 1.233 trang PDF. Ba nguồn OCR là **HunyuanOCR*
 - **Dịch HY‑MT v2.** Dùng `tencent/HY-MT1.5-7B`, checkpoint `397085d46158ad0b437ffd74228499e8c2a35c76`, FP16 trên T4 ×2, `BATCH = 4`, chia đoạn khoảng 300 ký tự, `temperature = 0,7`, `top_p = 0,6`, `top_k = 20`, seed 42. Prompt và bảng thuật ngữ yêu cầu giữ tên riêng, số lượng và đơn vị gốc. Bộ lọc đánh dấu đoạn rỗng, cụt, quá ngắn, rò chữ Hán hoặc có lời dẫn. Đoạn lỗi được thử lại với prompt sửa lỗi. Chọn HY‑MT v2 theo đối chiếu 20 trang ở mục 3. Cấu hình batch 4 đã chạy đủ hai lượt 20 trang mà không phải hạ batch vì thiếu VRAM. [Notebook và hướng dẫn chạy cuối](../07-handoffs/final-run.zip)
 - **Hai lượt chấm dịch.** `test_dich` nhận chữ Hán tham chiếu. `test_chuoi` nhận chữ Hán từ voting cho cùng 161 trang Đan Khê. Dùng cùng cấu hình dịch và cùng bản tham chiếu Việt để chấm. Khi đối chiếu bản `low-agreement` với bản bàn giao cũ, Đan Khê chỉ khác ở trang 1. Cả 161 trang dùng cho `test_chuoi` có cùng nội dung chữ Hán trong hai bản voting. [Voting cuối](../07-handoffs/low_agreement_final.zip) · [Input 161 trang từ voting](../03-translation/translate_task/prepare_low_agreement/output/low_agreement_test_chuoi_input.zip)
 
-**[CHỜ BỔ SUNG]** Điền thời gian theo từng sách và trạng thái của các lượt OCR, dịch do các thành viên khác phụ trách. Thêm link các notebook đã chạy và kiểm tra quyền xem cho giảng viên.
+**Quyền xem notebook (cập nhật 30/11/2026).** Theo xác nhận mới nhất của nhóm, Chương đã bật công khai cả ba notebook: [voting](https://www.kaggle.com/code/chubeecode/cv07-low-agreement-voting), [dịch lượt chính](https://www.kaggle.com/code/chubeecode/cv07-low-agreement-hymt-chuong) và [dịch lượt nối](https://www.kaggle.com/code/nguyenthaoo/cv07-low-agreement-hymt-chuong-resume). Ba lỗi quyền truy cập trong lần kiểm trước là trạng thái lịch sử, không phải trạng thái hiện tại. [Biên bản và lịch sử kiểm tra](../05-results/report_checks.md) lưu diễn biến này; cập nhật ở đây dựa trên xác nhận của nhóm, không phải một lần kiểm tra HTTP mới.
+
+**[CHỜ BỔ SUNG]** Điền thời gian theo từng sách và trạng thái của các lượt OCR, dịch do các thành viên khác phụ trách.
 
 ## 2. Kết quả OCR và voting
 
