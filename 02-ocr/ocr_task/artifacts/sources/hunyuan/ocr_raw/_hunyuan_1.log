@@ -1,0 +1,192 @@
+[hunyuan#1] 182 trang, đã xong 181, chạy 1
+[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+Loading weights:   0%|          | 0/714 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 92/714 [00:00<00:00, 781.28it/s]Loading weights:  24%|██▍       | 171/714 [00:00<00:01, 392.29it/s]Loading weights:  31%|███       | 220/714 [00:00<00:01, 352.90it/s]Loading weights:  36%|███▋      | 260/714 [00:00<00:01, 335.01it/s]Loading weights:  41%|████▏     | 296/714 [00:00<00:01, 292.85it/s]Loading weights:  54%|█████▍    | 388/714 [00:00<00:00, 432.29it/s]Loading weights:  61%|██████▏   | 438/714 [00:01<00:00, 446.52it/s]Loading weights:  68%|██████▊   | 488/714 [00:01<00:00, 457.05it/s]Loading weights:  76%|███████▌  | 540/714 [00:01<00:00, 462.00it/s]Loading weights:  82%|████████▏ | 589/714 [00:01<00:00, 456.98it/s]Loading weights:  89%|████████▉ | 637/714 [00:01<00:00, 453.45it/s]Loading weights:  96%|█████████▌| 684/714 [00:01<00:00, 447.18it/s]Loading weights: 100%|██████████| 714/714 [00:01<00:00, 414.02it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[hunyuan#1] 1/1 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.2: 24.2s, 355 ký tự | còn ~0 phút
+[hunyuan#1] 182 trang, đã xong 1, chạy 181
+[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+Loading weights:   0%|          | 0/714 [00:00<?, ?it/s]Loading weights:  11%|█         | 79/714 [00:00<00:00, 755.09it/s]Loading weights:  22%|██▏       | 155/714 [00:00<00:01, 400.53it/s]Loading weights:  29%|██▊       | 204/714 [00:00<00:01, 326.58it/s]Loading weights:  34%|███▍      | 242/714 [00:00<00:01, 313.24it/s]Loading weights:  39%|███▊      | 276/714 [00:00<00:01, 231.02it/s]Loading weights:  50%|████▉     | 356/714 [00:01<00:01, 333.35it/s]Loading weights:  59%|█████▊    | 418/714 [00:01<00:00, 373.98it/s]Loading weights:  67%|██████▋   | 478/714 [00:01<00:00, 421.28it/s]Loading weights:  74%|███████▎  | 526/714 [00:01<00:00, 412.54it/s]Loading weights:  80%|████████  | 574/714 [00:01<00:00, 426.25it/s]Loading weights:  87%|████████▋ | 620/714 [00:01<00:00, 415.11it/s]Loading weights:  93%|█████████▎| 664/714 [00:01<00:00, 400.01it/s]Loading weights:  99%|█████████▉| 710/714 [00:01<00:00, 410.31it/s]Loading weights: 100%|██████████| 714/714 [00:01<00:00, 377.51it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[hunyuan#1] 1/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.4: 36.2s, 667 ký tự | còn ~109 phút
+[hunyuan#1] 2/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.6: 35.1s, 559 ký tự | còn ~106 phút
+[hunyuan#1] 3/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.8: 35.9s, 643 ký tự | còn ~106 phút
+[hunyuan#1] 4/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.10: 37.3s, 679 ký tự | còn ~107 phút
+[hunyuan#1] 5/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.12: 33.3s, 600 ký tự | còn ~104 phút
+[hunyuan#1] 6/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.14: 30.3s, 554 ký tự | còn ~101 phút
+[hunyuan#1] 7/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.16: 32.6s, 587 ký tự | còn ~100 phút
+[hunyuan#1] 8/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.18: 39.0s, 749 ký tự | còn ~101 phút
+[hunyuan#1] 9/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.20: 40.8s, 812 ký tự | còn ~102 phút
+[hunyuan#1] 10/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.22: 41.4s, 781 ký tự | còn ~103 phút
+[hunyuan#1] 11/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.24: 39.6s, 770 ký tự | còn ~103 phút
+[hunyuan#1] 12/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.26: 35.0s, 647 ký tự | còn ~102 phút
+[hunyuan#1] 13/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.28: 36.3s, 671 ký tự | còn ~102 phút
+[hunyuan#1] 14/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.30: 23.4s, 388 ký tự | còn ~99 phút
+[hunyuan#1] 15/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.32: 34.4s, 637 ký tự | còn ~98 phút
+[hunyuan#1] 16/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.34: 34.0s, 616 ký tự | còn ~97 phút
+[hunyuan#1] 17/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.36: 31.1s, 549 ký tự | còn ~96 phút
+[hunyuan#1] 18/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.38: 32.3s, 577 ký tự | còn ~95 phút
+[hunyuan#1] 19/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.40: 33.9s, 627 ký tự | còn ~94 phút
+[hunyuan#1] 20/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.42: 25.9s, 408 ký tự | còn ~92 phút
+[hunyuan#1] 21/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.44: 33.1s, 609 ký tự | còn ~92 phút
+[hunyuan#1] 22/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.46: 36.4s, 617 ký tự | còn ~91 phút
+[hunyuan#1] 23/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.48: 32.1s, 503 ký tự | còn ~90 phút
+[hunyuan#1] 24/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.50: 34.7s, 653 ký tự | còn ~90 phút
+[hunyuan#1] 25/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.52: 33.0s, 656 ký tự | còn ~89 phút
+[hunyuan#1] 26/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.54: 33.7s, 643 ký tự | còn ~89 phút
+[hunyuan#1] 27/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.56: 32.5s, 576 ký tự | còn ~88 phút
+[hunyuan#1] 28/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.58: 29.5s, 508 ký tự | còn ~87 phút
+[hunyuan#1] 29/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.60: 33.9s, 594 ký tự | còn ~86 phút
+[hunyuan#1] 30/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.62: 33.4s, 615 ký tự | còn ~86 phút
+[hunyuan#1] 31/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.64: 32.4s, 565 ký tự | còn ~85 phút
+[hunyuan#1] 32/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.66: 27.1s, 447 ký tự | còn ~84 phút
+[hunyuan#1] 33/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.68: 31.3s, 568 ký tự | còn ~83 phút
+[hunyuan#1] 34/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.70: 31.6s, 581 ký tự | còn ~82 phút
+[hunyuan#1] 35/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.72: 32.2s, 569 ký tự | còn ~82 phút
+[hunyuan#1] 36/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.74: 33.3s, 587 ký tự | còn ~81 phút
+[hunyuan#1] 37/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.76: 30.5s, 525 ký tự | còn ~80 phút
+[hunyuan#1] 38/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.78: 20.6s, 274 ký tự | còn ~79 phút
+[hunyuan#1] 39/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.80: 32.0s, 508 ký tự | còn ~78 phút
+[hunyuan#1] 40/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.82: 26.1s, 433 ký tự | còn ~77 phút
+[hunyuan#1] 41/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.84: 28.0s, 469 ký tự | còn ~77 phút
+[hunyuan#1] 42/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.86: 12.3s, 98 ký tự | còn ~75 phút
+[hunyuan#1] 43/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.88: 4.5s, 1 ký tự | còn ~73 phút
+[hunyuan#1] 44/181 Đan_Khê_tâm_pháp tr.2: 29.8s, 733 ký tự | còn ~72 phút
+[hunyuan#1] 45/181 Đan_Khê_tâm_pháp tr.4: 16.6s, 378 ký tự | còn ~71 phút
+[hunyuan#1] 46/181 Đan_Khê_tâm_pháp tr.6: 30.9s, 914 ký tự | còn ~70 phút
+[hunyuan#1] 47/181 Đan_Khê_tâm_pháp tr.8: 10.1s, 174 ký tự | còn ~69 phút
+[hunyuan#1] 48/181 Đan_Khê_tâm_pháp tr.10: 12.1s, 192 ký tự | còn ~68 phút
+[hunyuan#1] 49/181 Đan_Khê_tâm_pháp tr.12: 40.8s, 942 ký tự | còn ~67 phút
+[hunyuan#1] 50/181 Đan_Khê_tâm_pháp tr.14: 38.5s, 976 ký tự | còn ~67 phút
+[hunyuan#1] 51/181 Đan_Khê_tâm_pháp tr.16: 38.5s, 943 ký tự | còn ~67 phút
+[hunyuan#1] 52/181 Đan_Khê_tâm_pháp tr.18: 10.3s, 138 ký tự | còn ~66 phút
+[hunyuan#1] 53/181 Đan_Khê_tâm_pháp tr.20: 38.8s, 944 ký tự | còn ~66 phút
+[hunyuan#1] 54/181 Đan_Khê_tâm_pháp tr.22: 38.7s, 966 ký tự | còn ~65 phút
+[hunyuan#1] 55/181 Đan_Khê_tâm_pháp tr.24: 38.0s, 958 ký tự | còn ~65 phút
+[hunyuan#1] 56/181 Đan_Khê_tâm_pháp tr.26: 38.4s, 946 ký tự | còn ~65 phút
+[hunyuan#1] 57/181 Đan_Khê_tâm_pháp tr.28: 40.0s, 961 ký tự | còn ~65 phút
+[hunyuan#1] 58/181 Đan_Khê_tâm_pháp tr.30: 38.9s, 955 ký tự | còn ~64 phút
+[hunyuan#1] 59/181 Đan_Khê_tâm_pháp tr.32: 36.9s, 898 ký tự | còn ~64 phút
+[hunyuan#1] 60/181 Đan_Khê_tâm_pháp tr.34: 39.6s, 947 ký tự | còn ~64 phút
+[hunyuan#1] 61/181 Đan_Khê_tâm_pháp tr.36: 39.5s, 964 ký tự | còn ~64 phút
+[hunyuan#1] 62/181 Đan_Khê_tâm_pháp tr.38: 41.0s, 943 ký tự | còn ~63 phút
+[hunyuan#1] 63/181 Đan_Khê_tâm_pháp tr.40: 40.4s, 956 ký tự | còn ~63 phút
+[hunyuan#1] 64/181 Đan_Khê_tâm_pháp tr.42: 38.0s, 950 ký tự | còn ~63 phút
+[hunyuan#1] 65/181 Đan_Khê_tâm_pháp tr.44: 38.6s, 950 ký tự | còn ~62 phút
+[hunyuan#1] 66/181 Đan_Khê_tâm_pháp tr.46: 40.2s, 965 ký tự | còn ~62 phút
+[hunyuan#1] 67/181 Đan_Khê_tâm_pháp tr.48: 39.6s, 961 ký tự | còn ~62 phút
+[hunyuan#1] 68/181 Đan_Khê_tâm_pháp tr.50: 39.1s, 945 ký tự | còn ~61 phút
+[hunyuan#1] 69/181 Đan_Khê_tâm_pháp tr.52: 40.3s, 938 ký tự | còn ~61 phút
+[hunyuan#1] 70/181 Đan_Khê_tâm_pháp tr.54: 39.0s, 953 ký tự | còn ~61 phút
+[hunyuan#1] 71/181 Đan_Khê_tâm_pháp tr.56: 40.0s, 961 ký tự | còn ~60 phút
+[hunyuan#1] 72/181 Đan_Khê_tâm_pháp tr.58: 40.0s, 1008 ký tự | còn ~60 phút
+[hunyuan#1] 73/181 Đan_Khê_tâm_pháp tr.60: 37.9s, 970 ký tự | còn ~59 phút
+[hunyuan#1] 74/181 Đan_Khê_tâm_pháp tr.62: 40.0s, 952 ký tự | còn ~59 phút
+[hunyuan#1] 75/181 Đan_Khê_tâm_pháp tr.64: 40.3s, 961 ký tự | còn ~59 phút
+[hunyuan#1] 76/181 Đan_Khê_tâm_pháp tr.66: 40.0s, 953 ký tự | còn ~58 phút
+[hunyuan#1] 77/181 Đan_Khê_tâm_pháp tr.68: 37.3s, 899 ký tự | còn ~58 phút
+[hunyuan#1] 78/181 Đan_Khê_tâm_pháp tr.70: 39.6s, 950 ký tự | còn ~57 phút
+[hunyuan#1] 79/181 Đan_Khê_tâm_pháp tr.72: 40.9s, 973 ký tự | còn ~57 phút
+[hunyuan#1] 80/181 Đan_Khê_tâm_pháp tr.74: 39.1s, 965 ký tự | còn ~57 phút
+[hunyuan#1] 81/181 Đan_Khê_tâm_pháp tr.76: 38.5s, 949 ký tự | còn ~56 phút
+[hunyuan#1] 82/181 Đan_Khê_tâm_pháp tr.78: 40.3s, 959 ký tự | còn ~56 phút
+[hunyuan#1] 83/181 Đan_Khê_tâm_pháp tr.80: 38.7s, 980 ký tự | còn ~55 phút
+[hunyuan#1] 84/181 Đan_Khê_tâm_pháp tr.82: 38.2s, 956 ký tự | còn ~55 phút
+[hunyuan#1] 85/181 Đan_Khê_tâm_pháp tr.84: 38.7s, 951 ký tự | còn ~54 phút
+[hunyuan#1] 86/181 Đan_Khê_tâm_pháp tr.86: 38.9s, 967 ký tự | còn ~54 phút
+[hunyuan#1] 87/181 Đan_Khê_tâm_pháp tr.88: 38.9s, 956 ký tự | còn ~53 phút
+[hunyuan#1] 88/181 Đan_Khê_tâm_pháp tr.90: 38.6s, 968 ký tự | còn ~53 phút
+[hunyuan#1] 89/181 Đan_Khê_tâm_pháp tr.92: 38.0s, 956 ký tự | còn ~52 phút
+[hunyuan#1] 90/181 Đan_Khê_tâm_pháp tr.94: 38.1s, 988 ký tự | còn ~52 phút
+[hunyuan#1] 91/181 Đan_Khê_tâm_pháp tr.96: 39.3s, 956 ký tự | còn ~51 phút
+[hunyuan#1] 92/181 Đan_Khê_tâm_pháp tr.98: 38.8s, 949 ký tự | còn ~51 phút
+[hunyuan#1] 93/181 Đan_Khê_tâm_pháp tr.100: 39.9s, 969 ký tự | còn ~50 phút
+[hunyuan#1] 94/181 Đan_Khê_tâm_pháp tr.102: 37.6s, 905 ký tự | còn ~50 phút
+[hunyuan#1] 95/181 Đan_Khê_tâm_pháp tr.104: 40.0s, 950 ký tự | còn ~49 phút
+[hunyuan#1] 96/181 Đan_Khê_tâm_pháp tr.106: 39.3s, 949 ký tự | còn ~49 phút
+[hunyuan#1] 97/181 Đan_Khê_tâm_pháp tr.108: 39.5s, 957 ký tự | còn ~48 phút
+[hunyuan#1] 98/181 Đan_Khê_tâm_pháp tr.110: 38.7s, 949 ký tự | còn ~48 phút
+[hunyuan#1] 99/181 Đan_Khê_tâm_pháp tr.112: 37.7s, 950 ký tự | còn ~47 phút
+[hunyuan#1] 100/181 Đan_Khê_tâm_pháp tr.114: 38.8s, 942 ký tự | còn ~47 phút
+[hunyuan#1] 101/181 Đan_Khê_tâm_pháp tr.116: 39.4s, 944 ký tự | còn ~46 phút
+[hunyuan#1] 102/181 Đan_Khê_tâm_pháp tr.118: 38.4s, 963 ký tự | còn ~46 phút
+[hunyuan#1] 103/181 Đan_Khê_tâm_pháp tr.120: 39.1s, 950 ký tự | còn ~45 phút
+[hunyuan#1] 104/181 Đan_Khê_tâm_pháp tr.122: 38.6s, 959 ký tự | còn ~45 phút
+[hunyuan#1] 105/181 Đan_Khê_tâm_pháp tr.124: 41.2s, 948 ký tự | còn ~44 phút
+[hunyuan#1] 106/181 Đan_Khê_tâm_pháp tr.126: 38.8s, 947 ký tự | còn ~44 phút
+[hunyuan#1] 107/181 Đan_Khê_tâm_pháp tr.128: 39.0s, 948 ký tự | còn ~43 phút
+[hunyuan#1] 108/181 Đan_Khê_tâm_pháp tr.130: 38.9s, 956 ký tự | còn ~43 phút
+[hunyuan#1] 109/181 Đan_Khê_tâm_pháp tr.132: 38.3s, 967 ký tự | còn ~42 phút
+[hunyuan#1] 110/181 Đan_Khê_tâm_pháp tr.134: 40.0s, 959 ký tự | còn ~42 phút
+[hunyuan#1] 111/181 Đan_Khê_tâm_pháp tr.136: 36.9s, 869 ký tự | còn ~41 phút
+[hunyuan#1] 112/181 Đan_Khê_tâm_pháp tr.138: 40.7s, 946 ký tự | còn ~40 phút
+[hunyuan#1] 113/181 Đan_Khê_tâm_pháp tr.140: 40.3s, 975 ký tự | còn ~40 phút
+[hunyuan#1] 114/181 Đan_Khê_tâm_pháp tr.142: 38.3s, 950 ký tự | còn ~39 phút
+[hunyuan#1] 115/181 Đan_Khê_tâm_pháp tr.144: 39.5s, 943 ký tự | còn ~39 phút
+[hunyuan#1] 116/181 Đan_Khê_tâm_pháp tr.146: 40.2s, 951 ký tự | còn ~38 phút
+[hunyuan#1] 117/181 Đan_Khê_tâm_pháp tr.148: 39.0s, 948 ký tự | còn ~38 phút
+[hunyuan#1] 118/181 Đan_Khê_tâm_pháp tr.150: 40.4s, 960 ký tự | còn ~37 phút
+[hunyuan#1] 119/181 Đan_Khê_tâm_pháp tr.152: 39.8s, 938 ký tự | còn ~37 phút
+[hunyuan#1] 120/181 Đan_Khê_tâm_pháp tr.154: 40.1s, 945 ký tự | còn ~36 phút
+[hunyuan#1] 121/181 Đan_Khê_tâm_pháp tr.156: 39.9s, 940 ký tự | còn ~35 phút
+[hunyuan#1] 122/181 Đan_Khê_tâm_pháp tr.158: 39.8s, 961 ký tự | còn ~35 phút
+[hunyuan#1] 123/181 Đan_Khê_tâm_pháp tr.160: 40.5s, 939 ký tự | còn ~34 phút
+[hunyuan#1] 124/181 Đan_Khê_tâm_pháp tr.162: 38.5s, 956 ký tự | còn ~34 phút
+[hunyuan#1] 125/181 Gia_giảm_thập_tam_phương tr.1: 17.9s, 202 ký tự | còn ~33 phút
+[hunyuan#1] 126/181 Gia_giảm_thập_tam_phương tr.3: 23.7s, 407 ký tự | còn ~32 phút
+[hunyuan#1] 127/181 Gia_giảm_thập_tam_phương tr.5: 24.2s, 418 ký tự | còn ~32 phút
+[hunyuan#1] 128/181 Gia_giảm_thập_tam_phương tr.7: 21.6s, 372 ký tự | còn ~31 phút
+[hunyuan#1] 129/181 Gia_giảm_thập_tam_phương tr.9: 22.6s, 383 ký tự | còn ~30 phút
+[hunyuan#1] 130/181 Gia_giảm_thập_tam_phương tr.11: 23.3s, 384 ký tự | còn ~30 phút
+[hunyuan#1] 131/181 Gia_giảm_thập_tam_phương tr.13: 23.7s, 383 ký tự | còn ~29 phút
+[hunyuan#1] 132/181 Gia_giảm_thập_tam_phương tr.15: 23.4s, 415 ký tự | còn ~28 phút
+[hunyuan#1] 133/181 Gia_giảm_thập_tam_phương tr.17: 21.1s, 362 ký tự | còn ~28 phút
+[hunyuan#1] 134/181 Gia_giảm_thập_tam_phương tr.19: 21.3s, 357 ký tự | còn ~27 phút
+[hunyuan#1] 135/181 Gia_giảm_thập_tam_phương tr.21: 21.5s, 381 ký tự | còn ~26 phút
+[hunyuan#1] 136/181 Gia_giảm_thập_tam_phương tr.23: 23.1s, 398 ký tự | còn ~26 phút
+[hunyuan#1] 137/181 Gia_giảm_thập_tam_phương tr.25: 22.4s, 390 ký tự | còn ~25 phút
+[hunyuan#1] 138/181 Gia_giảm_thập_tam_phương tr.27: 21.6s, 382 ký tự | còn ~25 phút
+[hunyuan#1] 139/181 Gia_giảm_thập_tam_phương tr.29: 23.8s, 426 ký tự | còn ~24 phút
+[hunyuan#1] 140/181 Gia_giảm_thập_tam_phương tr.31: 22.3s, 401 ký tự | còn ~23 phút
+[hunyuan#1] 141/181 Gia_giảm_thập_tam_phương tr.33: 23.5s, 383 ký tự | còn ~23 phút
+[hunyuan#1] 142/181 Gia_giảm_thập_tam_phương tr.35: 24.0s, 414 ký tự | còn ~22 phút
+[hunyuan#1] 143/181 Gia_giảm_thập_tam_phương tr.37: 20.1s, 324 ký tự | còn ~21 phút
+[hunyuan#1] 144/181 Gia_giảm_thập_tam_phương tr.39: 20.5s, 328 ký tự | còn ~21 phút
+[hunyuan#1] 145/181 Gia_giảm_thập_tam_phương tr.41: 20.3s, 309 ký tự | còn ~20 phút
+[hunyuan#1] 146/181 Gia_giảm_thập_tam_phương tr.43: 20.5s, 300 ký tự | còn ~20 phút
+[hunyuan#1] 147/181 Gia_giảm_thập_tam_phương tr.45: 21.8s, 385 ký tự | còn ~19 phút
+[hunyuan#1] 148/181 Gia_giảm_thập_tam_phương tr.47: 22.4s, 399 ký tự | còn ~18 phút
+[hunyuan#1] 149/181 Gia_giảm_thập_tam_phương tr.49: 23.4s, 409 ký tự | còn ~18 phút
+[hunyuan#1] 150/181 Gia_giảm_thập_tam_phương tr.51: 23.0s, 372 ký tự | còn ~17 phút
+[hunyuan#1] 151/181 Gia_giảm_thập_tam_phương tr.53: 24.3s, 362 ký tự | còn ~17 phút
+[hunyuan#1] 152/181 Gia_giảm_thập_tam_phương tr.55: 20.8s, 350 ký tự | còn ~16 phút
+[hunyuan#1] 153/181 Gia_giảm_thập_tam_phương tr.57: 24.0s, 443 ký tự | còn ~15 phút
+[hunyuan#1] 154/181 Gia_giảm_thập_tam_phương tr.59: 23.4s, 390 ký tự | còn ~15 phút
+[hunyuan#1] 155/181 Gia_giảm_thập_tam_phương tr.61: 24.9s, 399 ký tự | còn ~14 phút
+[hunyuan#1] 156/181 Gia_giảm_thập_tam_phương tr.63: 23.5s, 416 ký tự | còn ~14 phút
+[hunyuan#1] 157/181 Gia_giảm_thập_tam_phương tr.65: 22.5s, 404 ký tự | còn ~13 phút
+[hunyuan#1] 158/181 Gia_giảm_thập_tam_phương tr.67: 31.2s, 566 ký tự | còn ~13 phút
+[hunyuan#1] 159/181 Gia_giảm_thập_tam_phương tr.69: 28.7s, 535 ký tự | còn ~12 phút
+[hunyuan#1] 160/181 Gia_giảm_thập_tam_phương tr.71: 27.6s, 520 ký tự | còn ~11 phút
+[hunyuan#1] 161/181 Gia_giảm_thập_tam_phương tr.73: 25.0s, 453 ký tự | còn ~11 phút
+[hunyuan#1] 162/181 Gia_giảm_thập_tam_phương tr.75: 24.6s, 444 ký tự | còn ~10 phút
+[hunyuan#1] 163/181 Gia_giảm_thập_tam_phương tr.77: 21.7s, 373 ký tự | còn ~10 phút
+[hunyuan#1] 164/181 Gia_giảm_thập_tam_phương tr.79: 22.2s, 379 ký tự | còn ~9 phút
+[hunyuan#1] 165/181 Gia_giảm_thập_tam_phương tr.81: 23.0s, 383 ký tự | còn ~9 phút
+[hunyuan#1] 166/181 Gia_giảm_thập_tam_phương tr.83: 28.9s, 401 ký tự | còn ~8 phút
+[hunyuan#1] 167/181 Gia_giảm_thập_tam_phương tr.85: 28.6s, 399 ký tự | còn ~8 phút
+[hunyuan#1] 168/181 Gia_giảm_thập_tam_phương tr.87: 23.6s, 390 ký tự | còn ~7 phút
+[hunyuan#1] 169/181 Gia_giảm_thập_tam_phương tr.89: 22.1s, 325 ký tự | còn ~6 phút
+[hunyuan#1] 170/181 Gia_giảm_thập_tam_phương tr.91: 23.3s, 401 ký tự | còn ~6 phút
+[hunyuan#1] 171/181 Gia_giảm_thập_tam_phương tr.93: 22.4s, 415 ký tự | còn ~5 phút
+[hunyuan#1] 172/181 Gia_giảm_thập_tam_phương tr.95: 23.1s, 396 ký tự | còn ~5 phút
+[hunyuan#1] 173/181 Gia_giảm_thập_tam_phương tr.97: 23.4s, 382 ký tự | còn ~4 phút
+[hunyuan#1] 174/181 Gia_giảm_thập_tam_phương tr.99: 24.1s, 390 ký tự | còn ~4 phút
+[hunyuan#1] 175/181 Gia_giảm_thập_tam_phương tr.101: 21.7s, 354 ký tự | còn ~3 phút
+[hunyuan#1] 176/181 Gia_giảm_thập_tam_phương tr.103: 23.2s, 380 ký tự | còn ~3 phút
+[hunyuan#1] 177/181 Gia_giảm_thập_tam_phương tr.105: 21.6s, 341 ký tự | còn ~2 phút
+[hunyuan#1] 178/181 Gia_giảm_thập_tam_phương tr.107: 17.5s, 239 ký tự | còn ~2 phút
+[hunyuan#1] 179/181 Gia_giảm_thập_tam_phương tr.109: 18.2s, 254 ký tự | còn ~1 phút
+[hunyuan#1] 180/181 Gia_giảm_thập_tam_phương tr.111: 21.2s, 345 ký tự | còn ~1 phút
+[hunyuan#1] 181/181 Gia_giảm_thập_tam_phương tr.113: 6.0s, 18 ký tự | còn ~0 phút

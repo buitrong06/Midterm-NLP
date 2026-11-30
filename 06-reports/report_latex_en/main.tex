@@ -1,0 +1,50 @@
+% !TeX program = xelatex
+% Run XeLaTeX twice from this directory.
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,margin=1in,headheight=29.5pt]{geometry}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}
+\newfontfamily\hanfont{SimSun}
+\newcommand{\han}[1]{{\hanfont #1}}
+\usepackage{amsmath,graphicx,xcolor,booktabs,tabularx,array,enumitem}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\usepackage{fancyhdr}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlist[itemize]{leftmargin=1.6em,itemsep=0.2em,topsep=0.3em}
+\renewcommand{\baselinestretch}{1.30}
+\setlength{\emergencystretch}{2em}
+\definecolor{pending}{HTML}{893B17}
+\definecolor{flowline}{HTML}{B8C5D3}
+\definecolor{flowfill}{HTML}{EFF4F8}
+\newcommand{\todo}[1]{\par\textcolor{pending}{\textbf{[TO COMPLETE]}}\enspace #1\par}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\td}{\code{test\_dich}}
+\newcommand{\tc}{\code{test\_chuoi}}
+\newcommand{\flowbox}[1]{\fcolorbox{flowline}{flowfill}{\parbox[c][13mm][c]{.15\linewidth}{\centering\small #1}}}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\tabletext}{\small\linespread{1.1}\selectfont\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.13}}
+\newcommand{\coursename}{Introduction to Natural Language Processing}
+\newcommand{\reportname}{Midterm Project Report}
+\newcommand{\reporttitle}{Building a Parallel Hán--Vietnamese Corpus from Historical Medical Books}
+\newcommand{\classname}{24A01}
+\newcommand{\reportdate}{30 November 2026}
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{CV07 --- Midterm Project Report}
+\rhead{VNUHCM --- University of Science\\\coursename}
+\cfoot{\thepage}
+\hypersetup{pdftitle={CV07 Midterm Project Report},pdfauthor={Team CV07}}
+\begin{document}
+\input{content/title}
+\clearpage
+\pagenumbering{roman}
+\setcounter{tocdepth}{1}
+\tableofcontents
+\begin{abstract}
+We combined three OCR engines to transcribe ten historical medical books and translate their Hán text into Vietnamese. The selected vote yielded text for 1,231 of 1,233 assigned pages and a corpus character error rate of 12.2425\%. On the 161 graded Đan Khê pages, the latest available chrF++ scores were 46.22 from reference Hán and 46.04 from voted OCR. The four team handoffs cover all nine books assigned for full-book translation. Their files contain text for 1,952 of 1,962 segments, including 36 filled after automated runs. Ten segments in Nam's two books and the repaired OCR-input evaluation are pending.
+\end{abstract}
+\clearpage
+\pagenumbering{arabic}
+\input{content/report}
+\end{document}

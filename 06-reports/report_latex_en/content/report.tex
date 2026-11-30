@@ -1,0 +1,236 @@
+\section{Workflow and design choices}
+\subsection{OCR and voting}
+The corpus contains 1,233 PDF pages across ten books. We retain page-level JSONL shards from HunyuanOCR, PaddleOCR-VL and the CLC Lab API. The Hunyuan and Paddle worker defaults render in RGB at 200 DPI and cap the long edge at 1,600 pixels. Trọng's three-book runs took about 1 h 45 min for Hunyuan, 2 h 18 min for Paddle and 1 h 3 min for CLC. The corresponding voting run took under one minute.
+
+The default rule (B0) filters empty outputs, outputs that hit the generation cap and outputs with a repetition ratio above 0.30. With three valid strings, it chooses as pivot the string with the smallest total edit distance, aligns the other strings and votes character by character. The pivot breaks character ties. Hunyuan, CLC and Paddle is the priority order for a tied pivot or a choice between two outputs. A sole valid output is retained. The selected \emph{low-agreement} rule realigns around Hunyuan when there are three valid outputs, B0 agreement is below 55\%, and B0 selected CLC or Paddle. All three engines then vote again. This variant gave the lowest development CER, and its improvement held on the test split.
+
+\begin{center}
+\flowbox{PDF pages\\and rendering}\hfill $\to$\hfill
+\flowbox{Three OCR\\engines}\hfill $\to$\hfill
+\flowbox{Low-agreement\\voting}\hfill $\to$\hfill
+\flowbox{Prepare text\\and segment}\hfill $\to$\hfill
+\flowbox{HY-MT v2\\and review}
+\end{center}
+
+\subsection{Translation and evaluation inputs}
+HY-MT v2 uses Tencent HY-MT1.5-7B, revision \code{397085d46158}, in FP16 on two Kaggle T4 GPUs with batch size 4. The configuration targets segments of roughly 300 characters, with temperature 0.7, top-$p$ 0.6, top-$k$ 20 and seed 42. The prompt and glossary guide names, quantities and historical units. The worker flags empty, truncated, short or non-Vietnamese generations, stray Han characters and commentary, then retries failed segments. The 20-page comparison motivated this pipeline choice.
+
+\td{} translates the supplied Hán reference. \tc{} translates voted Hán OCR for the same 161 Đan Khê pages. Both are scored against the same Vietnamese references. The selected vote differs from the earlier Đan Khê vote only on page 1, outside the 161 evaluation IDs. Full-book translation starts from the voted book text.
+\todo{Confirm rendering settings for CLC and other OCR runs. Collect missing per-book timings and verify instructor access to Kaggle notebooks.}
+
+\clearpage
+\section{OCR and voting results}
+\subsection{Coverage and CER by book}
+The selected vote has text for 1,231 of 1,233 pages. Gia giảm pages 113 and 114 have no usable vote. Page 113 has an empty normalized reference. Page 114 contributes 28 errors for 28 reference characters. CER uses NFKC, traditional-to-simplified conversion and removal of punctuation, symbols and whitespace. Pages with empty normalized references are excluded. Per-page edit counts are capped at reference length. Corpus CER divides summed edits by summed reference characters.
+
+\begin{table}[!ht]
+\centering\tabletext
+\caption{Page coverage and CER for the assigned books.}
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\toprule
+Book & Vote / PDF & Scored & Earlier CER & Selected CER \\
+\midrule
+Bổ di chân truyền y học nguyên lưu, vol. 7 & 88/88 & 73 & 44.75\% & 35.62\% \\
+Gia giảm thập tam phương & 112/114 & 112 & 10.12\% & 10.00\% \\
+Hoạt thế lương phương & 101/101 & 100 & 13.35\% & 13.05\% \\
+Kinh trị phụ nhân tiểu nhi chư chứng tổng lược & 85/85 & 84 & 29.82\% & 29.14\% \\
+Thiên kim bảo yếu & 211/211 & 211 & 1.06\% & 1.48\% \\
+Tân san phổ tế lương phương & 124/124 & 124 & 7.47\% & 8.33\% \\
+Tĩnh Vân Trai tập nghiệm phương & 123/123 & 123 & 21.39\% & 21.15\% \\
+Y học thuyết nghi & 139/139 & 138 & 7.13\% & 6.88\% \\
+Đan Khê tâm pháp & 163/163 & 162 & 0.29\% & 0.29\% \\
+Đậu trúng tạp chứng & 85/85 & 84 & 22.45\% & 22.91\% \\
+\midrule
+\textbf{Corpus} & \textbf{1,231/1,233} & \textbf{1,211} & \textbf{12.9521\%} & \textbf{12.2425\%} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Replaying the selected rule reproduced all 1,231 vote records, with 57,761 edits over 471,807 normalized reference characters. CER decreased 0.7077 percentage points from the reproduced B0 value of 12.9502\%. Thiên kim, Tân san and Đậu trúng worsened relative to the earlier handoff.
+
+\clearpage
+\subsection{Comparison on common pages}
+\begin{table}[!ht]
+\centering\tabletext
+\caption{CER for the engines and vote on 1,194 common pages. Agreement is averaged across pages with a vote.}
+\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}
+\toprule
+Book & Pages & Hunyuan & Paddle & CLC & Vote & Agreement \\
+\midrule
+Bổ di & 70 & 33.63\% & 49.44\% & 88.11\% & 34.41\% & 25.72\% \\
+Gia giảm & 111 & 9.34\% & 18.82\% & 18.33\% & 9.94\% & 75.80\% \\
+Hoạt thế & 98 & 12.71\% & 24.98\% & 21.60\% & 13.04\% & 71.46\% \\
+Kinh trị & 83 & 28.15\% & 47.28\% & 50.18\% & 29.14\% & 44.03\% \\
+Thiên kim & 206 & 1.44\% & 3.51\% & 2.95\% & 1.48\% & 95.10\% \\
+Tân san & 123 & 7.29\% & 13.35\% & 17.31\% & 8.33\% & 81.25\% \\
+Tĩnh Vân Trai & 121 & 20.38\% & 30.75\% & 37.00\% & 21.13\% & 58.16\% \\
+Y học thuyết nghi & 137 & 6.47\% & 10.38\% & 17.07\% & 6.88\% & 82.70\% \\
+Đan Khê & 162 & 0.31\% & 0.48\% & 4.96\% & 0.29\% & 95.67\% \\
+Đậu trúng & 83 & 22.13\% & 31.69\% & 31.90\% & 22.90\% & 62.76\% \\
+\midrule
+\textbf{Corpus} & \textbf{1,194} & \textbf{11.60\%} & \textbf{18.86\%} & \textbf{24.50\%} & \textbf{12.08\%} & \textbf{74.27\%} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+B0 scored 12.79\% CER on the common set, with mean agreement of 73.86\%. Hunyuan had the lowest measured CER. The reference was generated by HunyuanOCR, so disagreements also require inspection of the scans. The notebook records 100\% agreement when only one source is valid.
+
+\subsection{Manual checks and error examples}
+Trọng's earlier voting sample contains 20 disagreements in Bổ di and ten in Gia giảm. Nine favor the vote, nine favor the reference, 11 have errors on both sides and one is unclear. At Bổ di page 65, the scan reads \han{再煎一劑服之}. CLC and Paddle preserve \han{劑}, while Hunyuan reads \han{覓} and the reference reads \han{剉}. At page 17, all three engines miss \han{虚} in \han{血虚宜用川芎}. On Gia giảm page 50, two engines omit the small \han{炒} annotation after \han{薏苡仁}.
+
+Tôn reports that changing the pivot dropped part of the columns beside the title on Hoạt thế page 99, including material near \han{皇南保大六年} and \han{沐恩弟子}. Nam reports checking 30 disagreements on his two books. His handoff includes the reflection and translation diagnostics, with the annotated OCR CSV and scan evidence still to be collected.
+\todo{Review 30 disagreements on the selected group vote and record outcomes in \code{kiem\_tay.csv}. Complete the scan-backed analysis of the five highest-CER pages and attach the teammate evidence.}
+
+\clearpage
+\section{Translation results}
+\subsection{Controlled comparison on 20 Đan Khê pages}
+Both pipelines used the same 20 full-page IDs and Vietnamese references. HY-MT completed all 74 segments per input condition. Its notebooks took 31 min 37 s for reference Hán and 30 min 9 s for voted OCR. The length ratio divides whitespace-token counts in the output by those in the reference.
+
+\begin{table}[!ht]
+\centering\tabletext
+\caption{Translation baseline and HY-MT v2 on the same 20 pages.}
+\begin{tabularx}{\linewidth}{@{}YYrrrr@{}}
+\toprule
+Input & Pipeline & Corpus chrF++ & Page mean & Han leakage & Length ratio \\
+\midrule
+Reference Hán & Qwen2.5 & 16.49 & 17.99 & 36.23\% & 0.338 \\
+Reference Hán & HY-MT v2 & 47.89 & 47.26 & 0\% & 1.316 \\
+Voted OCR & Qwen2.5 & 19.51 & 20.61 & 30.48\% & 0.369 \\
+Voted OCR & HY-MT v2 & 48.26 & 47.62 & 0\% & 1.308 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+On page 151, Qwen mostly copied the Hán input and scored 0.00 chrF++, while HY-MT yielded Vietnamese and scored 43.52. HY-MT still missed a named formula in its anchor check. It rendered \han{潤腸丸} as \emph{Viên bổ ruột}, roughly bowel tonic pill, instead of preserving the glossary form \emph{Nhuận tràng hoàn}.
+
+\subsection{Graded book: 161-page evaluation}
+The available archives contain the same 161 IDs. We used SacreBLEU \code{CHRF(word\_order=2)} with the same Vietnamese references. The corpus score aggregates n-gram statistics. The page mean weights each page equally. Pages with missing segments remain in the evaluation.
+
+\begin{table}[!ht]
+\centering\tabletext
+\caption{Current Đan Khê results and the pre-repair reference-input score.}
+\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}
+\toprule
+Output & Segments & \shortstack{Corpus\\chrF++} & \shortstack{Page\\mean} & \shortstack{Han\\leakage} & \shortstack{Length\\ratio} & \shortstack{Partial\\pages} \\
+\midrule
+\td{} before repair & 617/620 & 46.13 & 46.17 & 0\% & 1.3758 & 3 \\
+\td{} after repair & 620/620 & 46.22 & 46.30 & 0\% & 1.3818 & 0 \\
+\tc{} available run & 617/619 & 46.04 & 46.08 & 0\% & 1.3761 & 2 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+The reference-input repair recovered three segments on pages 6, 111 and 155 in about 10 min 43 s. The reference Hán on page 6 includes material about Big5 encoding. The available OCR-input result has missing segments on pages 6 and 116. The original runs took about 4 h 34 min and 4 h 24 min, respectively.
+\todo{The OCR-input repair was still queued at the latest check. Download its output, verify the 161 IDs and recompute metrics. Cross-check the packaged files with the course scoring notebook.}
+
+\clearpage
+\begingroup
+\linespread{1.17}\selectfont
+\subsection{Full-book handoffs}
+\begin{table}[!ht]
+\centering\tabletext
+\caption{Translation coverage for all nine full books on 30 November 2026. Đan Khê is reported in the separate graded evaluation.}
+\begin{tabularx}{\linewidth}{@{}lYrrrr@{}}
+\toprule
+Owner & Book & Total & HY-MT & Added & Present \\
+\midrule
+Trọng & Bổ di, vol. 7 & 236 & 233 & 3 & 236 \\
+ & Gia giảm & 229 & 224 & 5 & 229 \\
+Nam & Kinh trị & 168 & 162 & 0 & 162 \\
+ & Y học thuyết nghi & 274 & 270 & 0 & 270 \\
+Tôn & Hoạt thế & 190 & 186 & 4 & 190 \\
+ & Thiên kim & 211 & 208 & 3 & 211 \\
+ & Đậu trúng & 168 & 151 & 17 & 168 \\
+Chương & Tân san & 233 & 231 & 2 & 233 \\
+ & Tĩnh Vân Trai & 253 & 251 & 2 & 253 \\
+\midrule
+ & \textbf{Total} & \textbf{1,962} & \textbf{1,916} & \textbf{36} & \textbf{1,952} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\textbf{Trọng.} Both whole books have all 465 positions filled. The first run accepted 441 segments in about 4 h 13 min. A resume increased this to 444 in 47 min. A second repair used shorter segments as a fallback and raised the count to 457 in about 1 h 12 min. The remaining eight were translated manually against OCR and scans. Unclear readings were marked. Two passages from a commentary on the \emph{Former Ode on the Red Cliff} were also checked against Su Shi's text.
+
+\textbf{Nam.} His handoff identifies the selected vote and the shared HY-MT v2 configuration. Notebook wall time was 3 h 55 min 34 s. He estimates 1 h 24 min for the Kinh trị first pass and 2 h 26 min for Y học thuyết nghi with its retries. The two timings use different scopes. The exported files contain six and four untranslated markers, respectively, and no detectable Han characters. The diagnostics include OCR noise, a Nôm passage and the catalog label R.1963.
+
+\textbf{Tôn.} The notebook accepted 545 of 569 segments. The speed log reports 4 h 24 min 42 s for the worker and 4 h 26 min 56 s of notebook wall time. The three files under \code{codex\_dich\_bo\_sung/} fill all 24 missing positions. The surrounding text matches the base files after line-ending normalization. The supplemented files have no untranslated markers or detectable Han characters.
+
+\textbf{Chương.} The first run passed 481 of 486 segments and the resume raised that to 482. Four rejected segments were edited against the scans. All four edits occur exactly once in the final files. The input SHA-256 matches the two texts in the selected voting archive. The handoff reports 3 h 57 min 05 s of combined notebook wall time and estimates 2 h 00 min 15 s of generation for Tân san and 1 h 47 min 09 s for Tĩnh Vân Trai, including retries.
+
+The nine books have no official Vietnamese references in the grading set. Segment counts measure coverage. Some accepted text still repeats prompt instructions, including examples in both of Chương's books.
+\todo{Resolve Nam's ten missing segments, audit prompt echoes, and add terminology examples paired with source text.}
+\endgroup
+
+\clearpage
+\section{Experiments and improvements}
+The voting ablation holds OCR shards, filtering and scoring fixed. Each variant changes one component from B0. There are 559 scored development pages and 652 held-out test pages.
+
+\begin{table}[!ht]
+\centering\tabletext
+\caption{One-factor voting ablations on the development split.}
+\begin{tabularx}{\linewidth}{@{}lYr@{}}
+\toprule
+Setup & Change relative to B0 & Dev CER \\
+\midrule
+B0 & Default voting & 12.7676\% \\
+Reversed priority & Paddle, then CLC, then Hunyuan & 12.7965\% \\
+Low-agreement & Switch to Hunyuan pivot under the B0 agreement conditions & \textbf{12.0022\%} \\
+Normalized distance & Divide edit distance by the longer input length when choosing the pivot & 12.1978\% \\
+Pivot only & Export the pivot without character-level voting & 12.8804\% \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+Reversing priority raised CER by 0.0289 percentage points. Dropping character voting raised it by 0.1128 points. On the held-out split, the selected rule lowered CER from 13.0936\% to 12.4311\%, with 1,751 fewer edits. Errors fell on 41 pages, were unchanged on 609 and rose on two. Bổ di accounted for 1,519 fewer edits. Tân san page 83 rose from 18 to 195 errors, demonstrating that a pivot change can lose text even when aggregate CER improves.
+
+On the same 20 translation pages, HY-MT v2 improves reference-input corpus chrF++ by 31.40 points and the page mean by 29.27 points, while reducing Han leakage from 36.23\% to zero. OCR-input corpus chrF++ improves by 28.75 points. This comparison measures the combined change in model, prompt, glossary, segmentation and retry.
+
+Nam's handoff reports Kinh trị Han leakage of 29.99\% with Qwen2.5-7B-Instruct, 9.78\% with SeaLLMs-v3-7B-Chat, and zero detectable leakage in his HY-MT export. He reports repetition and prompt echo with SeaLLMs. The handoff contains no reference-based scores for these whole-book trials.
+\todo{Attach scan-backed examples for B0 versus the selected vote. Record Nam's earlier run settings and scoring scope if treating that comparison as a reproducible experiment.}
+
+\clearpage
+\section{Discussion questions}
+\subsection{Which page had the highest CER, and what went wrong?}
+Hoạt thế page 100 ties at 100\% CER. The scan is a nearly empty cover with the archive label \emph{R.1788}. Hunyuan and CLC disagreed, and the two-output rule chose Hunyuan, which produced \han{己亥歲 陰陽}. All five normalized reference characters counted as errors.
+
+\begin{center}
+\includegraphics[height=37mm]{img/hoat-the-p100.png}\\
+\small Hoạt thế lương phương, OCR page 100. Scan excerpt from the earlier group report.
+\end{center}
+
+\subsection{Did the output retain Han characters?}
+Qwen frequently copied Han text, as on Đan Khê page 151. HY-MT's filter and retry reduced this leakage. Both available 161-page exports have zero detected leakage under the scoring range. Rejected candidates sometimes contained Han text, and some accepted candidates repeated Vietnamese prompt instructions.
+
+\subsection{How did OCR errors affect translation?}
+Before repair, the OCR-input corpus chrF++ was 0.09 points below the reference-input result. On the same 157 fully translated pages, the scores were 46.14 and 46.24. On page 57 of the 20-page experiment, voting CER was about 0.3\%, but Qwen fell from 17.19 to 4.00 and copied Han text. HY-MT scored 48.39 and 47.59 on that page. Page 18 of the 161-page run had identical Hán inputs but scored 39.14 and 34.78. Sampling therefore also affects page-level differences.
+
+Tôn's Hoạt thế page 1 example shows a different error. In its printing context, \han{叶力恭刋} means jointly and respectfully engraved for printing. The translation treated the opening words as a person's name and lost the reference to printing.
+
+\subsection{What would we test with one more GPU week?}
+We would keep checkpoint, prompt, glossary and evaluation set fixed while comparing shorter segments. We would measure accepted coverage, Han leakage, chrF++ and runtime on the same pages, then inspect quantities, historical units, names of formulas and prompt echo. Matched sampling seeds would help distinguish OCR effects from translation variability.
+
+\clearpage
+\begingroup
+\linespread{1.13}\selectfont
+\section{Contributions and individual reflections}
+\textbf{Bùi Nguyễn Đức Trọng.} Trọng handled OCR for Bổ di, Gia giảm and Đan Khê, reviewed the 30-position OCR sample, ran the 20-page and 161-page translation evaluations, and completed the two whole-book files. The Bổ di image checks showed that an apparent OCR error can come from the automatic reference. Keeping the Vietnamese references fixed made the two translation inputs easier to compare. Segment-level recovery preserved work from the previous runs, and the last eight segments still required scan review.
+
+\textbf{Phạm Hữu Nam.} Nam handled OCR, voting review and translation for Kinh trị and Y học thuyết nghi. His handoff emphasizes separating PDF page count, usable OCR records and pages included in CER. He reports that checking the scans is particularly important because one OCR engine generated the reference. His experiments highlighted the effects of model choice and filtering on leakage, and diagnostic JSONL helped trace ten missing segments.
+
+\textbf{Huỳnh Chí Tôn.} Tôn handled OCR for Hoạt thế, Thiên kim and Đậu trúng, contributed to the voting ablation, and supplied their automated and supplemented translations. His Hoạt thế page 99 example shows why he checks column boundaries and lost text after changing the pivot. His page 1 printing example shows why automatic acceptance still needs source review. He uses coverage counts alongside paired reading of the scans and translated text.
+
+\textbf{Nguyễn Chánh Chương.} Chương handled OCR and translation for Tân san and Tĩnh Vân Trai using the selected vote and the shared HY-MT v2 pipeline. He resumed from a checkpoint when several segments failed the output filter. His draft reflection identifies Han-script flags as useful for finding segments to review, and scan comparison as necessary for checking meaning and historical units. It also recommends retaining a mapping from each edited segment to its PDF page.
+\todo{Confirm the final wording of Chương's draft reflection with him.}
+
+\section*{Sources and reproducibility}
+\addcontentsline{toc}{section}{Sources and reproducibility}
+\begin{itemize}[nosep]
+\item Course submission instructions and 18 November supplement, including the evaluation notebook \code{4\_danh\_gia.ipynb}.
+\item Group OCR and ablation package \code{CV07\_submission\_OCR (1).zip}, selected vote package \code{low\_agreement\_final.zip}, and the group's earlier OCR report for the cover scan.
+\item Trọng's 20-page and 161-page evaluation CSVs and \code{ban\_dich\_bo\_sung.json}. Kaggle runs: \href{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-books-repair}{books}, \href{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-final-test-dich-repair}{reference input}, \href{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-final-test-chuoi-repair}{OCR input}.
+\item Nam's \code{Pham\_Huu\_Nam\_Ban\_Giao.zip}. Kaggle notebooks: \href{https://www.kaggle.com/code/amnpham/nam-dich-2-sach}{translation}, \href{https://www.kaggle.com/code/ieltsmater/ocr-sach-yhct-nam}{Hunyuan}, \href{https://www.kaggle.com/code/ieltsmater/ocr-paddle-nam-sach}{Paddle}.
+\item Tôn's \code{TON.zip} with notes, speed log, and automated and supplemented files. \href{https://www.kaggle.com/code/tonhuynhchi/hy-mt-v2-d-ch-h-n-vi-t-n-p-b-i-cv07}{Kaggle translation notebook}.
+\item Chương's \code{CV07\_ban\_giao\_Chuong.zip} with the translation summary and edit log. Kaggle: \href{https://www.kaggle.com/code/chubeecode/cv07-low-agreement-voting}{voting}, \href{https://www.kaggle.com/code/chubeecode/cv07-low-agreement-hymt-chuong}{first translation run}, \href{https://www.kaggle.com/code/nguyenthaoo/cv07-low-agreement-hymt-chuong-resume}{resume}.
+\item Su Shi, \emph{Former Ode on the Red Cliff}. \href{https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=882}{National Palace Museum digital archive}.
+\end{itemize}
+\endgroup

@@ -1,0 +1,5 @@
+﻿luot,model,chrf_corpus,chrf_trung_binh_trang,ti_le_ro_chu_han,ti_le_do_dai,trang_thieu,doan_dat,tong_so_doan,thoi_gian_notebook_giay
+test_dich,HY-MT v2,47.89,47.26,0.0,1.3155,0,74,74,1896.5
+test_dich,Qwen2.5,16.49,17.99,0.3623,0.338,0,,,
+test_chuoi,HY-MT v2,48.26,47.62,0.0,1.3083,0,74,74,1809.3
+test_chuoi,Qwen2.5,19.51,20.61,0.3048,0.3691,0,,,

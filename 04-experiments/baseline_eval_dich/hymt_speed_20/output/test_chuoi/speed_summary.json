@@ -1,0 +1,16 @@
+{
+  "worker_seconds": 499.7,
+  "generation_seconds": {
+    "initial": 413.3
+  },
+  "completed_generation_calls": {
+    "initial_batch_4": 5
+  },
+  "oom_fallbacks": 0,
+  "source": "test_chuoi_zh",
+  "requested_batch": 4,
+  "attempted": 20,
+  "accepted": 20,
+  "total": 20,
+  "notebook_seconds": 632.7
+}

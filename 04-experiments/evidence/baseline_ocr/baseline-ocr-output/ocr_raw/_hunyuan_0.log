@@ -1,0 +1,61 @@
+[hunyuan#0] 57 trang, đã xong 0, chạy 57
+[transformers] The `use_fast` parameter is deprecated and will be removed in a future version. Use `backend="torchvision"` instead of `use_fast=True`, or `backend="pil"` instead of `use_fast=False`.
+Loading weights:   0%|          | 0/714 [00:00<?, ?it/s]Loading weights:  15%|█▍        | 105/714 [00:00<00:00, 985.78it/s]Loading weights:  29%|██▊       | 204/714 [00:00<00:01, 395.14it/s]Loading weights:  37%|███▋      | 261/714 [00:00<00:01, 360.83it/s]Loading weights:  43%|████▎     | 306/714 [00:00<00:01, 334.57it/s]Loading weights:  50%|████▉     | 356/714 [00:00<00:00, 367.20it/s]Loading weights:  57%|█████▋    | 404/714 [00:01<00:00, 390.95it/s]Loading weights:  63%|██████▎   | 450/714 [00:01<00:00, 389.18it/s]Loading weights:  70%|███████   | 500/714 [00:01<00:00, 412.17it/s]Loading weights:  79%|███████▉  | 563/714 [00:01<00:00, 468.96it/s]Loading weights:  88%|████████▊ | 628/714 [00:01<00:00, 502.00it/s]Loading weights:  97%|█████████▋| 691/714 [00:01<00:00, 533.75it/s]Loading weights: 100%|██████████| 714/714 [00:01<00:00, 445.96it/s]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[hunyuan#0] 1/57 Gia_gim_thp_tam_phng tr.1: 17.7s, 202 ký tự | còn ~16 phút
+[hunyuan#0] 2/57 Gia_gim_thp_tam_phng tr.3: 23.1s, 407 ký tự | còn ~19 phút
+[hunyuan#0] 3/57 Gia_gim_thp_tam_phng tr.5: 24.1s, 418 ký tự | còn ~19 phút
+[hunyuan#0] 4/57 Gia_gim_thp_tam_phng tr.7: 21.8s, 372 ký tự | còn ~19 phút
+[hunyuan#0] 5/57 Gia_gim_thp_tam_phng tr.9: 22.5s, 383 ký tự | còn ~19 phút
+[hunyuan#0] 6/57 Gia_gim_thp_tam_phng tr.11: 23.4s, 384 ký tự | còn ~19 phút
+[hunyuan#0] 7/57 Gia_gim_thp_tam_phng tr.13: 23.4s, 383 ký tự | còn ~19 phút
+[hunyuan#0] 8/57 Gia_gim_thp_tam_phng tr.15: 23.3s, 415 ký tự | còn ~18 phút
+[hunyuan#0] 9/57 Gia_gim_thp_tam_phng tr.17: 21.1s, 362 ký tự | còn ~18 phút
+[hunyuan#0] 10/57 Gia_gim_thp_tam_phng tr.19: 21.0s, 357 ký tự | còn ~17 phút
+[hunyuan#0] 11/57 Gia_gim_thp_tam_phng tr.21: 21.3s, 381 ký tự | còn ~17 phút
+[hunyuan#0] 12/57 Gia_gim_thp_tam_phng tr.23: 22.9s, 398 ký tự | còn ~17 phút
+[hunyuan#0] 13/57 Gia_gim_thp_tam_phng tr.25: 22.5s, 390 ký tự | còn ~16 phút
+[hunyuan#0] 14/57 Gia_gim_thp_tam_phng tr.27: 21.4s, 382 ký tự | còn ~16 phút
+[hunyuan#0] 15/57 Gia_gim_thp_tam_phng tr.29: 23.9s, 426 ký tự | còn ~16 phút
+[hunyuan#0] 16/57 Gia_gim_thp_tam_phng tr.31: 22.2s, 401 ký tự | còn ~15 phút
+[hunyuan#0] 17/57 Gia_gim_thp_tam_phng tr.33: 23.7s, 383 ký tự | còn ~15 phút
+[hunyuan#0] 18/57 Gia_gim_thp_tam_phng tr.35: 23.9s, 414 ký tự | còn ~15 phút
+[hunyuan#0] 19/57 Gia_gim_thp_tam_phng tr.37: 20.0s, 324 ký tự | còn ~14 phút
+[hunyuan#0] 20/57 Gia_gim_thp_tam_phng tr.39: 20.1s, 328 ký tự | còn ~14 phút
+[hunyuan#0] 21/57 Gia_gim_thp_tam_phng tr.41: 20.2s, 309 ký tự | còn ~13 phút
+[hunyuan#0] 22/57 Gia_gim_thp_tam_phng tr.43: 20.1s, 300 ký tự | còn ~13 phút
+[hunyuan#0] 23/57 Gia_gim_thp_tam_phng tr.45: 21.3s, 385 ký tự | còn ~12 phút
+[hunyuan#0] 24/57 Gia_gim_thp_tam_phng tr.47: 22.7s, 399 ký tự | còn ~12 phút
+[hunyuan#0] 25/57 Gia_gim_thp_tam_phng tr.49: 23.3s, 409 ký tự | còn ~12 phút
+[hunyuan#0] 26/57 Gia_gim_thp_tam_phng tr.51: 22.7s, 372 ký tự | còn ~11 phút
+[hunyuan#0] 27/57 Gia_gim_thp_tam_phng tr.53: 24.0s, 362 ký tự | còn ~11 phút
+[hunyuan#0] 28/57 Gia_gim_thp_tam_phng tr.55: 20.6s, 350 ký tự | còn ~11 phút
+[hunyuan#0] 29/57 Gia_gim_thp_tam_phng tr.57: 23.6s, 443 ký tự | còn ~10 phút
+[hunyuan#0] 30/57 Gia_gim_thp_tam_phng tr.59: 23.6s, 390 ký tự | còn ~10 phút
+[hunyuan#0] 31/57 Gia_gim_thp_tam_phng tr.61: 24.8s, 399 ký tự | còn ~10 phút
+[hunyuan#0] 32/57 Gia_gim_thp_tam_phng tr.63: 23.5s, 416 ký tự | còn ~9 phút
+[hunyuan#0] 33/57 Gia_gim_thp_tam_phng tr.65: 22.5s, 404 ký tự | còn ~9 phút
+[hunyuan#0] 34/57 Gia_gim_thp_tam_phng tr.67: 31.1s, 566 ký tự | còn ~9 phút
+[hunyuan#0] 35/57 Gia_gim_thp_tam_phng tr.69: 28.6s, 535 ký tự | còn ~8 phút
+[hunyuan#0] 36/57 Gia_gim_thp_tam_phng tr.71: 27.7s, 520 ký tự | còn ~8 phút
+[hunyuan#0] 37/57 Gia_gim_thp_tam_phng tr.73: 25.3s, 453 ký tự | còn ~8 phút
+[hunyuan#0] 38/57 Gia_gim_thp_tam_phng tr.75: 25.0s, 444 ký tự | còn ~7 phút
+[hunyuan#0] 39/57 Gia_gim_thp_tam_phng tr.77: 21.5s, 373 ký tự | còn ~7 phút
+[hunyuan#0] 40/57 Gia_gim_thp_tam_phng tr.79: 22.3s, 379 ký tự | còn ~7 phút
+[hunyuan#0] 41/57 Gia_gim_thp_tam_phng tr.81: 22.5s, 383 ký tự | còn ~6 phút
+[hunyuan#0] 42/57 Gia_gim_thp_tam_phng tr.83: 28.8s, 401 ký tự | còn ~6 phút
+[hunyuan#0] 43/57 Gia_gim_thp_tam_phng tr.85: 28.3s, 399 ký tự | còn ~5 phút
+[hunyuan#0] 44/57 Gia_gim_thp_tam_phng tr.87: 23.6s, 390 ký tự | còn ~5 phút
+[hunyuan#0] 45/57 Gia_gim_thp_tam_phng tr.89: 22.2s, 325 ký tự | còn ~5 phút
+[hunyuan#0] 46/57 Gia_gim_thp_tam_phng tr.91: 23.4s, 401 ký tự | còn ~4 phút
+[hunyuan#0] 47/57 Gia_gim_thp_tam_phng tr.93: 22.4s, 415 ký tự | còn ~4 phút
+[hunyuan#0] 48/57 Gia_gim_thp_tam_phng tr.95: 23.2s, 396 ký tự | còn ~3 phút
+[hunyuan#0] 49/57 Gia_gim_thp_tam_phng tr.97: 23.6s, 382 ký tự | còn ~3 phút
+[hunyuan#0] 50/57 Gia_gim_thp_tam_phng tr.99: 24.0s, 390 ký tự | còn ~3 phút
+[hunyuan#0] 51/57 Gia_gim_thp_tam_phng tr.101: 21.9s, 354 ký tự | còn ~2 phút
+[hunyuan#0] 52/57 Gia_gim_thp_tam_phng tr.103: 23.2s, 380 ký tự | còn ~2 phút
+[hunyuan#0] 53/57 Gia_gim_thp_tam_phng tr.105: 21.6s, 341 ký tự | còn ~2 phút
+[hunyuan#0] 54/57 Gia_gim_thp_tam_phng tr.107: 17.4s, 239 ký tự | còn ~1 phút
+[hunyuan#0] 55/57 Gia_gim_thp_tam_phng tr.109: 18.1s, 254 ký tự | còn ~1 phút
+[hunyuan#0] 56/57 Gia_gim_thp_tam_phng tr.111: 20.8s, 345 ký tự | còn ~0 phút
+[hunyuan#0] 57/57 Gia_gim_thp_tam_phng tr.113: 5.8s, 18 ký tự | còn ~0 phút

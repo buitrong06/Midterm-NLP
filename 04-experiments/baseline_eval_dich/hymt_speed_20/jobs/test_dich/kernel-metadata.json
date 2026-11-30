@@ -1,0 +1,18 @@
+{
+  "id": "trongbui06/hymt-v2-speed-20-test-dich",
+  "title": "HYMT V2 Speed 20 Test Dich",
+  "code_file": "hymt_v2_speed_20.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "trongbui06/golden-bui-nguyen-duc-trong"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

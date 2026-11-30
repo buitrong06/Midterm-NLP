@@ -1,0 +1,205 @@
+{
+  "run_id": "b8eeb8c61490449f",
+  "accepted": 20,
+  "books": [
+    {
+      "book": "Đan_Khê_tâm_pháp__p2",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p7",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p18",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p24",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p35",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p40",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p51",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p57",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p69",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p74",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p85",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p91",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p102",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p107",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p118",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p124",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p135",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p140",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p151",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p163",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    }
+  ],
+  "total": 20,
+  "attempted": 20,
+  "remaining": 0,
+  "unattempted": 0,
+  "rejected": 0,
+  "limit": null,
+  "incomplete_reasons": [],
+  "pipeline_version": "hymt1_5_dankhe_v2_speed_20",
+  "model": "tencent/HY-MT1.5-7B",
+  "revision": "397085d46158ad0b437ffd74228499e8c2a35c76",
+  "worker_sha256": "85f70ce9f5cb543ce1d297e1678a5efe8ae6855bba0d4943c56f0851e7d446bf",
+  "benchmark": {
+    "total": 6,
+    "language_passed": 6,
+    "anchor_passed": 5,
+    "required_anchor_pass": 5,
+    "decision": "continue"
+  },
+  "status": "complete"
+}

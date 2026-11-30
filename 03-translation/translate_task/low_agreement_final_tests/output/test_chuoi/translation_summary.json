@@ -1,0 +1,1476 @@
+{
+  "run_id": "3db63c72f16f98d2",
+  "accepted": 617,
+  "books": [
+    {
+      "book": "Đan_Khê_tâm_pháp__p2",
+      "total": 3,
+      "accepted": 3,
+      "attempted": 3,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p3",
+      "total": 3,
+      "accepted": 3,
+      "attempted": 3,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p4",
+      "total": 2,
+      "accepted": 2,
+      "attempted": 2,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p5",
+      "total": 2,
+      "accepted": 2,
+      "attempted": 2,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p6",
+      "total": 3,
+      "accepted": 2,
+      "attempted": 3,
+      "remaining": 1,
+      "unattempted": 0,
+      "rejected": 1
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p7",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p8",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p9",
+      "total": 3,
+      "accepted": 3,
+      "attempted": 3,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p10",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p11",
+      "total": 3,
+      "accepted": 3,
+      "attempted": 3,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p12",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p13",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p14",
+      "total": 3,
+      "accepted": 3,
+      "attempted": 3,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p15",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p16",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p17",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p18",
+      "total": 1,
+      "accepted": 1,
+      "attempted": 1,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p19",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p20",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p21",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p22",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p23",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p24",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p25",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p26",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p27",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p28",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p29",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p30",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p31",
+      "total": 2,
+      "accepted": 2,
+      "attempted": 2,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p32",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p33",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p34",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p35",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p36",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p37",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p38",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p39",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p40",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p41",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p42",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p43",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p44",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p45",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p46",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p47",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p48",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p49",
+      "total": 3,
+      "accepted": 3,
+      "attempted": 3,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p50",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p51",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p52",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p53",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p54",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p55",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p56",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p57",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p58",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p59",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p60",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p61",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p62",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p63",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p64",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p65",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p66",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p68",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p69",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p70",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p71",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p72",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p73",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p74",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p75",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p76",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p77",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p78",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p79",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p80",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p81",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p82",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p83",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p84",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p85",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p86",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p87",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p88",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p89",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p90",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p91",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p92",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p93",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p94",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p95",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p96",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p97",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p98",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p99",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p100",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p101",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p102",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p103",
+      "total": 3,
+      "accepted": 3,
+      "attempted": 3,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p104",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p105",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p106",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p107",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p108",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p109",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p110",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p111",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p112",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p113",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p114",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p115",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p116",
+      "total": 4,
+      "accepted": 3,
+      "attempted": 4,
+      "remaining": 1,
+      "unattempted": 0,
+      "rejected": 1
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p117",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p118",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p119",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p120",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p121",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p122",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p123",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p124",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p125",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p126",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p127",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p128",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p129",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p130",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p131",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p132",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p133",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p134",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p135",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p136",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p137",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p138",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p139",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p140",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p141",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p142",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p143",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p144",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p145",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p146",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p147",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p148",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p149",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p150",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p151",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p152",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p153",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p154",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p155",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p156",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p157",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p158",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p159",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p160",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p161",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p162",
+      "total": 4,
+      "accepted": 4,
+      "attempted": 4,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    },
+    {
+      "book": "Đan_Khê_tâm_pháp__p163",
+      "total": 2,
+      "accepted": 2,
+      "attempted": 2,
+      "remaining": 0,
+      "unattempted": 0,
+      "rejected": 0
+    }
+  ],
+  "total": 619,
+  "attempted": 619,
+  "remaining": 2,
+  "unattempted": 0,
+  "rejected": 2,
+  "limit": null,
+  "incomplete_reasons": [
+    "rejected_outputs"
+  ],
+  "pipeline_version": "hymt1_5_cv07_final",
+  "model": "tencent/HY-MT1.5-7B",
+  "revision": "397085d46158ad0b437ffd74228499e8c2a35c76",
+  "worker_sha256": "85f70ce9f5cb543ce1d297e1678a5efe8ae6855bba0d4943c56f0851e7d446bf",
+  "benchmark": {
+    "total": 6,
+    "language_passed": 6,
+    "anchor_passed": 5,
+    "required_anchor_pass": 5,
+    "decision": "continue"
+  },
+  "status": "partial"
+}

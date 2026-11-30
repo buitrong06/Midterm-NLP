@@ -1,0 +1,42 @@
+[{"stream_name":"stderr","time":8.867336374,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":8.867449867,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":10.297618219,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.297675494,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.297682251,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.297687338,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.234834882,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.234882758,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.234889262,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.234893942,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":18.594560264,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":18.595306722,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":18.595324912,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":18.595331233,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":18.595336433,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":18.595341434,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":18.595345388,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":18.595349264,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":18.595353305,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":18.59535702,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":18.595360942,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":18.595364916,"data":"Exception encountered at \"In [2]\":\n"}
+,{"stream_name":"stderr","time":18.595368671,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":18.595372817,"data":"AssertionError                            Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":18.595377331,"data":"/tmp/ipykernel_16/2220895597.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":18.595381637,"data":"     20         return os.environ.get(ten, \"\")\n"}
+,{"stream_name":"stderr","time":18.595403480999998,"data":"     21 USER, PASS = secret(\"CLC_USER\"), secret(\"CLC_PASS\")\n"}
+,{"stream_name":"stderr","time":18.595408777,"data":"---\u003e 22 assert USER and PASS, \"Chưa có tài khoản: Add-ons \u003e Secrets \u003e thêm CLC_USER và CLC_PASS (xem hướng dẫn ở đầu notebook)\"\n"}
+,{"stream_name":"stderr","time":18.595415523,"data":"     23 \n"}
+,{"stream_name":"stderr","time":18.595447151,"data":"     24 S = requests.Session()\n"}
+,{"stream_name":"stderr","time":18.59545147,"data":"\n"}
+,{"stream_name":"stderr","time":18.595455463,"data":"AssertionError: Chưa có tài khoản: Add-ons \u003e Secrets \u003e thêm CLC_USER và CLC_PASS (xem hướng dẫn ở đầu notebook)\n"}
+,{"stream_name":"stderr","time":18.595462408,"data":"\n"}
+,{"stream_name":"stderr","time":21.733648793,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":21.733760298,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":21.963067717,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":21.963097244,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":22.923778713,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":23.016167766,"data":"[NbConvertApp] Writing 28208 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":26.348556239,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":27.110962736,"data":"[NbConvertApp] Writing 385956 bytes to __results__.html\n"}
+]

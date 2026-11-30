@@ -1,0 +1,20 @@
+Nhưng dù thế nào đi nữa, trước khi có một tiêu chuẩn chung được đặt ra, tất cả những biện pháp này chỉ giải quyết được các vấn đề bề ngoài mà chưa thể loại bỏ nguyên nhân gốc rễ; chúng chỉ khiến cho tình trạng lộn xộn về các ký tự càng trở nên nghiêm trọng hơn. Bất kỳ ai, hoặc những người phát triển các file font chữ, đều sẽ phải tiến hành các thao tác chuyển đổi này, và điều này sẽ rất phiền phức và tốn thời gian.
+
+Đối với việc xử lý các ký tự cổ trong y học Trung Quốc, phương pháp của chúng tôi như sau:
+Chúng tôi cần phải chuyển đổi hơn 4000 ký tự cổ này sang Unicode và tạo ra các file hình ảnh tương ứng cho chúng:
+1. Thay đổi các font chữ thuộc khoảng $0x8140 \sim 0x8DFE$ và $0x8E40 \sim 0xA0FE$ thành Unicode.
+2. Nếu những ký tự đó không tồn tại trong Unicode, thì sử dụng hình ảnh từ bộ mã CNS hoặc tự thiết kế hình ảnh riêng.
+
+Vấn đề về các ký tự thiếu…
+
+Do những ký tự bị thiếu thường thuộc loại có kích thước không cố định và có định dạng phức tạp, để quản lý chúng một cách thống nhất, chúng tôi sẽ sử dụng các tệp hình ảnh để thực hiện việc chuyển đổi, đồng thời lưu trữ chúng theo mã nguồn gốc của văn bản. Trong tương lai, các chương trình sẽ có thể đọc được mã này và truy xuất hình ảnh tương ứng từ cơ sở dữ liệu để hiển thị. Hệ thống này sử dụng mã hóa Unicode, trong đó có tổng cộng 4112 ký tự, với định dạng như sau:
+- Các ký tự được mã hóa bằng 4 chữ số Unicode không cần sử dụng hình ảnh (2181 ký tự).
+- Các ký tự được mã hóa bằng 5 chữ số Unicode bao gồm toàn bộ bộ ký tự trong ngôn ngữ (227 ký tự).
+- Những ký tự không tìm thấy mã hóa phù hợp là những ký tự được tạo ra riêng (1704 ký tự).
+
+Bước 3: Hệ thống sử dụng cơ chế tương ứng giữa bảng mã phức tạp và đơn giản của Java Zhcode để thực hiện việc chuyển đổi mã. Tuy nhiên, trong bảng mã Đại Ngũ chỉ có các ký tự từ 0xA140 đến 0xF9FE có thể được tương ứng một cách đầy đủ; các ký tự được tạo ra bởi người dùng thì không thể được hệ thống xử lý. Để hệ thống có thể xử lý được những ký tự này, cần phải sử dụng kết hợp với Win32 API, các thư viện DLL bổ sung và JNI mới có thể làm việc hiệu quả. Ngoài ra, để người dùng có thể tìm kiếm được thông tin liên quan một cách nhanh chóng, chúng tôi đã thiết lập một chỉ mục chính cho khoảng 2000 ký tự thường được sử dụng, và liên kết các từ khóa với nội dung tương ứng của chúng. Nếu từ khóa mà người dùng nhập vào không tồn tại trong danh mục này, hệ thống sẽ ngay lập tức chuyển sang chế độ tìm kiếm động và thiết lập lại chỉ mục mới.
+
+Chúng tôi thực sự mong muốn xây dựng một nền tảng đọc sách miễn phí dành cho công chúng, để mọi người có thể bất cứ lúc nào, ở bất cứ đâu cũng có thể tiếp cận với các tác phẩm y học cổ truyền Trung Quốc thông qua nhiều phương thức khác nhau như đọc trực tuyến tại các điểm cố định, tìm kiếm thông tin trực tuyến, hoặc tải về và in ra để đọc kỹ lưỡng. Nhờ đó, chúng ta có thể tiếp cận được những kinh nghiệm quý báu và tinh hoa mà các bậc tiền bối Trung Quốc đã để lại qua các thời đại, giúp những giá trị này không còn bị lãng quên hay mất đi, mà được truyền lại cho thế hệ sau!
+Viện Nghiên cứu Y học Truyền thống Trung Quốc, Đại học Chang Gung, Đài Loan
+Chen Qingwen, Xiao Yuansheng
+Tháng 7 năm 2008

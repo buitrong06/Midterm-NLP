@@ -1,0 +1,388 @@
+[{"stream_name":"stderr","time":13.222270027,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.22235856,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.222367895,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.222372329,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":14.268039396,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":14.268085703,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":14.268092742,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":14.268097151,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":24.08565068,"data":"Đăng nhập được với tài khoản bndtrong2438@apcs.fitus.edu.vn\n"}
+,{"stream_name":"stdout","time":77.253222634,"data":"Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7: 88 trang, còn 88 trang | lang_type 1 | in dọc (tự nhận)\n"}
+,{"stream_name":"stdout","time":82.348174463,"data":"  tr.1: 92 ký tự, 5.3s\n"}
+,{"stream_name":"stdout","time":88.630878166,"data":"  tr.2: 333 ký tự, 6.3s\n"}
+,{"stream_name":"stdout","time":93.622943751,"data":"  tr.3: 179 ký tự, 5.0s\n"}
+,{"stream_name":"stdout","time":101.392158759,"data":"  tr.4: 612 ký tự, 7.8s\n"}
+,{"stream_name":"stdout","time":110.634894859,"data":"  tr.5: 598 ký tự, 9.2s\n"}
+,{"stream_name":"stdout","time":118.498346869,"data":"  tr.6: 502 ký tự, 7.9s\n"}
+,{"stream_name":"stdout","time":127.017529214,"data":"  tr.7: 683 ký tự, 8.5s\n"}
+,{"stream_name":"stdout","time":135.375791429,"data":"  tr.8: 596 ký tự, 8.4s\n"}
+,{"stream_name":"stdout","time":144.98717417,"data":"  tr.9: 645 ký tự, 9.6s\n"}
+,{"stream_name":"stdout","time":154.306979279,"data":"  tr.10: 641 ký tự, 9.3s\n"}
+,{"stream_name":"stdout","time":164.770976255,"data":"  tr.11: 612 ký tự, 10.5s\n"}
+,{"stream_name":"stdout","time":176.566262595,"data":"  tr.12: 571 ký tự, 11.8s\n"}
+,{"stream_name":"stdout","time":188.500833413,"data":"  tr.13: 555 ký tự, 11.9s\n"}
+,{"stream_name":"stdout","time":199.435088805,"data":"  tr.14: 564 ký tự, 10.9s\n"}
+,{"stream_name":"stdout","time":211.009539932,"data":"  tr.15: 571 ký tự, 11.6s\n"}
+,{"stream_name":"stdout","time":226.271316294,"data":"  tr.16: 585 ký tự, 15.3s\n"}
+,{"stream_name":"stdout","time":232.706431185,"data":"  tr.17: 259 ký tự, 6.4s\n"}
+,{"stream_name":"stdout","time":241.574672336,"data":"  tr.18: 730 ký tự, 8.9s\n"}
+,{"stream_name":"stdout","time":249.886759296,"data":"  tr.19: 707 ký tự, 8.3s\n"}
+,{"stream_name":"stdout","time":257.909670564,"data":"  tr.20: 697 ký tự, 8.0s\n"}
+,{"stream_name":"stdout","time":266.682290721,"data":"  tr.21: 684 ký tự, 8.8s\n"}
+,{"stream_name":"stdout","time":275.109670639,"data":"  tr.22: 728 ký tự, 8.4s\n"}
+,{"stream_name":"stdout","time":280.454268329,"data":"  tr.23: 184 ký tự, 5.3s\n"}
+,{"stream_name":"stdout","time":288.530759638,"data":"  tr.24: 709 ký tự, 8.1s\n"}
+,{"stream_name":"stdout","time":297.159298073,"data":"  tr.25: 723 ký tự, 8.6s\n"}
+,{"stream_name":"stdout","time":305.173177484,"data":"  tr.26: 603 ký tự, 8.0s\n"}
+,{"stream_name":"stdout","time":314.029830298,"data":"  tr.27: 628 ký tự, 8.9s\n"}
+,{"stream_name":"stdout","time":323.084194716,"data":"  tr.28: 654 ký tự, 9.1s\n"}
+,{"stream_name":"stdout","time":331.474993291,"data":"  tr.29: 576 ký tự, 8.4s\n"}
+,{"stream_name":"stdout","time":337.920397869,"data":"  tr.30: 351 ký tự, 6.4s\n"}
+,{"stream_name":"stdout","time":347.16330787,"data":"  tr.31: 705 ký tự, 9.2s\n"}
+,{"stream_name":"stdout","time":357.675980993,"data":"  tr.32: 625 ký tự, 10.5s\n"}
+,{"stream_name":"stdout","time":370.616314395,"data":"  tr.33: 611 ký tự, 12.9s\n"}
+,{"stream_name":"stdout","time":387.034499931,"data":"  tr.34: 626 ký tự, 16.4s\n"}
+,{"stream_name":"stdout","time":400.539013957,"data":"  tr.35: 625 ký tự, 13.5s\n"}
+,{"stream_name":"stdout","time":413.687654914,"data":"  tr.36: 580 ký tự, 13.1s\n"}
+,{"stream_name":"stdout","time":422.912158182,"data":"  tr.37: 444 ký tự, 9.2s\n"}
+,{"stream_name":"stdout","time":433.547004188,"data":"  tr.38: 587 ký tự, 10.6s\n"}
+,{"stream_name":"stdout","time":445.8794678,"data":"  tr.39: 599 ký tự, 12.3s\n"}
+,{"stream_name":"stdout","time":456.048913051,"data":"  tr.40: 630 ký tự, 10.2s\n"}
+,{"stream_name":"stdout","time":468.153806932,"data":"  tr.41: 612 ký tự, 12.1s\n"}
+,{"stream_name":"stdout","time":475.057364662,"data":"  tr.42: 410 ký tự, 6.9s\n"}
+,{"stream_name":"stdout","time":485.654267349,"data":"  tr.43: 594 ký tự, 10.6s\n"}
+,{"stream_name":"stdout","time":494.163652702,"data":"  tr.44: 610 ký tự, 8.5s\n"}
+,{"stream_name":"stdout","time":504.479068463,"data":"  tr.45: 585 ký tự, 10.3s\n"}
+,{"stream_name":"stdout","time":514.784881258,"data":"  tr.46: 593 ký tự, 10.3s\n"}
+,{"stream_name":"stdout","time":524.335329723,"data":"  tr.47: 595 ký tự, 9.5s\n"}
+,{"stream_name":"stdout","time":531.794281135,"data":"  tr.48: 494 ký tự, 7.5s\n"}
+,{"stream_name":"stdout","time":543.751516292,"data":"  tr.49: 620 ký tự, 12.0s\n"}
+,{"stream_name":"stdout","time":552.870365531,"data":"  tr.50: 681 ký tự, 9.1s\n"}
+,{"stream_name":"stdout","time":561.632806167,"data":"  tr.51: 630 ký tự, 8.8s\n"}
+,{"stream_name":"stdout","time":571.370826804,"data":"  tr.52: 605 ký tự, 9.7s\n"}
+,{"stream_name":"stdout","time":582.424145905,"data":"  tr.53: 582 ký tự, 11.1s\n"}
+,{"stream_name":"stdout","time":594.487078264,"data":"  tr.54: 556 ký tự, 12.1s\n"}
+,{"stream_name":"stdout","time":605.637559086,"data":"  tr.55: 563 ký tự, 11.2s\n"}
+,{"stream_name":"stdout","time":615.850569233,"data":"  tr.56: 571 ký tự, 10.2s\n"}
+,{"stream_name":"stdout","time":627.309196123,"data":"  tr.57: 597 ký tự, 11.5s\n"}
+,{"stream_name":"stdout","time":636.455680766,"data":"  tr.58: 550 ký tự, 9.2s\n"}
+,{"stream_name":"stdout","time":644.643292769,"data":"  tr.59: 542 ký tự, 8.2s\n"}
+,{"stream_name":"stdout","time":654.853431324,"data":"  tr.60: 601 ký tự, 10.2s\n"}
+,{"stream_name":"stdout","time":665.421915823,"data":"  tr.61: 522 ký tự, 10.6s\n"}
+,{"stream_name":"stdout","time":676.947519189,"data":"  tr.62: 620 ký tự, 11.5s\n"}
+,{"stream_name":"stdout","time":687.861747267,"data":"  tr.63: 570 ký tự, 10.9s\n"}
+,{"stream_name":"stdout","time":699.75452857,"data":"  tr.64: 571 ký tự, 11.9s\n"}
+,{"stream_name":"stdout","time":711.61051373,"data":"  tr.65: 608 ký tự, 11.9s\n"}
+,{"stream_name":"stdout","time":719.949422536,"data":"  tr.66: 468 ký tự, 8.3s\n"}
+,{"stream_name":"stdout","time":729.166171067,"data":"  tr.67: 626 ký tự, 9.2s\n"}
+,{"stream_name":"stdout","time":738.913855394,"data":"  tr.68: 614 ký tự, 9.7s\n"}
+,{"stream_name":"stdout","time":750.282785155,"data":"  tr.69: 578 ký tự, 11.4s\n"}
+,{"stream_name":"stdout","time":761.107055133,"data":"  tr.70: 569 ký tự, 10.8s\n"}
+,{"stream_name":"stdout","time":772.038444601,"data":"  tr.71: 548 ký tự, 10.9s\n"}
+,{"stream_name":"stdout","time":783.47802739,"data":"  tr.72: 590 ký tự, 11.4s\n"}
+,{"stream_name":"stdout","time":794.4147856,"data":"  tr.73: 632 ký tự, 10.9s\n"}
+,{"stream_name":"stdout","time":802.411107386,"data":"  tr.74: 580 ký tự, 8.0s\n"}
+,{"stream_name":"stdout","time":810.867783703,"data":"  tr.75: 614 ký tự, 8.5s\n"}
+,{"stream_name":"stdout","time":822.88343654,"data":"  tr.76: 525 ký tự, 12.0s\n"}
+,{"stream_name":"stdout","time":843.395404452,"data":"  tr.77: 549 ký tự, 20.5s\n"}
+,{"stream_name":"stdout","time":851.037294072,"data":"  tr.78: 281 ký tự, 7.6s\n"}
+,{"stream_name":"stdout","time":867.549088854,"data":"  tr.79: 562 ký tự, 16.5s\n"}
+,{"stream_name":"stdout","time":885.287980756,"data":"  tr.80: 515 ký tự, 17.7s\n"}
+,{"stream_name":"stdout","time":898.628504544,"data":"  tr.81: 436 ký tự, 13.3s\n"}
+,{"stream_name":"stdout","time":914.537058022,"data":"  tr.82: 425 ký tự, 15.9s\n"}
+,{"stream_name":"stdout","time":928.884384061,"data":"  tr.83: 443 ký tự, 14.3s\n"}
+,{"stream_name":"stdout","time":942.918455929,"data":"  tr.84: 458 ký tự, 14.0s\n"}
+,{"stream_name":"stdout","time":953.637370246,"data":"  tr.85: 393 ký tự, 10.7s\n"}
+,{"stream_name":"stdout","time":961.298455843,"data":"  tr.86: 101 ký tự, 7.7s\n"}
+,{"stream_name":"stdout","time":965.168696025,"data":"  tr.87: 1 ký tự, 3.9s\n"}
+,{"stream_name":"stdout","time":968.64223376,"data":"  tr.88: 0 ký tự, 3.5s\n"}
+,{"stream_name":"stdout","time":1001.841374682,"data":"Đan_Khê_tâm_pháp: 163 trang, còn 163 trang | lang_type 1 | in ngang, một cột (tự nhận)\n"}
+,{"stream_name":"stdout","time":1019.65121554,"data":"  tr.1: 66 ký tự, 3 ô, 18.0s\n"}
+,{"stream_name":"stdout","time":1037.250999525,"data":"  tr.2: 746 ký tự, 5 ô, 17.6s\n"}
+,{"stream_name":"stdout","time":1057.45634196,"data":"  tr.3: 754 ký tự, 6 ô, 20.2s\n"}
+,{"stream_name":"stdout","time":1066.354404258,"data":"  tr.4: 395 ký tự, 2 ô, 8.9s\n"}
+,{"stream_name":"stdout","time":1083.053418598,"data":"  tr.5: 412 ký tự, 5 ô, 16.7s\n"}
+,{"stream_name":"stdout","time":1106.831808196,"data":"  tr.6: 748 ký tự, 7 ô, 23.8s\n"}
+,{"stream_name":"stdout","time":1122.322049675,"data":"  tr.7: 724 ký tự, 3 ô, 15.5s\n"}
+,{"stream_name":"stdout","time":1130.694228754,"data":"  tr.8: 99 ký tự, 3 ô, 8.4s\n"}
+,{"stream_name":"stdout","time":1143.758779788,"data":"  tr.9: 880 ký tự, 3 ô, 13.1s\n"}
+,{"stream_name":"stdout","time":1151.984148158,"data":"  tr.10: 209 ký tự, 2 ô, 8.2s\n"}
+,{"stream_name":"stdout","time":1169.164205175,"data":"  tr.11: 915 ký tự, 4 ô, 17.2s\n"}
+,{"stream_name":"stdout","time":1189.260377727,"data":"  tr.12: 969 ký tự, 3 ô, 20.1s\n"}
+,{"stream_name":"stdout","time":1204.261542161,"data":"  tr.13: 966 ký tự, 3 ô, 15.0s\n"}
+,{"stream_name":"stdout","time":1219.145849916,"data":"  tr.14: 981 ký tự, 3 ô, 14.9s\n"}
+,{"stream_name":"stdout","time":1232.442842643,"data":"  tr.15: 972 ký tự, 3 ô, 13.3s\n"}
+,{"stream_name":"stdout","time":1245.418712979,"data":"  tr.16: 973 ký tự, 3 ô, 13.0s\n"}
+,{"stream_name":"stdout","time":1260.051374876,"data":"  tr.17: 971 ký tự, 3 ô, 14.6s\n"}
+,{"stream_name":"stdout","time":1264.781850157,"data":"  tr.18: 153 ký tự, 1 ô, 4.7s\n"}
+,{"stream_name":"stdout","time":1281.701519526,"data":"  tr.19: 907 ký tự, 4 ô, 16.9s\n"}
+,{"stream_name":"stdout","time":1296.02625588,"data":"  tr.20: 975 ký tự, 3 ô, 14.3s\n"}
+,{"stream_name":"stdout","time":1308.310696075,"data":"  tr.21: 968 ký tự, 3 ô, 12.3s\n"}
+,{"stream_name":"stdout","time":1322.234907887,"data":"  tr.22: 995 ký tự, 3 ô, 13.9s\n"}
+,{"stream_name":"stdout","time":1337.257293587,"data":"  tr.23: 976 ký tự, 3 ô, 15.0s\n"}
+,{"stream_name":"stdout","time":1350.891472462,"data":"  tr.24: 982 ký tự, 3 ô, 13.6s\n"}
+,{"stream_name":"stdout","time":1364.097296184,"data":"  tr.25: 978 ký tự, 3 ô, 13.2s\n"}
+,{"stream_name":"stdout","time":1380.732981101,"data":"  tr.26: 977 ký tự, 3 ô, 16.6s\n"}
+,{"stream_name":"stdout","time":1397.511699488,"data":"  tr.27: 921 ký tự, 3 ô, 16.8s\n"}
+,{"stream_name":"stdout","time":1410.500361938,"data":"  tr.28: 977 ký tự, 3 ô, 13.0s\n"}
+,{"stream_name":"stdout","time":1425.59506775,"data":"  tr.29: 967 ký tự, 3 ô, 15.1s\n"}
+,{"stream_name":"stdout","time":1440.506561807,"data":"  tr.30: 976 ký tự, 3 ô, 14.9s\n"}
+,{"stream_name":"stdout","time":1447.820051473,"data":"  tr.31: 537 ký tự, 2 ô, 7.3s\n"}
+,{"stream_name":"stdout","time":1466.128951076,"data":"  tr.32: 918 ký tự, 4 ô, 18.3s\n"}
+,{"stream_name":"stdout","time":1481.724907217,"data":"  tr.33: 969 ký tự, 3 ô, 15.5s\n"}
+,{"stream_name":"stdout","time":1496.804074537,"data":"  tr.34: 969 ký tự, 3 ô, 15.1s\n"}
+,{"stream_name":"stdout","time":1511.504235194,"data":"  tr.35: 973 ký tự, 3 ô, 14.7s\n"}
+,{"stream_name":"stdout","time":1524.915633129,"data":"  tr.36: 979 ký tự, 3 ô, 13.4s\n"}
+,{"stream_name":"stdout","time":1540.105179806,"data":"  tr.37: 962 ký tự, 3 ô, 15.2s\n"}
+,{"stream_name":"stdout","time":1555.672237,"data":"  tr.38: 976 ký tự, 3 ô, 15.6s\n"}
+,{"stream_name":"stdout","time":1570.626302022,"data":"  tr.39: 974 ký tự, 3 ô, 15.0s\n"}
+,{"stream_name":"stdout","time":1588.570659992,"data":"  tr.40: 981 ký tự, 3 ô, 17.9s\n"}
+,{"stream_name":"stdout","time":1602.817691514,"data":"  tr.41: 973 ký tự, 3 ô, 14.3s\n"}
+,{"stream_name":"stdout","time":1616.787239169,"data":"  tr.42: 977 ký tự, 3 ô, 14.0s\n"}
+,{"stream_name":"stdout","time":1640.331910998,"data":"  tr.43: 945 ký tự, 3 ô, 23.5s\n"}
+,{"stream_name":"stdout","time":1664.50895632,"data":"  tr.44: 976 ký tự, 3 ô, 24.2s\n"}
+,{"stream_name":"stdout","time":1690.248141874,"data":"  tr.45: 972 ký tự, 3 ô, 25.7s\n"}
+,{"stream_name":"stdout","time":1707.402763133,"data":"  tr.46: 949 ký tự, 3 ô, 17.2s\n"}
+,{"stream_name":"stdout","time":1721.711155749,"data":"  tr.47: 978 ký tự, 3 ô, 14.3s\n"}
+,{"stream_name":"stdout","time":1732.994553511,"data":"  tr.48: 983 ký tự, 3 ô, 11.3s\n"}
+,{"stream_name":"stdout","time":1744.424179141,"data":"  tr.49: 967 ký tự, 3 ô, 11.4s\n"}
+,{"stream_name":"stdout","time":1756.183698818,"data":"  tr.50: 980 ký tự, 3 ô, 11.8s\n"}
+,{"stream_name":"stdout","time":1767.892843022,"data":"  tr.51: 975 ký tự, 3 ô, 11.7s\n"}
+,{"stream_name":"stdout","time":1779.641981939,"data":"  tr.52: 971 ký tự, 3 ô, 11.7s\n"}
+,{"stream_name":"stdout","time":1790.888533578,"data":"  tr.53: 954 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":1802.472239834,"data":"  tr.54: 978 ký tự, 3 ô, 11.6s\n"}
+,{"stream_name":"stdout","time":1813.852750857,"data":"  tr.55: 980 ký tự, 3 ô, 11.4s\n"}
+,{"stream_name":"stdout","time":1827.045964577,"data":"  tr.56: 970 ký tự, 3 ô, 13.2s\n"}
+,{"stream_name":"stdout","time":1838.449283998,"data":"  tr.57: 977 ký tự, 3 ô, 11.4s\n"}
+,{"stream_name":"stdout","time":1849.700054281,"data":"  tr.58: 978 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":1861.211071662,"data":"  tr.59: 970 ký tự, 3 ô, 11.5s\n"}
+,{"stream_name":"stdout","time":1872.354285747,"data":"  tr.60: 981 ký tự, 3 ô, 11.1s\n"}
+,{"stream_name":"stdout","time":1883.340323722,"data":"  tr.61: 964 ký tự, 3 ô, 11.0s\n"}
+,{"stream_name":"stdout","time":1894.33304737,"data":"  tr.62: 919 ký tự, 3 ô, 11.0s\n"}
+,{"stream_name":"stdout","time":1905.988398089,"data":"  tr.63: 973 ký tự, 3 ô, 11.7s\n"}
+,{"stream_name":"stdout","time":1917.161304858,"data":"  tr.64: 981 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":1928.135407777,"data":"  tr.65: 970 ký tự, 3 ô, 11.0s\n"}
+,{"stream_name":"stdout","time":1939.434648486,"data":"  tr.66: 983 ký tự, 3 ô, 11.3s\n"}
+,{"stream_name":"stdout","time":1943.886670185,"data":"  tr.67: 31 ký tự, 2 ô, 4.5s\n"}
+,{"stream_name":"stdout","time":1957.49079126,"data":"  tr.68: 924 ký tự, 4 ô, 13.6s\n"}
+,{"stream_name":"stdout","time":1968.653649272,"data":"  tr.69: 977 ký tự, 3 ô, 11.1s\n"}
+,{"stream_name":"stdout","time":1981.079119275,"data":"  tr.70: 979 ký tự, 3 ô, 12.4s\n"}
+,{"stream_name":"stdout","time":1992.524184218,"data":"  tr.71: 967 ký tự, 3 ô, 11.4s\n"}
+,{"stream_name":"stdout","time":2003.774233398,"data":"  tr.72: 985 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":2015.328784332,"data":"  tr.73: 962 ký tự, 3 ô, 11.6s\n"}
+,{"stream_name":"stdout","time":2026.833849011,"data":"  tr.74: 973 ký tự, 3 ô, 11.5s\n"}
+,{"stream_name":"stdout","time":2038.120086534,"data":"  tr.75: 966 ký tự, 3 ô, 11.3s\n"}
+,{"stream_name":"stdout","time":2049.511175897,"data":"  tr.76: 978 ký tự, 3 ô, 11.4s\n"}
+,{"stream_name":"stdout","time":2061.3524818,"data":"  tr.77: 965 ký tự, 3 ô, 11.8s\n"}
+,{"stream_name":"stdout","time":2072.837411554,"data":"  tr.78: 986 ký tự, 3 ô, 11.5s\n"}
+,{"stream_name":"stdout","time":2084.158345857,"data":"  tr.79: 970 ký tự, 3 ô, 11.3s\n"}
+,{"stream_name":"stdout","time":2095.624241031,"data":"  tr.80: 980 ký tự, 3 ô, 11.5s\n"}
+,{"stream_name":"stdout","time":2106.810668251,"data":"  tr.81: 961 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":2119.791828493,"data":"  tr.82: 982 ký tự, 3 ô, 13.0s\n"}
+,{"stream_name":"stdout","time":2131.48002189,"data":"  tr.83: 965 ký tự, 3 ô, 11.7s\n"}
+,{"stream_name":"stdout","time":2144.416149824,"data":"  tr.84: 977 ký tự, 3 ô, 12.9s\n"}
+,{"stream_name":"stdout","time":2155.905438484,"data":"  tr.85: 965 ký tự, 3 ô, 11.5s\n"}
+,{"stream_name":"stdout","time":2167.666347975,"data":"  tr.86: 977 ký tự, 3 ô, 11.8s\n"}
+,{"stream_name":"stdout","time":2179.213674648,"data":"  tr.87: 975 ký tự, 3 ô, 11.5s\n"}
+,{"stream_name":"stdout","time":2191.047292722,"data":"  tr.88: 947 ký tự, 3 ô, 11.8s\n"}
+,{"stream_name":"stdout","time":2202.090250487,"data":"  tr.89: 974 ký tự, 3 ô, 11.0s\n"}
+,{"stream_name":"stdout","time":2213.600509035,"data":"  tr.90: 993 ký tự, 3 ô, 11.5s\n"}
+,{"stream_name":"stdout","time":2224.675518976,"data":"  tr.91: 971 ký tự, 3 ô, 11.1s\n"}
+,{"stream_name":"stdout","time":2236.426789321,"data":"  tr.92: 981 ký tự, 3 ô, 11.8s\n"}
+,{"stream_name":"stdout","time":2247.719704743,"data":"  tr.93: 990 ký tự, 3 ô, 11.3s\n"}
+,{"stream_name":"stdout","time":2259.909812545,"data":"  tr.94: 1006 ký tự, 3 ô, 12.2s\n"}
+,{"stream_name":"stdout","time":2270.840974631,"data":"  tr.95: 992 ký tự, 3 ô, 10.9s\n"}
+,{"stream_name":"stdout","time":2283.120787966,"data":"  tr.96: 986 ký tự, 3 ô, 12.3s\n"}
+,{"stream_name":"stdout","time":2294.593282806,"data":"  tr.97: 972 ký tự, 3 ô, 11.5s\n"}
+,{"stream_name":"stdout","time":2306.845847499,"data":"  tr.98: 975 ký tự, 3 ô, 12.3s\n"}
+,{"stream_name":"stdout","time":2318.462682576,"data":"  tr.99: 976 ký tự, 3 ô, 11.6s\n"}
+,{"stream_name":"stdout","time":2330.025563951,"data":"  tr.100: 958 ký tự, 3 ô, 11.6s\n"}
+,{"stream_name":"stdout","time":2341.229207818,"data":"  tr.101: 987 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":2352.836669173,"data":"  tr.102: 927 ký tự, 3 ô, 11.6s\n"}
+,{"stream_name":"stdout","time":2365.69430491,"data":"  tr.103: 922 ký tự, 4 ô, 12.9s\n"}
+,{"stream_name":"stdout","time":2377.141858345,"data":"  tr.104: 985 ký tự, 3 ô, 11.4s\n"}
+,{"stream_name":"stdout","time":2388.288870092,"data":"  tr.105: 973 ký tự, 3 ô, 11.1s\n"}
+,{"stream_name":"stdout","time":2400.078576471,"data":"  tr.106: 974 ký tự, 3 ô, 11.8s\n"}
+,{"stream_name":"stdout","time":2411.024558645,"data":"  tr.107: 920 ký tự, 3 ô, 10.9s\n"}
+,{"stream_name":"stdout","time":2422.443660764,"data":"  tr.108: 982 ký tự, 3 ô, 11.4s\n"}
+,{"stream_name":"stdout","time":2433.714316738,"data":"  tr.109: 981 ký tự, 3 ô, 11.3s\n"}
+,{"stream_name":"stdout","time":2445.540814025,"data":"  tr.110: 979 ký tự, 3 ô, 11.8s\n"}
+,{"stream_name":"stdout","time":2457.030354907,"data":"  tr.111: 974 ký tự, 3 ô, 11.5s\n"}
+,{"stream_name":"stdout","time":2468.309562534,"data":"  tr.112: 979 ký tự, 3 ô, 11.3s\n"}
+,{"stream_name":"stdout","time":2481.539056096,"data":"  tr.113: 983 ký tự, 3 ô, 13.2s\n"}
+,{"stream_name":"stdout","time":2493.751784407,"data":"  tr.114: 979 ký tự, 3 ô, 12.2s\n"}
+,{"stream_name":"stdout","time":2507.416955273,"data":"  tr.115: 986 ký tự, 3 ô, 13.7s\n"}
+,{"stream_name":"stdout","time":2519.40167733,"data":"  tr.116: 980 ký tự, 3 ô, 12.0s\n"}
+,{"stream_name":"stdout","time":2531.465307492,"data":"  tr.117: 970 ký tự, 3 ô, 12.0s\n"}
+,{"stream_name":"stdout","time":2542.932799653,"data":"  tr.118: 987 ký tự, 3 ô, 11.5s\n"}
+,{"stream_name":"stdout","time":2554.271783118,"data":"  tr.119: 978 ký tự, 3 ô, 11.3s\n"}
+,{"stream_name":"stdout","time":2565.848373571,"data":"  tr.120: 980 ký tự, 3 ô, 11.6s\n"}
+,{"stream_name":"stdout","time":2576.980689938,"data":"  tr.121: 984 ký tự, 3 ô, 11.1s\n"}
+,{"stream_name":"stdout","time":2588.412369691,"data":"  tr.122: 983 ký tự, 3 ô, 11.4s\n"}
+,{"stream_name":"stdout","time":2599.590404667,"data":"  tr.123: 981 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":2611.641042489,"data":"  tr.124: 965 ký tự, 3 ô, 12.1s\n"}
+,{"stream_name":"stdout","time":2623.451184164,"data":"  tr.125: 981 ký tự, 3 ô, 11.8s\n"}
+,{"stream_name":"stdout","time":2634.940655617,"data":"  tr.126: 975 ký tự, 3 ô, 11.5s\n"}
+,{"stream_name":"stdout","time":2646.17468503,"data":"  tr.127: 977 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":2657.305828128,"data":"  tr.128: 975 ký tự, 3 ô, 11.1s\n"}
+,{"stream_name":"stdout","time":2668.211764923,"data":"  tr.129: 918 ký tự, 3 ô, 10.9s\n"}
+,{"stream_name":"stdout","time":2679.193306358,"data":"  tr.130: 984 ký tự, 3 ô, 11.0s\n"}
+,{"stream_name":"stdout","time":2690.679737256,"data":"  tr.131: 979 ký tự, 3 ô, 11.5s\n"}
+,{"stream_name":"stdout","time":2702.292100994,"data":"  tr.132: 978 ký tự, 3 ô, 11.6s\n"}
+,{"stream_name":"stdout","time":2713.643261437,"data":"  tr.133: 976 ký tự, 3 ô, 11.4s\n"}
+,{"stream_name":"stdout","time":2724.926662503,"data":"  tr.134: 981 ký tự, 3 ô, 11.3s\n"}
+,{"stream_name":"stdout","time":2735.916174029,"data":"  tr.135: 981 ký tự, 3 ô, 11.0s\n"}
+,{"stream_name":"stdout","time":2749.444809668,"data":"  tr.136: 897 ký tự, 4 ô, 13.5s\n"}
+,{"stream_name":"stdout","time":2760.637074251,"data":"  tr.137: 970 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":2772.419393034,"data":"  tr.138: 974 ký tự, 3 ô, 11.8s\n"}
+,{"stream_name":"stdout","time":2783.60689507,"data":"  tr.139: 982 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":2795.044508396,"data":"  tr.140: 984 ký tự, 3 ô, 11.4s\n"}
+,{"stream_name":"stdout","time":2806.20996841,"data":"  tr.141: 974 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":2818.253554671,"data":"  tr.142: 981 ký tự, 3 ô, 12.1s\n"}
+,{"stream_name":"stdout","time":2829.670197515,"data":"  tr.143: 976 ký tự, 3 ô, 11.4s\n"}
+,{"stream_name":"stdout","time":2841.912428601,"data":"  tr.144: 972 ký tự, 3 ô, 12.2s\n"}
+,{"stream_name":"stdout","time":2853.345859375,"data":"  tr.145: 988 ký tự, 3 ô, 11.4s\n"}
+,{"stream_name":"stdout","time":2864.926611104,"data":"  tr.146: 983 ký tự, 3 ô, 11.6s\n"}
+,{"stream_name":"stdout","time":2876.172272445,"data":"  tr.147: 969 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":2887.449390073,"data":"  tr.148: 984 ký tự, 3 ô, 11.3s\n"}
+,{"stream_name":"stdout","time":2898.680725679,"data":"  tr.149: 966 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":2910.089100287,"data":"  tr.150: 990 ký tự, 3 ô, 11.4s\n"}
+,{"stream_name":"stdout","time":2921.405144142,"data":"  tr.151: 890 ký tự, 3 ô, 11.3s\n"}
+,{"stream_name":"stdout","time":2932.601675652,"data":"  tr.152: 965 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":2943.747475621,"data":"  tr.153: 972 ký tự, 3 ô, 11.1s\n"}
+,{"stream_name":"stdout","time":2954.931251656,"data":"  tr.154: 972 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":2965.943711287,"data":"  tr.155: 967 ký tự, 3 ô, 11.0s\n"}
+,{"stream_name":"stdout","time":2977.394300384,"data":"  tr.156: 975 ký tự, 3 ô, 11.4s\n"}
+,{"stream_name":"stdout","time":2988.882799739,"data":"  tr.157: 981 ký tự, 3 ô, 11.5s\n"}
+,{"stream_name":"stdout","time":3000.083897992,"data":"  tr.158: 986 ký tự, 3 ô, 11.2s\n"}
+,{"stream_name":"stdout","time":3011.537216582,"data":"  tr.159: 970 ký tự, 3 ô, 11.4s\n"}
+,{"stream_name":"stdout","time":3022.652079095,"data":"  tr.160: 974 ký tự, 3 ô, 11.1s\n"}
+,{"stream_name":"stdout","time":3033.905693467,"data":"  tr.161: 964 ký tự, 3 ô, 11.3s\n"}
+,{"stream_name":"stdout","time":3045.617451815,"data":"  tr.162: 983 ký tự, 3 ô, 11.7s\n"}
+,{"stream_name":"stdout","time":3051.552747654,"data":"  tr.163: 326 ký tự, 2 ô, 5.9s\n"}
+,{"stream_name":"stdout","time":3081.761690382,"data":"Gia_giảm_thập_tam_phương: 114 trang, còn 114 trang | lang_type 1 | in dọc (tự nhận)\n"}
+,{"stream_name":"stdout","time":3086.433751028,"data":"  tr.1: 203 ký tự, 4.9s\n"}
+,{"stream_name":"stdout","time":3092.672308747,"data":"  tr.2: 368 ký tự, 6.2s\n"}
+,{"stream_name":"stdout","time":3098.952707512,"data":"  tr.3: 390 ký tự, 6.3s\n"}
+,{"stream_name":"stdout","time":3104.622628615,"data":"  tr.4: 365 ký tự, 5.7s\n"}
+,{"stream_name":"stdout","time":3110.3916114,"data":"  tr.5: 397 ký tự, 5.8s\n"}
+,{"stream_name":"stdout","time":3116.2720171,"data":"  tr.6: 400 ký tự, 5.9s\n"}
+,{"stream_name":"stdout","time":3122.131182199,"data":"  tr.7: 360 ký tự, 5.9s\n"}
+,{"stream_name":"stdout","time":3127.997191879,"data":"  tr.8: 399 ký tự, 5.9s\n"}
+,{"stream_name":"stdout","time":3133.966859304,"data":"  tr.9: 360 ký tự, 6.0s\n"}
+,{"stream_name":"stdout","time":3139.576575124,"data":"  tr.10: 374 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3145.503706728,"data":"  tr.11: 366 ký tự, 5.9s\n"}
+,{"stream_name":"stdout","time":3151.148216738,"data":"  tr.12: 376 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3156.772994051,"data":"  tr.13: 363 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3162.359961702,"data":"  tr.14: 379 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3168.235172169,"data":"  tr.15: 397 ký tự, 5.9s\n"}
+,{"stream_name":"stdout","time":3173.652794378,"data":"  tr.16: 369 ký tự, 5.4s\n"}
+,{"stream_name":"stdout","time":3179.577416434,"data":"  tr.17: 382 ký tự, 5.9s\n"}
+,{"stream_name":"stdout","time":3185.077132823,"data":"  tr.18: 376 ký tự, 5.5s\n"}
+,{"stream_name":"stdout","time":3190.548626912,"data":"  tr.19: 358 ký tự, 5.5s\n"}
+,{"stream_name":"stdout","time":3196.00034132,"data":"  tr.20: 388 ký tự, 5.5s\n"}
+,{"stream_name":"stdout","time":3201.491660043,"data":"  tr.21: 367 ký tự, 5.5s\n"}
+,{"stream_name":"stdout","time":3207.201084189,"data":"  tr.22: 371 ký tự, 5.7s\n"}
+,{"stream_name":"stdout","time":3212.530543609,"data":"  tr.23: 379 ký tự, 5.3s\n"}
+,{"stream_name":"stdout","time":3217.995727507,"data":"  tr.24: 383 ký tự, 5.4s\n"}
+,{"stream_name":"stdout","time":3223.277288409,"data":"  tr.25: 373 ký tự, 5.3s\n"}
+,{"stream_name":"stdout","time":3228.883620765,"data":"  tr.26: 377 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3234.448231729,"data":"  tr.27: 367 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3239.905705661,"data":"  tr.28: 381 ký tự, 5.5s\n"}
+,{"stream_name":"stdout","time":3245.702190614,"data":"  tr.29: 411 ký tự, 5.8s\n"}
+,{"stream_name":"stdout","time":3251.558374407,"data":"  tr.30: 386 ký tự, 5.8s\n"}
+,{"stream_name":"stdout","time":3257.438728816,"data":"  tr.31: 389 ký tự, 5.9s\n"}
+,{"stream_name":"stdout","time":3263.356377156,"data":"  tr.32: 377 ký tự, 5.9s\n"}
+,{"stream_name":"stdout","time":3272.021101994,"data":"  tr.33: 378 ký tự, 8.7s\n"}
+,{"stream_name":"stdout","time":3278.214320338,"data":"  tr.34: 421 ký tự, 6.2s\n"}
+,{"stream_name":"stdout","time":3283.968327064,"data":"  tr.35: 372 ký tự, 5.7s\n"}
+,{"stream_name":"stdout","time":3289.503681989,"data":"  tr.36: 368 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3301.182482969,"data":"  tr.37: 310 ký tự, 11.7s\n"}
+,{"stream_name":"stdout","time":3306.785656159,"data":"  tr.38: 300 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3312.066006454,"data":"  tr.39: 312 ký tự, 5.3s\n"}
+,{"stream_name":"stdout","time":3317.739697188,"data":"  tr.40: 310 ký tự, 5.7s\n"}
+,{"stream_name":"stdout","time":3324.960886677,"data":"  tr.41: 293 ký tự, 7.2s\n"}
+,{"stream_name":"stdout","time":3334.022967614,"data":"  tr.42: 291 ký tự, 9.1s\n"}
+,{"stream_name":"stdout","time":3339.491194573,"data":"  tr.43: 283 ký tự, 5.5s\n"}
+,{"stream_name":"stdout","time":3345.339019775,"data":"  tr.44: 364 ký tự, 5.8s\n"}
+,{"stream_name":"stdout","time":3351.187758305,"data":"  tr.45: 365 ký tự, 5.8s\n"}
+,{"stream_name":"stdout","time":3356.956601816,"data":"  tr.46: 371 ký tự, 5.8s\n"}
+,{"stream_name":"stdout","time":3362.541783371,"data":"  tr.47: 377 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3368.780060467,"data":"  tr.48: 397 ký tự, 6.2s\n"}
+,{"stream_name":"stdout","time":3374.48904493,"data":"  tr.49: 393 ký tự, 5.7s\n"}
+,{"stream_name":"stdout","time":3380.27520637,"data":"  tr.50: 402 ký tự, 5.8s\n"}
+,{"stream_name":"stdout","time":3386.084041669,"data":"  tr.51: 405 ký tự, 5.8s\n"}
+,{"stream_name":"stdout","time":3391.491530789,"data":"  tr.52: 377 ký tự, 5.4s\n"}
+,{"stream_name":"stdout","time":3397.462213914,"data":"  tr.53: 399 ký tự, 6.0s\n"}
+,{"stream_name":"stdout","time":3402.714984718,"data":"  tr.54: 365 ký tự, 5.3s\n"}
+,{"stream_name":"stdout","time":3408.3283592,"data":"  tr.55: 352 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3413.650803354,"data":"  tr.56: 380 ký tự, 5.3s\n"}
+,{"stream_name":"stdout","time":3419.978908866,"data":"  tr.57: 411 ký tự, 6.3s\n"}
+,{"stream_name":"stdout","time":3425.927861548,"data":"  tr.58: 380 ký tự, 6.0s\n"}
+,{"stream_name":"stdout","time":3431.902681163,"data":"  tr.59: 380 ký tự, 6.0s\n"}
+,{"stream_name":"stdout","time":3437.7979146,"data":"  tr.60: 311 ký tự, 5.9s\n"}
+,{"stream_name":"stdout","time":3443.581535241,"data":"  tr.61: 383 ký tự, 5.8s\n"}
+,{"stream_name":"stdout","time":3450.345689714,"data":"  tr.62: 427 ký tự, 6.7s\n"}
+,{"stream_name":"stdout","time":3456.212045008,"data":"  tr.63: 388 ký tự, 5.9s\n"}
+,{"stream_name":"stdout","time":3462.036926062,"data":"  tr.64: 408 ký tự, 5.8s\n"}
+,{"stream_name":"stdout","time":3467.434894749,"data":"  tr.65: 403 ký tự, 5.4s\n"}
+,{"stream_name":"stdout","time":3474.195492914,"data":"  tr.66: 428 ký tự, 6.8s\n"}
+,{"stream_name":"stdout","time":3480.934900833,"data":"  tr.67: 548 ký tự, 6.7s\n"}
+,{"stream_name":"stdout","time":3487.41722831,"data":"  tr.68: 443 ký tự, 6.5s\n"}
+,{"stream_name":"stdout","time":3493.34418001,"data":"  tr.69: 474 ký tự, 5.9s\n"}
+,{"stream_name":"stdout","time":3499.486674218,"data":"  tr.70: 423 ký tự, 6.1s\n"}
+,{"stream_name":"stdout","time":3505.824699486,"data":"  tr.71: 504 ký tự, 6.3s\n"}
+,{"stream_name":"stdout","time":3512.90556928,"data":"  tr.72: 672 ký tự, 7.1s\n"}
+,{"stream_name":"stdout","time":3519.04171824,"data":"  tr.73: 441 ký tự, 6.1s\n"}
+,{"stream_name":"stdout","time":3524.850730601,"data":"  tr.74: 399 ký tự, 5.8s\n"}
+,{"stream_name":"stdout","time":3531.953639436,"data":"  tr.75: 444 ký tự, 7.1s\n"}
+,{"stream_name":"stdout","time":3538.492780421,"data":"  tr.76: 436 ký tự, 6.5s\n"}
+,{"stream_name":"stdout","time":3543.992457558,"data":"  tr.77: 371 ký tự, 5.5s\n"}
+,{"stream_name":"stdout","time":3549.577949524,"data":"  tr.78: 362 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3555.400741355,"data":"  tr.79: 379 ký tự, 5.8s\n"}
+,{"stream_name":"stdout","time":3560.799698323,"data":"  tr.80: 365 ký tự, 5.4s\n"}
+,{"stream_name":"stdout","time":3566.209391294,"data":"  tr.81: 369 ký tự, 5.4s\n"}
+,{"stream_name":"stdout","time":3571.88501519,"data":"  tr.82: 324 ký tự, 5.7s\n"}
+,{"stream_name":"stdout","time":3577.776825976,"data":"  tr.83: 383 ký tự, 5.9s\n"}
+,{"stream_name":"stdout","time":3583.122715945,"data":"  tr.84: 370 ký tự, 5.4s\n"}
+,{"stream_name":"stdout","time":3588.582970209,"data":"  tr.85: 395 ký tự, 5.5s\n"}
+,{"stream_name":"stdout","time":3594.08123795,"data":"  tr.86: 389 ký tự, 5.5s\n"}
+,{"stream_name":"stdout","time":3599.745074799,"data":"  tr.87: 375 ký tự, 5.7s\n"}
+,{"stream_name":"stdout","time":3605.368904186,"data":"  tr.88: 358 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3610.738688095,"data":"  tr.89: 341 ký tự, 5.4s\n"}
+,{"stream_name":"stdout","time":3616.207245332,"data":"  tr.90: 358 ký tự, 5.5s\n"}
+,{"stream_name":"stdout","time":3621.750391884,"data":"  tr.91: 402 ký tự, 5.5s\n"}
+,{"stream_name":"stdout","time":3627.373363304,"data":"  tr.92: 404 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3633.345606528,"data":"  tr.93: 413 ký tự, 6.0s\n"}
+,{"stream_name":"stdout","time":3638.945724647,"data":"  tr.94: 397 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3644.666507756,"data":"  tr.95: 381 ký tự, 5.7s\n"}
+,{"stream_name":"stdout","time":3650.221033265,"data":"  tr.96: 383 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3655.995720151,"data":"  tr.97: 394 ký tự, 5.8s\n"}
+,{"stream_name":"stdout","time":3661.497991462,"data":"  tr.98: 392 ký tự, 5.5s\n"}
+,{"stream_name":"stdout","time":3666.968775421,"data":"  tr.99: 390 ký tự, 5.5s\n"}
+,{"stream_name":"stdout","time":3672.573552032,"data":"  tr.100: 381 ký tự, 5.6s\n"}
+,{"stream_name":"stdout","time":3677.917951485,"data":"  tr.101: 368 ký tự, 5.3s\n"}
+,{"stream_name":"stdout","time":3683.279000991,"data":"  tr.102: 360 ký tự, 5.4s\n"}
+,{"stream_name":"stdout","time":3688.73817263,"data":"  tr.103: 365 ký tự, 5.5s\n"}
+,{"stream_name":"stdout","time":3694.598214475,"data":"  tr.104: 340 ký tự, 5.9s\n"}
+,{"stream_name":"stdout","time":3700.652923769,"data":"  tr.105: 352 ký tự, 6.1s\n"}
+,{"stream_name":"stdout","time":3707.490133402,"data":"  tr.106: 320 ký tự, 6.8s\n"}
+,{"stream_name":"stdout","time":3714.233464093,"data":"  tr.107: 255 ký tự, 6.7s\n"}
+,{"stream_name":"stdout","time":3723.924694905,"data":"  tr.108: 257 ký tự, 9.7s\n"}
+,{"stream_name":"stdout","time":3733.045906639,"data":"  tr.109: 257 ký tự, 9.1s\n"}
+,{"stream_name":"stdout","time":3738.468575799,"data":"  tr.110: 316 ký tự, 5.4s\n"}
+,{"stream_name":"stdout","time":3745.218559809,"data":"  tr.111: 341 ký tự, 6.3s\n"}
+,{"stream_name":"stdout","time":3749.935193019,"data":"  tr.112: 178 ký tự, 5.1s\n"}
+,{"stream_name":"stdout","time":3753.3503765,"data":"  tr.113: 0 ký tự, 3.4s\n"}
+,{"stream_name":"stdout","time":3756.679414556,"data":"  tr.114: 0 ký tự, 3.3s\n"}
+,{"stream_name":"stdout","time":3756.702414156,"data":"\n"}
+,{"stream_name":"stdout","time":3756.702457153,"data":"Đã có 365 trang OCR bằng CLC trong /kaggle/working/ocr_raw\n"}
+,{"stream_name":"stderr","time":3761.261771081,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3761.26182736,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3761.535186344,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3761.53522762,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3762.525979969,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3762.67233723,"data":"[NbConvertApp] Writing 40898 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3766.578047192,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3767.487748651,"data":"[NbConvertApp] Writing 394600 bytes to __results__.html\n"}
+]

@@ -1,0 +1,20 @@
+# Thời gian OCR theo sách
+
+Mỗi ô cộng trường sec của các trang có số đo trong [shard OCR gốc](../05-results/ocr_raw/README.md), làm tròn đến giây. Các GPU có thể chạy song song, nên tổng thời gian xử lý trang có thể dài hơn thời lượng phiên Kaggle.
+
+| Thành viên | Sách | Trang PDF | HunyuanOCR | PaddleOCR-VL | API CLC |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Bùi Nguyễn Đức Trọng | Bổ di chân truyền y học nguyên lưu, quyển 7 | 88 | 00:46:16 | 00:42:42 (85/88 trang) | 00:14:51 |
+| Bùi Nguyễn Đức Trọng | Gia giảm thập tam phương | 114 | 00:43:07 (113/114 trang) | 00:39:20 | 00:11:15 |
+| Bùi Nguyễn Đức Trọng | Đan Khê tâm pháp | 163 | 01:41:40 | 01:40:16 | 00:34:10 |
+| Nguyễn Chánh Chương | Tân san phổ tế lương phương | 124 | 00:36:32 | 00:41:14 | 00:17:03 |
+| Nguyễn Chánh Chương | Tĩnh Vân Trai tập nghiệm phương | 123 | 00:41:46 | 00:52:06 | 00:14:49 |
+| Phạm Hữu Nam | Kinh trị phụ nhân tiểu nhi chư chứng tổng lược | 85 | 00:36:49 | 00:36:12 | 00:07:44 |
+| Phạm Hữu Nam | Y học thuyết nghi | 139 | 00:50:17 | 00:48:39 | 00:11:33 |
+| Huỳnh Chí Tôn | Hoạt thế lương phương | 101 | — | 00:33:08 | 00:18:07 |
+| Huỳnh Chí Tôn | Thiên kim bảo yếu | 211 | — | 00:51:46 | 00:20:14 |
+| Huỳnh Chí Tôn | Đậu trúng tạp chứng | 85 | — | 00:36:45 | 00:11:50 |
+
+Dấu — chỉ ba sách của Tôn có văn bản Hunyuan nhưng shard bàn giao thiếu trường sec.
+
+Ba sách của Trọng được chạy chung. Thời lượng theo log Kaggle khoảng **1 giờ 45 phút** cho Hunyuan, **2 giờ 18 phút** cho Paddle, **1 giờ 3 phút** cho CLC và **46 giây** cho voting. Chưa có số đo thời lượng voting riêng từng sách. [Log OCR](ocr_task/artifacts/sources/README.md) · [Log voting](ocr_phase_result/voting.log)

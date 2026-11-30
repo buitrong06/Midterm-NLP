@@ -1,0 +1,19 @@
+{
+  "id": "trongbui06/evaluate-voting-ocr-3-books",
+  "title": "Evaluate Voting OCR - 3 books",
+  "code_file": "4_danh_gia.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "trongbui06/golden-bui-nguyen-duc-trong"
+  ],
+  "kernel_sources": [
+    "trongbui06/ocr-voting-3-han-viet-books"
+  ],
+  "competition_sources": [],
+  "model_sources": []
+}

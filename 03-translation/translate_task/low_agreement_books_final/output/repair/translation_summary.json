@@ -1,0 +1,45 @@
+{
+  "run_id": "c6d8a90d5be2c945",
+  "accepted": 457,
+  "books": [
+    {
+      "book": "Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7",
+      "total": 236,
+      "accepted": 233,
+      "attempted": 236,
+      "remaining": 3,
+      "unattempted": 0,
+      "rejected": 3
+    },
+    {
+      "book": "Gia_giảm_thập_tam_phương",
+      "total": 229,
+      "accepted": 224,
+      "attempted": 229,
+      "remaining": 5,
+      "unattempted": 0,
+      "rejected": 5
+    }
+  ],
+  "total": 465,
+  "attempted": 465,
+  "remaining": 8,
+  "unattempted": 0,
+  "rejected": 8,
+  "limit": null,
+  "incomplete_reasons": [
+    "rejected_outputs"
+  ],
+  "pipeline_version": "hymt1_5_cv07_final",
+  "model": "tencent/HY-MT1.5-7B",
+  "revision": "397085d46158ad0b437ffd74228499e8c2a35c76",
+  "worker_sha256": "85f70ce9f5cb543ce1d297e1678a5efe8ae6855bba0d4943c56f0851e7d446bf",
+  "benchmark": {
+    "total": 6,
+    "language_passed": 6,
+    "anchor_passed": 5,
+    "required_anchor_pass": 5,
+    "decision": "continue"
+  },
+  "status": "partial"
+}

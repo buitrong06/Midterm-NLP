@@ -1,0 +1,152 @@
+[
+  {
+    "vi": "Đan Khê tâm pháp quyển một",
+    "hit_max": false,
+    "timed_out": false,
+    "tokens": 14,
+    "flags": [],
+    "zh": "丹溪心法卷一",
+    "attempts": [
+      {
+        "vi": "Đan Khê tâm pháp quyển một",
+        "hit_max": false,
+        "timed_out": false,
+        "tokens": 14,
+        "flags": [],
+        "zh": "丹溪心法卷一"
+      }
+    ],
+    "case_id": "dankhe_title",
+    "book": "dan_khe_tam_phap_han",
+    "reference": "Đan Khê tâm pháp, quyển một.",
+    "missing_anchors": [],
+    "passed": true
+  },
+  {
+    "vi": "Thay vì điều trị khi đã mắc bệnh, tốt hơn hết là chăm sóc sức khỏe ngay từ khi còn khỏe mạnh.",
+    "hit_max": false,
+    "timed_out": false,
+    "tokens": 49,
+    "flags": [],
+    "zh": "與其救療於有疾之後,不若攝養於無疾之\n先",
+    "attempts": [
+      {
+        "vi": "Thay vì điều trị khi đã mắc bệnh, tốt hơn hết là chăm sóc sức khỏe ngay từ khi còn khỏe mạnh.",
+        "hit_max": false,
+        "timed_out": false,
+        "tokens": 49,
+        "flags": [],
+        "zh": "與其救療於有疾之後,不若攝養於無疾之\n先"
+      }
+    ],
+    "case_id": "dankhe_prevention",
+    "book": "dan_khe_tam_phap_han",
+    "reference": "Thay vì cứu chữa sau khi đã mắc bệnh, chi bằng chăm sóc dưỡng sinh khi chưa mắc bệnh.",
+    "missing_anchors": [],
+    "passed": true
+  },
+  {
+    "vi": "Trúng phong thường do huyết hư và có đàm gây ra; việc điều trị đàm phải được ưu tiên hàng đầu, sau đó mới bồi dưỡng huyết và thúc đẩy sự lưu thông của huyết.",
+    "hit_max": false,
+    "timed_out": false,
+    "tokens": 78,
+    "flags": [],
+    "zh": "中風,大率主血虛,有痰,治痰為先,次養血,行血",
+    "attempts": [
+      {
+        "vi": "Trúng phong thường do huyết hư và có đàm gây ra; việc điều trị đàm phải được ưu tiên hàng đầu, sau đó mới bồi dưỡng huyết và thúc đẩy sự lưu thông của huyết.",
+        "hit_max": false,
+        "timed_out": false,
+        "tokens": 78,
+        "flags": [],
+        "zh": "中風,大率主血虛,有痰,治痰為先,次養血,行血"
+      }
+    ],
+    "case_id": "dankhe_stroke",
+    "book": "dan_khe_tam_phap_han",
+    "reference": "Trúng phong phần nhiều thuộc huyết hư, có đàm; trước trị đàm, sau dưỡng huyết, hành huyết.",
+    "missing_anchors": [],
+    "passed": true
+  },
+  {
+    "vi": "Nhân sâm, Cam thảo, Can khương, Bạch truật (lấy lượng bằng nhau). Mỗi lần uống, dùng 5 tiền (đơn vị cổ), sắc với nước rồi uống ấm.",
+    "hit_max": false,
+    "timed_out": false,
+    "tokens": 70,
+    "flags": [],
+    "zh": "人參,甘草,乾薑,白朮(等分)。 右剉每服五錢,水煎溫服。",
+    "attempts": [
+      {
+        "vi": "Nhân sâm, Cam thảo, Can khương, Bạch truật (lấy lượng bằng nhau). Mỗi lần uống, dùng 5 tiền (đơn vị cổ), sắc với nước rồi uống ấm.",
+        "hit_max": false,
+        "timed_out": false,
+        "tokens": 70,
+        "flags": [],
+        "zh": "人參,甘草,乾薑,白朮(等分)。 右剉每服五錢,水煎溫服。"
+      }
+    ],
+    "case_id": "dankhe_formula_lichung",
+    "book": "dan_khe_tam_phap_han",
+    "reference": "Nhân sâm, Cam thảo, Can khương, Bạch truật (mỗi vị lượng bằng nhau); thái nhỏ, mỗi lần dùng năm tiền, sắc nước uống ấm.",
+    "missing_anchors": [],
+    "passed": true
+  },
+  {
+    "vi": "Viên Bạch truật. Bạch truật (1 lạng), Thược dược (nửa lạng). Vào tháng đông không sử dụng Thược dược.",
+    "hit_max": false,
+    "timed_out": false,
+    "tokens": 51,
+    "flags": [],
+    "zh": "白朮丸。 白朮(一兩),芍藥(半兩)。 冬月不用芍藥,",
+    "attempts": [
+      {
+        "vi": "Viên Bạch truật. Bạch truật (1 lạng), Thược dược (nửa lạng). Vào tháng đông không sử dụng Thược dược.",
+        "hit_max": false,
+        "timed_out": false,
+        "tokens": 51,
+        "flags": [],
+        "zh": "白朮丸。 白朮(一兩),芍藥(半兩)。 冬月不用芍藥,"
+      }
+    ],
+    "case_id": "dankhe_bachtruat",
+    "book": "dan_khe_tam_phap_han",
+    "reference": "Bạch truật hoàn: Bạch truật một lạng, Thược dược nửa lạng. Mùa đông không dùng Thược dược.",
+    "missing_anchors": [],
+    "passed": true
+  },
+  {
+    "vi": "Viên bổ ruột dùng để giúp dưỡng ẩm máu, điều trị tình trạng táo bón do máu khô. Nguyên liệu gồm Ma tử nhân, Đương quy, Đào nhân, Sinh địa, Chỉ xác (mỗi loại 1 lạng (đơn vị cổ)). Nghiền các nguyên liệu thành bột rồi làm viên với mật.",
+    "hit_max": false,
+    "timed_out": false,
+    "tokens": 115,
+    "flags": [],
+    "zh": "潤\n腸丸。 能潤血燥大便不通。 麻子仁,當歸,桃仁,生地,枳殼(各一\n兩)。 右為末,蜜丸。",
+    "attempts": [
+      {
+        "vi": "Viên bổ ruột dùng để giúp dưỡng ẩm máu, điều trị tình trạng táo bón do máu khô. Nguyên liệu gồm Ma tử nhân, Đương quy, Đào nhân, Sinh địa, Chỉ xác (mỗi loại 1 lạng (đơn vị cổ)). Nghiền các nguyên liệu thành bột rồi làm viên với mật.",
+        "hit_max": false,
+        "timed_out": false,
+        "tokens": 115,
+        "flags": [],
+        "zh": "潤\n腸丸。 能潤血燥大便不通。 麻子仁,當歸,桃仁,生地,枳殼(各一\n兩)。 右為末,蜜丸。"
+      },
+      {
+        "vi": "Thuốc viên dưỡng ruột. Có tác dụng dưỡng huyết, giảm tình trạng khô cứng máu và táo bón. Nguyên liệu: Ma tử nhân, Đương quy, Đào nhân, Sinh địa, Chỉ xác (mỗi loại 1 lạng (đơn vị cổ)). Nghiền thành bột, sau đó làm viên với mật.",
+        "hit_max": false,
+        "timed_out": false,
+        "tokens": 115,
+        "flags": [],
+        "zh": "潤\n腸丸。 能潤血燥大便不通。 麻子仁,當歸,桃仁,生地,枳殼(各一\n兩)。 右為末,蜜丸。"
+      }
+    ],
+    "case_id": "dankhe_nhuantrang",
+    "book": "dan_khe_tam_phap_han",
+    "reference": "Nhuận tràng hoàn: chữa táo khô làm đại tiện không thông; Ma tử nhân, Đương quy, Đào nhân, Sinh địa, Chỉ xác (mỗi vị một lạng), tán bột làm hoàn với mật.",
+    "missing_anchors": [
+      [
+        "nhuận tràng"
+      ]
+    ],
+    "passed": false
+  }
+]

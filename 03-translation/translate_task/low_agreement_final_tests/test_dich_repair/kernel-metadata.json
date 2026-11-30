@@ -1,0 +1,20 @@
+{
+  "id": "trongbui06/cv07-hymt-v2-final-test-dich-repair",
+  "title": "CV07 HYMT V2 Final Test Dich Repair",
+  "code_file": "2_dich_han_viet_HYMT_v2.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [
+    "trongbui06/golden-bui-nguyen-duc-trong"
+  ],
+  "kernel_sources": [
+    "trongbui06/cv07-hymt-v2-final-test-dich"
+  ],
+  "competition_sources": [],
+  "model_sources": []
+}

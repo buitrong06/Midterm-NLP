@@ -1,0 +1,579 @@
+[{"stream_name":"stderr","time":9.457495241,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.457550296,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.457557875,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.457562464,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.166637612,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.16667217,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.166677543,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.166681932,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.488303741,"data":"PIPELINE: hymt1_5_cv07_final MODEL: tencent/HY-MT1.5-7B LIMIT: None\n"}
+,{"stream_name":"stdout","time":12.181361606,"data":"Đã chọn 2 file trong txt/\n"}
+,{"stream_name":"stderr","time":15.759061067,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":15.75909648,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":15.961721454,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":15.961752328,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":15.961757593,"data":"\n"}
+,{"stream_name":"stderr","time":15.961761282,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":15.961764872,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":16.160738943,"data":"pip 26.2.2 from /tmp/han_viet_runtime_v2/13a49305725c/lib/python3.13/site-packages/pip (python 3.13)\n"}
+,{"stream_name":"stdout","time":16.224534842,"data":"pip 26.2.2 from /tmp/han_viet_runtime_v2/13a49305725c/lib/python3.13/site-packages/pip (python 3.13)\n"}
+,{"stream_name":"stdout","time":16.22456163,"data":"Đang chuẩn bị runtime dịch riêng: /tmp/han_viet_runtime_v2/13a49305725c/bin/python\n"}
+,{"stream_name":"stderr","time":16.275234121,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":16.27526936,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":16.478580371,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":16.478618377,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":16.478624487,"data":"\n"}
+,{"stream_name":"stderr","time":16.478628558,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":16.478632835,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":47.643881183,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":47.643921356999996,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":47.852381565,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":47.852408532,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":47.852416107,"data":"\n"}
+,{"stream_name":"stderr","time":47.852425646,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":47.852460925,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":47.975309428,"data":"No broken requirements found.\n"}
+,{"stream_name":"stdout","time":48.177826633,"data":"No broken requirements found.\n"}
+,{"stream_name":"stdout","time":64.334004961,"data":"Runtime dịch: {'torch': '2.11.0+cu130', 'cuda': '13.0', 'transformers': '4.57.6', 'accelerate': '1.16.0', 'huggingface_hub': '0.36.2'}\n"}
+,{"stream_name":"stdout","time":64.334922873,"data":"Đang tải/kiểm tra model trong cache: tencent/HY-MT1.5-7B\n"}
+,{"stream_name":"stdout","time":142.643945394,"data":"Snapshot: 397085d46158ad0b437ffd74228499e8c2a35c76\n"}
+,{"stream_name":"stdout","time":142.643985799,"data":"Ngân sách còn lại: 597.8 phút\n"}
+,{"stream_name":"stdout","time":142.676541265,"data":"Writing /kaggle/working/dich_worker.py\n"}
+,{"stream_name":"stdout","time":142.71350999,"data":"Writing /kaggle/working/dich_repair_worker.py\n"}
+,{"stream_name":"stdout","time":151.656506905,"data":"Đã khôi phục 444 đoạn; chọn 21 đoạn còn thiếu.\n"}
+,{"stream_name":"stdout","time":151.65656336,"data":"Cấu hình c6d8a90d5be2c945: chọn 21 đoạn mới, tổng 465 đoạn trong 2 tệp.\n"}
+,{"stream_name":"stdout","time":151.679818037,"data":"Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 — trang 8, đoạn 0\n"}
+,{"stream_name":"stdout","time":151.679850858,"data":"虚三五七㪚\n"}
+,{"stream_name":"stdout","time":151.679857703,"data":"治湯虛感寒眩連三\n"}
+,{"stream_name":"stdout","time":151.679863394,"data":"五能攻阴昏虛感寒\n"}
+,{"stream_name":"stdout","time":151.679868454,"data":"眩連三五乍攻\n"}
+,{"stream_name":"stdout","time":151.679873395,"data":"\n"}
+,{"stream_name":"stdout","time":151.679878177,"data":"Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 — trang 11, đoạn 0\n"}
+,{"stream_name":"stdout","time":151.679883823,"data":"三\n"}
+,{"stream_name":"stdout","time":151.679889623,"data":"○𠁊火脳\n"}
+,{"stream_name":"stdout","time":151.679894948,"data":"長壽生𣵀動大長陸上驟服\n"}
+,{"stream_name":"stdout","time":151.679900397,"data":"合肩棱痛寸口臨𮕜流伏\n"}
+,{"stream_name":"stdout","time":151.679905395,"data":"此為𤷒之治宜覆𥁞駆𠁅\n"}
+,{"stream_name":"stdout","time":151.679910266,"data":"快制其脈自應導𡥂得\n"}
+,{"stream_name":"stdout","time":151.679915174,"data":"加天𬗫蔓荆子塵次ㄢ\n"}
+,{"stream_name":"stdout","time":151.679919829,"data":"或玉隨散見下退去塵ㄢ\n"}
+,{"stream_name":"stdout","time":151.679932047,"data":"脈晕二陮湯加酒苓白木\n"}
+,{"stream_name":"stdout","time":151.6799358,"data":"南星天𬗫養子\n"}
+,{"stream_name":"stdout","time":151.679939141,"data":"或青卅白水菟莓𠁅次ㄢ\n"}
+,{"stream_name":"stdout","time":151.67994254,"data":"凡𤷒脳暈\n"}
+,{"stream_name":"stdout","time":151.67994576,"data":"○半夏白木天霝陽萊薢𬝲\n"}
+,{"stream_name":"stdout","time":151.679949162,"data":"神通活法散如本塵有\n"}
+,{"stream_name":"stdout","time":151.679952533,"data":"加參逆蒼少善活\n"}
+,{"stream_name":"stdout","time":151.679955957,"data":"凡盞者酒炒大黄降木慎下\n"}
+,{"stream_name":"stdout","time":151.679959217,"data":"結道解活散\n"}
+,{"stream_name":"stdout","time":151.679962379,"data":"独活去毒尸右要荆子\n"}
+,{"stream_name":"stdout","time":151.679965643,"data":"梟芦去土四芎䕶露花\n"}
+,{"stream_name":"stdout","time":151.679968854,"data":"防己去户細辛苦苐各一升\n"}
+,{"stream_name":"stdout","time":151.679982145,"data":"耳草灸右膏所各半升\n"}
+,{"stream_name":"stdout","time":151.67998491,"data":"每服三升左姜三折\n"}
+,{"stream_name":"stdout","time":151.67998757,"data":"中煎食後無厭\n"}
+,{"stream_name":"stdout","time":151.67999014,"data":"明\n"}
+,{"stream_name":"stdout","time":151.680015247,"data":"練\n"}
+,{"stream_name":"stdout","time":151.680019691,"data":"葛太陰脈湯活𠁅𠁅温頭目脈主軍\n"}
+,{"stream_name":"stdout","time":151.680024101,"data":"耳草參川芎附子白木官桂芎有\n"}
+,{"stream_name":"stdout","time":151.680034813,"data":"右细劉每般三六姜七斤小煎温服食前\n"}
+,{"stream_name":"stdout","time":151.68003912,"data":"練\n"}
+,{"stream_name":"stdout","time":151.680042685,"data":"所\n"}
+,{"stream_name":"stdout","time":151.680046344,"data":"二因背著湯活胃虚身裏語𠰥如水洗扶不渴橫刺滿\n"}
+,{"stream_name":"stdout","time":151.680050212,"data":"\n"}
+,{"stream_name":"stdout","time":151.680053918,"data":"\n"}
+,{"stream_name":"stdout","time":151.680058053,"data":"Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 — trang 26, đoạn 0\n"}
+,{"stream_name":"stdout","time":151.680063929,"data":"者無地黄凡或上青\n"}
+,{"stream_name":"stdout","time":151.68006955,"data":"㪚\n"}
+,{"stream_name":"stdout","time":151.680073184,"data":"重揄\n"}
+,{"stream_name":"stdout","time":151.680077495,"data":"還\n"}
+,{"stream_name":"stdout","time":151.68008193,"data":"尾眉眶\n"}
+,{"stream_name":"stdout","time":151.680086346,"data":"痛不可忍送竒湯\n"}
+,{"stream_name":"stdout","time":151.68009084,"data":"即善散\n"}
+,{"stream_name":"stdout","time":151.680095092,"data":"見下\n"}
+,{"stream_name":"stdout","time":151.680099895,"data":"或芩正散\n"}
+,{"stream_name":"stdout","time":151.680104347,"data":"神差凡𠙚上眉稜痛\n"}
+,{"stream_name":"stdout","time":151.680108283,"data":"者導𠁅湯或二陰湯\n"}
+,{"stream_name":"stdout","time":151.680111997,"data":"煎若青可白凡子並加\n"}
+,{"stream_name":"stdout","time":151.680115812,"data":"寒湿上攻眉發痛者\n"}
+,{"stream_name":"stdout","time":151.680119535,"data":"芎辛散卦選尾骨\n"}
+,{"stream_name":"stdout","time":151.68012324,"data":"睚痛二鳥散基下\n"}
+,{"stream_name":"stdout","time":151.680126904,"data":"補遣舌難地黄凡\n"}
+,{"stream_name":"stdout","time":151.680130667,"data":"治肝虛羞明眉焦\n"}
+,{"stream_name":"stdout","time":151.680134356,"data":"依痛\n"}
+,{"stream_name":"stdout","time":151.680138051,"data":"生苓玄薑半匕\n"}
+,{"stream_name":"stdout","time":151.680141721,"data":"芎芍石斛冬两\n"}
+,{"stream_name":"stdout","time":151.680145472,"data":"右陽細末惟寧和凡\n"}
+,{"stream_name":"stdout","time":151.68014942,"data":"芎量大每服五十食\n"}
+,{"stream_name":"stdout","time":151.68015886,"data":"後茶湯下\n"}
+,{"stream_name":"stdout","time":151.680162097,"data":"補遣上清散\n"}
+,{"stream_name":"stdout","time":151.680178521,"data":"治因凡頭痛眉骨眼\n"}
+,{"stream_name":"stdout","time":151.680183045,"data":"眶俱痛不可忍者\n"}
+,{"stream_name":"stdout","time":151.680187407,"data":"川芎齍鲜金\n"}
+,{"stream_name":"stdout","time":151.680190765,"data":"荆芥穗芍藥\n"}
+,{"stream_name":"stdout","time":151.680194448,"data":"芒硝薑服半加\n"}
+,{"stream_name":"stdout","time":151.680198015,"data":"身翁即愈\n"}
+,{"stream_name":"stdout","time":151.68020159,"data":"附\n"}
+,{"stream_name":"stdout","time":151.680210364,"data":"\n"}
+,{"stream_name":"stdout","time":151.680213944,"data":"Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 — trang 46, đoạn 0\n"}
+,{"stream_name":"stdout","time":151.680218066,"data":"補遺丁六白𥼶積凡\n"}
+,{"stream_name":"stdout","time":151.680222279,"data":"治諸般食即長滯胸脯\n"}
+,{"stream_name":"stdout","time":151.680226045,"data":"脹满心腸刺痛\n"}
+,{"stream_name":"stdout","time":151.68022954,"data":"丁香木香巴豆去四瓣\n"}
+,{"stream_name":"stdout","time":151.680233212,"data":"良姜煩臭各二兩半般三棱一月皂爭八升青皮\n"}
+,{"stream_name":"stdout","time":151.68023699,"data":"右入百草膏三量同研末糊\n"}
+,{"stream_name":"stdout","time":151.680240825,"data":"凡赤子大白湯下服十凡\n"}
+,{"stream_name":"stdout","time":151.680244745,"data":"隂生母\n"}
+,{"stream_name":"stdout","time":151.680248491,"data":"四時逆痛甚俱不利或\n"}
+,{"stream_name":"stdout","time":151.680255534,"data":"心下脹神羊狗摩虚汗\n"}
+,{"stream_name":"stdout","time":151.680259357,"data":"狂言面色供俱青踰稽於\n"}
+,{"stream_name":"stdout","time":151.68026313,"data":"下阳消於上腹痛欲绝脉\n"}
+,{"stream_name":"stdout","time":151.680266883,"data":"沉灰青肝陰著土曰阴卅\n"}
+,{"stream_name":"stdout","time":151.680270771,"data":"待還藏其載湯阴室月呈一\n"}
+,{"stream_name":"stdout","time":151.680274424,"data":"炎開元長海㝎俱穿川\n"}
+,{"stream_name":"stdout","time":151.680278115,"data":"補遺回陽母\n"}
+,{"stream_name":"stdout","time":151.68028177,"data":"治阴毒厥癸腹痛一\n"}
+,{"stream_name":"stdout","time":151.680285567,"data":"不灰太怯牡蠣燒\n"}
+,{"stream_name":"stdout","time":151.680289376,"data":"髙良姜炒以薑臭草煎\n"}
+,{"stream_name":"stdout","time":151.680293695,"data":"白至牢各一射許\n"}
+,{"stream_name":"stdout","time":151.68032247,"data":"去乏每腹一男用女津\n"}
+,{"stream_name":"stdout","time":151.680327432,"data":"調產肾女用男湏調產\n"}
+,{"stream_name":"stdout","time":151.680331307,"data":"桂枝去麦一升膠飴半斤由有微語或唔者不用\n"}
+,{"stream_name":"stdout","time":151.680335225,"data":"右制每服五丸土盜平萎三洋草木微剪八分么降下駘勝\n"}
+,{"stream_name":"stdout","time":151.680339122,"data":"西臟許其煎化温服\n"}
+,{"stream_name":"stdout","time":151.680343,"data":"丹溪活阴云凢腹痛夨是血該法活不行必用酒效\n"}
+,{"stream_name":"stdout","time":151.680347075,"data":"\n"}
+,{"stream_name":"stdout","time":151.680350757,"data":"\n"}
+,{"stream_name":"stdout","time":151.68035447,"data":"Sẽ dịch 21 đoạn còn thiếu trong ngân sách chung; LIMIT=None.\n"}
+,{"stream_name":"stdout","time":151.84270123,"data":"Bắt đầu worker; 21 đoạn. Log: /kaggle/working/dich_raw/c6d8a90d5be2c945/_dich.log\n"}
+,{"stream_name":"stdout","time":156.845088498,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":156.845122889,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":161.846249336,"data":"Đã import torch; đang import Transformers...\n"}
+,{"stream_name":"stdout","time":166.848457892,"data":"Torch 2.11.0+cu130; CUDA 13.0; GPU: 2\n"}
+,{"stream_name":"stdout","time":166.848500029,"data":"GPU 0: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB\n"}
+,{"stream_name":"stdout","time":166.848508457,"data":"GPU 1: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB\n"}
+,{"stream_name":"stdout","time":166.848514023,"data":"Đang nạp tokenizer...\n"}
+,{"stream_name":"stdout","time":166.848531344,"data":"Đang nạp model lên GPU...\n"}
+,{"stream_name":"stdout","time":166.848535351,"data":"\n"}
+,{"stream_name":"stdout","time":171.84987516,"data":"Loading checkpoint shards:   0%|          | 0/4 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":176.853019411,"data":"Loading checkpoint shards:  25%|██▌       | 1/4 [00:06\u003c00:19,  6.47s/it]\n"}
+,{"stream_name":"stdout","time":186.859677165,"data":"Loading checkpoint shards:  50%|█████     | 2/4 [00:12\u003c00:12,  6.24s/it]\n"}
+,{"stream_name":"stdout","time":191.856262195,"data":"Loading checkpoint shards:  75%|███████▌  | 3/4 [00:22\u003c00:08,  8.15s/it]\n"}
+,{"stream_name":"stdout","time":191.85631867,"data":"Loading checkpoint shards: 100%|██████████| 4/4 [00:27\u003c00:00,  6.88s/it]\n"}
+,{"stream_name":"stdout","time":191.856333347,"data":"Loading checkpoint shards: 100%|██████████| 4/4 [00:27\u003c00:00,  6.98s/it]\n"}
+,{"stream_name":"stdout","time":191.856341991,"data":"Đã nạp model. Device map: {'model.embed_tokens': 0, 'lm_head': 0, 'model.layers.0': 0, 'model.layers.1': 0, 'model.layers.2': 0, 'model.layers.3': 0, 'model.layers.4': 0, 'model.layers.5': 0, 'model.layers.6': 0, 'model.layers.7': 0, 'model.layers.8': 0, 'model.layers.9': 0, 'model.layers.10': 0, 'model.layers.11': 0, 'model.layers.12': 0, 'model.layers.13': 0, 'model.layers.14': 0, 'model.layers.15': 1, 'model.layers.16': 1, 'model.layers.17': 1, 'model.layers.18': 1, 'model.layers.19': 1, 'model.layers.20': 1, 'model.layers.21': 1, 'model.layers.22': 1, 'model.layers.23': 1, 'model.layers.24': 1, 'model.layers.25': 1, 'model.layers.26': 1, 'model.layers.27': 1, 'model.layers.28': 1, 'model.layers.29': 1, 'model.layers.30': 1, 'model.layers.31': 1, 'model.norm': 1, 'model.rotary_emb': 1}\n"}
+,{"stream_name":"stdout","time":191.856353093,"data":"Kiểm tra mẫu sách: dankhe_title\n"}
+,{"stream_name":"stdout","time":191.856355977,"data":"Sinh 1 đoạn, input=117 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":196.857629563,"data":"Sinh xong sau 3.7s; tokens=[14]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":196.857675861,"data":"Mẫu dankhe_title: Đan Khê tâm pháp quyển một | đạt=True\n"}
+,{"stream_name":"stdout","time":196.857681066,"data":"Kiểm tra mẫu sách: dankhe_prevention\n"}
+,{"stream_name":"stdout","time":196.857697026,"data":"Sinh 1 đoạn, input=108 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":201.858636733,"data":"Sinh xong sau 3.9s; tokens=[49]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":201.858673625,"data":"Mẫu dankhe_prevention: Thay vì điều trị khi đã mắc bệnh, tốt hơn hết là chăm sóc sức khỏe ngay từ khi còn khỏe mạnh. | đạt=True\n"}
+,{"stream_name":"stdout","time":201.858687017,"data":"Kiểm tra mẫu sách: dankhe_stroke\n"}
+,{"stream_name":"stdout","time":201.858706585,"data":"Sinh 1 đoạn, input=151 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":206.861535325,"data":"Sinh xong sau 6.3s; tokens=[78]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":206.861570783,"data":"Mẫu dankhe_stroke: Trúng phong thường do huyết hư và có đàm gây ra; việc điều trị đàm phải được ưu tiên hàng đầu, sau đó mới bồi dưỡng huyết và thúc đẩy sự lưu thông của huyết. | đạt=True\n"}
+,{"stream_name":"stdout","time":206.861584623,"data":"Kiểm tra mẫu sách: dankhe_formula_lichung\n"}
+,{"stream_name":"stdout","time":206.861589547,"data":"Sinh 1 đoạn, input=204 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":211.862626308,"data":"Sinh xong sau 5.6s; tokens=[70]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":211.862666273,"data":"Mẫu dankhe_formula_lichung: Nhân sâm, Cam thảo, Can khương, Bạch truật (lấy lượng bằng nhau). Mỗi lần uống, dùng 5 tiền (đơn vị cổ), sắc với nước rồi uống ấm. | đạt=True\n"}
+,{"stream_name":"stdout","time":211.862672546,"data":"Kiểm tra mẫu sách: dankhe_bachtruat\n"}
+,{"stream_name":"stdout","time":211.862676153,"data":"Sinh 1 đoạn, input=162 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":216.869004858,"data":"Sinh xong sau 4.2s; tokens=[51]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":216.869038781,"data":"Mẫu dankhe_bachtruat: Viên Bạch truật. Bạch truật (1 lạng), Thược dược (nửa lạng). Vào tháng đông không sử dụng Thược dược. | đạt=True\n"}
+,{"stream_name":"stdout","time":216.869045369,"data":"Kiểm tra mẫu sách: dankhe_nhuantrang\n"}
+,{"stream_name":"stdout","time":216.869049331,"data":"Sinh 1 đoạn, input=249 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":226.866450375,"data":"Sinh xong sau 9.2s; tokens=[115]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":226.866490106,"data":"Sinh 1 đoạn, input=240 token, max_new=768, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":236.867963778,"data":"Sinh xong sau 9.2s; tokens=[115]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":236.868006868,"data":"Mẫu dankhe_nhuantrang: Viên bổ ruột dùng để giúp dưỡng ẩm máu, điều trị tình trạng táo bón do máu khô. Nguyên liệu gồm Ma tử nhân, Đương quy, Đào nhân, Sinh địa, Chỉ xác (mỗi loại 1 lạng (đơn vị cổ)). Nghiền các nguyên liệu thành bột rồi làm viên với mật. | đạt=False\n"}
+,{"stream_name":"stdout","time":236.868017061,"data":"Mẫu sách: 6/6 sinh được tiếng Việt; 5/6 qua từ khóa/số; chế độ=continue.\n"}
+,{"stream_name":"stdout","time":236.868023176,"data":"Đang dịch batch 1-4/21...\n"}
+,{"stream_name":"stdout","time":236.868028083,"data":"Sinh 4 đoạn, input=476 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":351.882264824,"data":"Sinh xong sau 113.5s; tokens=[144, 622, 731, 1043]; cờ=[['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":351.882335378,"data":"Sinh 1 đoạn, input=111 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":361.87880044,"data":"Sinh xong sau 10.8s; tokens=[137]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":361.878839877,"data":"Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.8; đạt=False, cờ=['han_outside_uncertainty_marker']: Thuốc “Hư Tam Ngũ Thất㪚”  \n"}
+,{"stream_name":"stdout","time":361.878847939,"data":"Dùng để điều trị các triệu chứng như cảm lạnh, chóng mặt do thân thể suy yếu  \n"}
+,{"stream_name":"stdout","time":361.878853515,"data":"\n"}
+,{"stream_name":"stdout","time":361.878858109,"data":"Ngũ có tác dụng chống lại tình trạng âm hàn, suy nhược, cảm lạnh và chóng mặt  \n"}
+,{"stream_name":"stdout","time":361.878863353,"data":"Các triệu chứng này thường xuất hiện liên tiếp; cần sử dụng thuốc ngay khi chúng mới bắt đầu xuất hiện\n"}
+,{"stream_name":"stdout","time":361.878875127,"data":"Sinh 1 đoạn, input=467 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":456.891343851,"data":"Sinh xong sau 96.8s; tokens=[1097]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":456.891405244,"data":"Sinh 3 đoạn, input=258 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":496.895162731,"data":"Sinh xong sau 38.2s; tokens=[415, 246, 191]; cờ=[['han_outside_uncertainty_marker'], [], []]\n"}
+,{"stream_name":"stdout","time":496.895218247,"data":"Sinh 1 đoạn, input=258 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":531.898171704,"data":"Sinh xong sau 37.1s; tokens=[457]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":531.898206599,"data":"Sinh 4 đoạn, input=170 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":551.896475273,"data":"Sinh xong sau 20.9s; tokens=[182, 228, 135, 134]; cờ=[['han_outside_uncertainty_marker'], [], [], []]\n"}
+,{"stream_name":"stdout","time":551.896511603,"data":"Sinh 1 đoạn, input=167 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":566.903476233,"data":"Sinh xong sau 13.3s; tokens=[166]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":566.903512992,"data":"Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.11; đạt=False, cờ=['han_outside_uncertainty_marker']: Ba\n"}
+,{"stream_name":"stdout","time":566.903520773,"data":"○𠁊 Não bộ\n"}
+,{"stream_name":"stdout","time":566.903527098,"data":"Uống một lần liều lớn trên đại lục rộng lớn này để kéo dài tuổi thọ và tăng cường sức sống.\n"}
+,{"stream_name":"stdout","time":566.903533081,"data":"Đau ở vai và cổ họng, máu chảy từ miệng; đây là triệu chứng cần được điều trị bằng phương pháp phù hợp để loại bỏ nguyên nhân gây bệnh.\n"}
+,{"stream_name":"stdout","time":566.903540499,"data":"Nhanh chóng kiểm soát mạch máu, nó sẽ tự động được điều chỉ\n"}
+,{"stream_name":"stdout","time":566.903546034,"data":"Sinh 1 đoạn, input=314 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":626.909242483,"data":"Sinh xong sau 60.9s; tokens=[731]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":626.909281443,"data":"Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.26; đạt=True, cờ=[]: Người nào không sử dụng Xuyên khung hoặc Thược dược thì không thể áp dụng phương pháp này.  \n"}
+,{"stream_name":"stdout","time":626.90931146,"data":"Nếu đau ở vùng trán, lông mày, hốc mắt và đau đến mức không thể chịu đựng được, hãy dùng canh Quỷ Tướng; nó có tác dụng giảm đau rất tốt. Cũng có thể dùng bài Quân Chính Tán. Nếu đau ở vùng trán, lông mày do\n"}
+,{"stream_name":"stdout","time":626.9093226,"data":"Sinh 1 đoạn, input=407 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":706.916889443,"data":"Sinh xong sau 79.4s; tokens=[923]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":706.916987892,"data":"Sinh 3 đoạn, input=221 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":736.914410504,"data":"Sinh xong sau 31.7s; tokens=[301, 348, 205]; cờ=[['han_outside_uncertainty_marker'], [], []]\n"}
+,{"stream_name":"stdout","time":736.914448459,"data":"Sinh 1 đoạn, input=221 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":771.923770815,"data":"Sinh xong sau 31.0s; tokens=[385]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":771.923804922,"data":"Sinh 4 đoạn, input=162 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":791.921037025,"data":"Sinh xong sau 23.9s; tokens=[177, 231, 261, 257]; cờ=[['han_outside_uncertainty_marker'], [], [], []]\n"}
+,{"stream_name":"stdout","time":791.921077534,"data":"Sinh 1 đoạn, input=162 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":806.930017618,"data":"Sinh xong sau 14.3s; tokens=[178]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":806.930053645,"data":"Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.46; đạt=False, cờ=['han_outside_uncertainty_marker']: Bổ túc Đinh Lục Bạch 𥼶 Tích Phàm  \n"}
+,{"stream_name":"stdout","time":806.930064631,"data":"Dùng để chữa các chứng ăn uống không tiêu hóa, gây đầy tức ngực, bụng, đau nhói trong lòng và ruột.  \n"}
+,{"stream_name":"stdout","time":806.930086152,"data":"Dùng gỗ đinh hương, gỗ quế, hạt ba đậu, bỏ bỏ bốn cánh; gừng tươi và thảo mộc có mùi hôi, mỗi loại hai lạng rưỡi; ba loại cỏ khác mỗi loại ba lạng; một tháng sử dụ\n"}
+,{"stream_name":"stdout","time":806.930095973,"data":"4/21 đoạn; còn ~40.5 phút; VRAM peak GiB=[8.05, 7.4]; cờ batch: [['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], [], ['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":806.930102303,"data":"Đang dịch batch 5-8/21...\n"}
+,{"stream_name":"stdout","time":806.930107845,"data":"Sinh 4 đoạn, input=478 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":891.936051124,"data":"Sinh xong sau 83.0s; tokens=[193, 491, 1, 784]; cờ=[['uncertain_source', 'too_short'], [], ['not_vietnamese'], ['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":891.936096859,"data":"Sinh 1 đoạn, input=362 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":896.931628503,"data":"Sinh xong sau 8.1s; tokens=[97]; cờ=[['uncertain_source', 'too_short']]\n"}
+,{"stream_name":"stdout","time":896.931669648,"data":"Sinh 3 đoạn, input=195 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":971.947158931,"data":"Sinh xong sau 71.0s; tokens=[761, 435, 252]; cờ=[[], [], []]\n"}
+,{"stream_name":"stdout","time":971.947638426,"data":"Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.87; đạt=True, cờ=[]: Câu văn này có nội dung y học phức tạp và chứa nhiều thuật ngữ chuyên môn, do đó việc dịch chính xác sang tiếng Việt là điều không hề đơn giản. Tuy nhiên, dựa trên yêu cầu của bạn, tôi sẽ cố gắng cung cấp bản dịch sơ lược nhất có thể:\n"}
+,{"stream_name":"stdout","time":971.947671496,"data":"\n"}
+,{"stream_name":"stdout","time":971.947678803,"data":"“Ra khỏi núi Yue, hướng về phía bắc, người ta ca ngợi sự khéo lé\n"}
+,{"stream_name":"stdout","time":971.947684872,"data":"Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.106; đạt=True, cờ=[]: Cá múc lạng (đơn vị cổ) bỏ ruột, rửa sạch  \n"}
+,{"stream_name":"stdout","time":971.947691853,"data":"Cây Thảo mộc quế bóc vỏ, rang khô  \n"}
+,{"stream_name":"stdout","time":971.947697883,"data":"Hạt Đỏ nhỏ xám rang, nghiền nát  \n"}
+,{"stream_name":"stdout","time":971.947703744,"data":"Cây Mộc hương bỏ lớp vỏ bên ngoài  \n"}
+,{"stream_name":"stdout","time":971.94770925,"data":"Cây Uy linh tiên và Ô đầu  \n"}
+,{"stream_name":"stdout","time":971.947714948,"data":"Cây Thiên tiên đằng và khoai lang  \n"}
+,{"stream_name":"stdout","time":971.947720502,"data":"Pha hỗn hợp nửa rượu với các nguyên liệu khác  \n"}
+,{"stream_name":"stdout","time":971.94773831,"data":"Hạt Đại hoàng, uống 70 viên vào buổi s\n"}
+,{"stream_name":"stdout","time":971.947744013,"data":"Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.137; đạt=True, cờ=[]: [Ký hiệu ô vuông trong OCR]\n"}
+,{"stream_name":"stdout","time":971.947749168,"data":"Sinh 1 đoạn, input=469 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1061.954173694,"data":"Sinh xong sau 89.6s; tokens=[1022]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":1061.954211522,"data":"Sinh 3 đoạn, input=252 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1096.954473219,"data":"Sinh xong sau 36.3s; tokens=[395, 250, 392]; cờ=[[], ['han_outside_uncertainty_marker'], []]\n"}
+,{"stream_name":"stdout","time":1096.954511863,"data":"Sinh 1 đoạn, input=252 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1121.952500408,"data":"Sinh xong sau 23.6s; tokens=[294]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":1121.952550986,"data":"Sinh 4 đoạn, input=187 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1136.962138589,"data":"Sinh xong sau 16.8s; tokens=[183, 166, 157, 166]; cờ=[[], [], ['han_outside_uncertainty_marker'], []]\n"}
+,{"stream_name":"stdout","time":1136.962177363,"data":"Sinh 1 đoạn, input=187 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1146.956369141,"data":"Sinh xong sau 12.3s; tokens=[155]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":1146.956411471,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.5; đạt=False, cờ=['han_outside_uncertainty_marker']: Đại hoàng xào Xuyên khung, Bạch truật xào, Bán hạ xào, Bạch thược xào, xương đùi cừu xào cùng các loại thảo dược khác; trước tiên hãy súc miệng bằng rau xanh cho sạch sẽ. Sau đó dùng thuốc này bôi lên những vùng đau nhức; nếu cảm thấy đau như có côn trùng bên trong, hãy bôi thuốc vào những vị trí đó\n"}
+,{"stream_name":"stdout","time":1146.956431159,"data":"8/21 đoạn; còn ~24.7 phút; VRAM peak GiB=[8.05, 7.4]; cờ batch: [[], [], [], ['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":1146.956436736,"data":"Đang dịch batch 9-12/21...\n"}
+,{"stream_name":"stdout","time":1146.95645291,"data":"Sinh 4 đoạn, input=525 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":1216.969830435,"data":"Sinh xong sau 67.9s; tokens=[175, 641, 627, 3]; cờ=[['uncertain_source', 'too_short'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['too_short']]\n"}
+,{"stream_name":"stdout","time":1216.969868017,"data":"Sinh 1 đoạn, input=368 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1226.963005501,"data":"Sinh xong sau 7.7s; tokens=[92]; cờ=[['uncertain_source', 'too_short']]\n"}
+,{"stream_name":"stdout","time":1226.96304217,"data":"Sinh 3 đoạn, input=198 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1266.974998001,"data":"Sinh xong sau 40.9s; tokens=[318, 451, 162]; cờ=[[], [], []]\n"}
+,{"stream_name":"stdout","time":1266.975057439,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.12; đạt=True, cờ=[]: Các phương pháp mới này giống như những tấm bản in; nếu không sử dụng chúng, cuối cùng da tay chân sẽ khô cằn, máu sẽ bị suy giảm và không thể bảo vệ được đôi môi trắng.  \n"}
+,{"stream_name":"stdout","time":1266.975069026,"data":"Mắt lờ đờ, bụng phình to, dấu hiệu của bệnh đang tiến triển; mùi hôi thối không ngừng phát ra, mặc dù tình trạng sức khỏe có vẻ \n"}
+,{"stream_name":"stdout","time":1266.975089743,"data":"Sinh 1 đoạn, input=486 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1326.979280945,"data":"Sinh xong sau 59.7s; tokens=[698]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":1326.979335592,"data":"Sinh 3 đoạn, input=266 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1356.974138239,"data":"Sinh xong sau 30.9s; tokens=[336, 308, 194]; cờ=[['han_outside_uncertainty_marker'], [], []]\n"}
+,{"stream_name":"stdout","time":1356.974178432,"data":"Sinh 1 đoạn, input=262 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1376.981846704,"data":"Sinh xong sau 20.7s; tokens=[256]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":1376.981887581,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.40; đạt=True, cờ=[]: Nếu mắt có vết đen như ngọc trai, đó là do nhiệt độc ở hai kinh gan và thận; nên dùng bài thuốc Cam thảo, Hoàng liên, Hoàng cầm, Xuyên khung, Bạch chỉ, Mộc thông, Kỷ tử, Cam thảo, Hoa cúc, Bạc hà.\n"}
+,{"stream_name":"stdout","time":1376.981898637,"data":"\n"}
+,{"stream_name":"stdout","time":1376.981903829,"data":"Nếu trên mặt xuất hiện các nốt đỏ như vết kim chích, đó là do nhiệt độc ở kinh dạ dày; nên dùng bài th\n"}
+,{"stream_name":"stdout","time":1376.981909626,"data":"Sinh 1 đoạn, input=516 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1596.999377894,"data":"Sinh xong sau 218.1s; tokens=[2200]; cờ=[['hit_max', 'han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":1596.999424937,"data":"Sinh 3 đoạn, input=280 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1626.996604135,"data":"Sinh xong sau 32.9s; tokens=[353, 313, 174]; cờ=[[], [], []]\n"}
+,{"stream_name":"stdout","time":1626.996650597,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.48; đạt=True, cờ=[]: Bạch thược, Zé Qì, không thể chịu đựng được, thêm Đào nhân; hỏa hư, đàm nhiều, thêm Huyền tham; âm hư, hỏa động, thêm Chí Bạch.  \n"}
+,{"stream_name":"stdout","time":1626.996661814,"data":"Loại bỏ những thứ không cần thiết, thêm Phục linh, Zé Lương, Bạch thược; đau bụng, tứ chi lạnh cứng, thêm Phụ tử; đau tim, bụng, thêm Bạch đậu.  \n"}
+,{"stream_name":"stdout","time":1626.996668669,"data":"Không thể ăn uống được, \n"}
+,{"stream_name":"stdout","time":1626.99667466,"data":"Sinh 1 đoạn, input=304 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1626.996679981,"data":"Sinh xong sau 0.6s; tokens=[3]; cờ=[['too_short']]\n"}
+,{"stream_name":"stdout","time":1626.996685128,"data":"Sinh 2 đoạn, input=205 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1657.005429434,"data":"Sinh xong sau 29.0s; tokens=[333, 238]; cờ=[[], []]\n"}
+,{"stream_name":"stdout","time":1657.005465798,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.81; đạt=True, cờ=[]: Muối ăn  \n"}
+,{"stream_name":"stdout","time":1657.005476112,"data":"Là loại vật dụng được sử dụng sau khi uống thuốc để hồi phục sức khỏe; cách sử dụng là trộn bột Nam Mộc Hương với muối hình con cá và hấp chín, sau đó bệnh nhân nên ăn một lượng nhỏ. Sau đó, tiếp tục sử dụng loại thuốc này một lần nữa để loại bỏ các triệu chứng tích tụ. Viên thuốc này có t\n"}
+,{"stream_name":"stdout","time":1657.005529835,"data":"12/21 đoạn; còn ~17.8 phút; VRAM peak GiB=[8.05, 7.4]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1657.005536098,"data":"Đang dịch batch 13-16/21...\n"}
+,{"stream_name":"stdout","time":1657.005541352,"data":"Sinh 4 đoạn, input=483 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":1727.015176547,"data":"Sinh xong sau 69.3s; tokens=[656, 596, 172, 172]; cờ=[['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['uncertain_source', 'too_short'], ['uncertain_source', 'too_short']]\n"}
+,{"stream_name":"stdout","time":1727.015216713,"data":"Sinh 1 đoạn, input=440 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1777.019335547,"data":"Sinh xong sau 51.3s; tokens=[605]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":1777.019387083,"data":"Sinh 3 đoạn, input=215 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1807.012795428,"data":"Sinh xong sau 26.9s; tokens=[295, 273, 265]; cờ=[['han_outside_uncertainty_marker'], [], []]\n"}
+,{"stream_name":"stdout","time":1807.012838275,"data":"Sinh 1 đoạn, input=215 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1827.020968764,"data":"Sinh xong sau 24.1s; tokens=[294]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":1827.02100437,"data":"Sinh 4 đoạn, input=167 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1852.017885908,"data":"Sinh xong sau 20.6s; tokens=[168, 176, 224, 107]; cờ=[['han_outside_uncertainty_marker'], [], [], []]\n"}
+,{"stream_name":"stdout","time":1852.017926442,"data":"Sinh 1 đoạn, input=127 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1862.029266654,"data":"Sinh xong sau 12.5s; tokens=[153]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":1862.029330711,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.90; đạt=False, cờ=['han_outside_uncertainty_marker']: Nếu bị sốt rét kèm cảm lạnh, uống canh gừng; nếu bị đầy hơi trong ngực, cũng uống canh gừng; nếu có hiện tượng tích tụ và sốt, thì uống canh 𦯧; nếu bị táo bón, uống canh 𦯧; nếu bị tiểu tiện khó khăn, thì uống canh lòng đèn; nếu bị ho có đàm và khó thở, thì uống canh nước gừng và nước mía; nếu bị các\n"}
+,{"stream_name":"stdout","time":1862.029348234,"data":"Sinh 1 đoạn, input=389 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1917.034308491,"data":"Sinh xong sau 53.0s; tokens=[628]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":1917.034356594,"data":"Sinh 3 đoạn, input=212 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1952.038054166,"data":"Sinh xong sau 38.3s; tokens=[357, 420, 185]; cờ=[['han_outside_uncertainty_marker'], [], []]\n"}
+,{"stream_name":"stdout","time":1952.038093236,"data":"Sinh 1 đoạn, input=212 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1977.030894844,"data":"Sinh xong sau 23.9s; tokens=[294]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":1977.030953434,"data":"Sinh 4 đoạn, input=158 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":1997.178093365,"data":"Sinh xong sau 18.1s; tokens=[199, 149, 149, 173]; cờ=[['han_outside_uncertainty_marker'], [], [], []]\n"}
+,{"stream_name":"stdout","time":1997.178130298,"data":"Sinh 1 đoạn, input=158 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2012.035202827,"data":"Sinh xong sau 16.3s; tokens=[199]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":2012.035241504,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.91; đạt=False, cờ=['han_outside_uncertainty_marker']: 𠰥敎: Thúc đẩy quá trình tiết ra và lưu thông, dùng canh gừng để uống; nếu vẫn không thấy hiệu quả như mong đợi, hãy tiếp tục uống thêm; tuy nhiên, nếu cảm thấy khó chịu khi uống nước lạnh, hãy ngừng ngay. Phụ nữ mang thai không được sử dụng.\n"}
+,{"stream_name":"stdout","time":2012.0352515,"data":"\n"}
+,{"stream_name":"stdout","time":2012.035255409,"data":"Bí quyết gia truyền để chế tạo viên thuốc: Lấy Bán hạ tươi\n"}
+,{"stream_name":"stdout","time":2012.03525991,"data":"Sinh 1 đoạn, input=469 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2067.050483443,"data":"Sinh xong sau 55.8s; tokens=[653]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":2067.050549074,"data":"Sinh 3 đoạn, input=217 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2102.050174699,"data":"Sinh xong sau 32.3s; tokens=[354, 221, 333]; cờ=[[], ['han_outside_uncertainty_marker'], []]\n"}
+,{"stream_name":"stdout","time":2102.050213135,"data":"Sinh 1 đoạn, input=202 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2117.045942462,"data":"Sinh xong sau 18.2s; tokens=[221]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":2117.045981211,"data":"Sinh 4 đoạn, input=152 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2142.054967801,"data":"Sinh xong sau 23.1s; tokens=[253, 221, 122, 104]; cờ=[[], [], ['han_outside_uncertainty_marker'], []]\n"}
+,{"stream_name":"stdout","time":2142.055034436,"data":"Sinh 1 đoạn, input=143 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2142.055043091,"data":"Sinh xong sau 3.0s; tokens=[35]; cờ=[['han_outside_uncertainty_marker', 'too_short']]\n"}
+,{"stream_name":"stdout","time":2142.055050589,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.101; đạt=False, cờ=['uncertain_source', 'too_short']: Tên của bài thuốc phải sử dụng tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay viết lại. Đừng đoán định hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể nhận diện được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu \n"}
+,{"stream_name":"stdout","time":2142.055064787,"data":"Sinh 1 đoạn, input=474 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2157.050673781,"data":"Sinh xong sau 13.9s; tokens=[164]; cờ=[['possible_commentary', 'too_short']]\n"}
+,{"stream_name":"stdout","time":2157.050714756,"data":"Sinh 3 đoạn, input=240 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2212.062106701,"data":"Sinh xong sau 55.6s; tokens=[152, 175, 596]; cờ=[['possible_commentary'], ['uncertain_source', 'han_outside_uncertainty_marker'], []]\n"}
+,{"stream_name":"stdout","time":2212.062146806,"data":"Sinh 1 đoạn, input=207 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2227.057727899,"data":"Sinh xong sau 12.3s; tokens=[149]; cờ=[['possible_commentary']]\n"}
+,{"stream_name":"stdout","time":2227.057792621,"data":"Sinh 4 đoạn, input=147 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2282.06795173,"data":"Sinh xong sau 56.3s; tokens=[599, 94, 242, 61]; cờ=[['han_outside_uncertainty_marker'], ['uncertain_source'], ['uncertain_source'], []]\n"}
+,{"stream_name":"stdout","time":2282.067989375,"data":"Sinh 1 đoạn, input=147 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2292.063424661,"data":"Sinh xong sau 10.9s; tokens=[139]; cờ=[['possible_commentary']]\n"}
+,{"stream_name":"stdout","time":2292.06346626,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.102; đạt=False, cờ=['uncertain_source', 'too_short']: Tên các bài thuốc phải sử dụng tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay viết lại. Đừng đoán đoán hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. Ch\n"}
+,{"stream_name":"stdout","time":2292.063501084,"data":"16/21 đoạn; còn ~10.7 phút; VRAM peak GiB=[8.05, 7.4]; cờ batch: [['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['uncertain_source', 'too_short'], ['uncertain_source', 'too_short']]\n"}
+,{"stream_name":"stdout","time":2292.063508434,"data":"Đang dịch batch 17-20/21...\n"}
+,{"stream_name":"stdout","time":2292.063514374,"data":"Sinh 4 đoạn, input=475 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":2332.07530621,"data":"Sinh xong sau 40.1s; tokens=[164, 171, 392, 171]; cờ=[['uncertain_source', 'too_short'], ['uncertain_source', 'too_short'], ['han_outside_uncertainty_marker'], ['uncertain_source', 'too_short']]\n"}
+,{"stream_name":"stdout","time":2332.075342333,"data":"Sinh 1 đoạn, input=466 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2352.070890989,"data":"Sinh xong sau 17.7s; tokens=[211]; cờ=[['too_short']]\n"}
+,{"stream_name":"stdout","time":2352.070987896,"data":"Sinh 3 đoạn, input=215 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2387.084473954,"data":"Sinh xong sau 35.2s; tokens=[171, 223, 388]; cờ=[['possible_commentary'], ['possible_commentary'], []]\n"}
+,{"stream_name":"stdout","time":2387.08451862,"data":"Sinh 1 đoạn, input=195 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2407.07628594,"data":"Sinh xong sau 19.3s; tokens=[245]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":2407.076347269,"data":"Sinh 1 đoạn, input=215 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2462.087855451,"data":"Sinh xong sau 57.7s; tokens=[710]; cờ=[['possible_commentary']]\n"}
+,{"stream_name":"stdout","time":2462.087891355,"data":"Sinh 4 đoạn, input=152 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2477.082676387,"data":"Sinh xong sau 12.8s; tokens=[142, 67, 82, 107]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":2477.08271558,"data":"Sinh 2 đoạn, input=150 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2492.084528402,"data":"Sinh xong sau 16.3s; tokens=[100, 197]; cờ=[['uncertain_source'], []]\n"}
+,{"stream_name":"stdout","time":2492.084564252,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.103; đạt=True, cờ=['uncertain_source']: Tiếng Việt: Câu này dường như là một chuỗi từ ngữ không có ý nghĩa rõ ràng hoặc là một đoạn văn không được viết một cách chuẩn xác. Do đó, không thể cung cấp bản dịch chính xác cho nội dung này. Nếu bạn có một đoạn văn tiếng Việt hợp lệ cần được dịch sang tiếng Trung, tôi sẵn lòng giúp đỡ.\n"}
+,{"stream_name":"stdout","time":2492.084589891,"data":"Dian Ai E\n"}
+,{"stream_name":"stdout","time":2492.084594851,"data":"Sinh 1 đoạn, input=346 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2502.09273347,"data":"Sinh xong sau 7.6s; tokens=[92]; cờ=[['uncertain_source', 'too_short']]\n"}
+,{"stream_name":"stdout","time":2502.092766793,"data":"Sinh 3 đoạn, input=176 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2527.089772167,"data":"Sinh xong sau 28.8s; tokens=[96, 324, 35]; cờ=[['uncertain_source'], [], ['uncertain_source', 'too_short']]\n"}
+,{"stream_name":"stdout","time":2527.089810088,"data":"Sinh 1 đoạn, input=152 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2532.091180752,"data":"Sinh xong sau 2.8s; tokens=[35]; cờ=[['uncertain_source', 'too_short']]\n"}
+,{"stream_name":"stdout","time":2532.09122086,"data":"Sinh 4 đoạn, input=129 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2547.099231975,"data":"Sinh xong sau 17.7s; tokens=[153, 186, 196, 199]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":2547.099265313,"data":"Sinh 2 đoạn, input=130 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2572.095264039,"data":"Sinh xong sau 22.1s; tokens=[267, 92]; cờ=[['han_outside_uncertainty_marker'], []]\n"}
+,{"stream_name":"stdout","time":2572.095327715,"data":"Sinh 1 đoạn, input=130 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2592.10461967,"data":"Sinh xong sau 18.5s; tokens=[240]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":2592.104688929,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.109; đạt=False, cờ=['uncertain_source', 'too_short']: Tên của phương thuốc phải sử dụng tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay sửa đổi. Đừng đoán định hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. \n"}
+,{"stream_name":"stdout","time":2592.10470487,"data":"Sinh 1 đoạn, input=191 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2622.100849694,"data":"Sinh xong sau 34.2s; tokens=[432]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":2622.100888442,"data":"Sinh 2 đoạn, input=138 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2647.110056253,"data":"Sinh xong sau 20.8s; tokens=[251, 164]; cờ=[['han_outside_uncertainty_marker'], []]\n"}
+,{"stream_name":"stdout","time":2647.110092289,"data":"Sinh 1 đoạn, input=138 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2662.105751342,"data":"Sinh xong sau 17.6s; tokens=[229]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":2662.10579043,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.114; đạt=False, cờ=['han_outside_uncertainty_marker']: 𡮢 Nghe nói rằng người ở độ tuổi bảy mươi thường được tôn trọng khắp nơi; vì vậy, trong thơ ca, người ta thường ca ngợi những cặp vợ chồng sống hạnh phúc bên nhau và cùng nhau chăm sóc cha mẹ. Chỉ có lòng nhân từ và tốt bụng mới là bản chất tự nhiên của con người; sự chân thành xuất phát từ trái tim \n"}
+,{"stream_name":"stdout","time":2662.105804115,"data":"Sinh 1 đoạn, input=321 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2672.107509315,"data":"Sinh xong sau 7.5s; tokens=[92]; cờ=[['uncertain_source', 'too_short']]\n"}
+,{"stream_name":"stdout","time":2672.107565265,"data":"Sinh 2 đoạn, input=200 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2707.11888925,"data":"Sinh xong sau 38.8s; tokens=[98, 433]; cờ=[['uncertain_source'], []]\n"}
+,{"stream_name":"stdout","time":2707.118928268,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.125; đạt=True, cờ=['uncertain_source']: Tên các bài thuốc cần được giữ nguyên dạng phiên âm chuyên môn, không được đổi thành tên tổng quát. Những ký tự không thể nhận diện được sẽ được đánh dấu là [không rõ: nguyên chữ]. Chỉ cung cấp bản dịch tiếng Việt.\n"}
+,{"stream_name":"stdout","time":2707.11893787,"data":"Huang Zhu Chun Fan Yang Phang Phang, như những tín hiệu được đặt ra để chỉ dẫn con đư\n"}
+,{"stream_name":"stdout","time":2707.118943396,"data":"20/21 đoạn; còn ~2.1 phút; VRAM peak GiB=[8.05, 7.4]; cờ batch: [['uncertain_source'], ['uncertain_source', 'too_short'], ['han_outside_uncertainty_marker'], ['uncertain_source']]\n"}
+,{"stream_name":"stdout","time":2707.118949168,"data":"Đang dịch batch 21-21/21...\n"}
+,{"stream_name":"stdout","time":2707.118954065,"data":"Sinh 1 đoạn, input=348 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":2722.113249988,"data":"Sinh xong sau 14.1s; tokens=[174]; cờ=[['uncertain_source', 'too_short']]\n"}
+,{"stream_name":"stdout","time":2722.113323441,"data":"Sinh 1 đoạn, input=339 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2732.114446495,"data":"Sinh xong sau 7.3s; tokens=[89]; cờ=[['uncertain_source', 'too_short']]\n"}
+,{"stream_name":"stdout","time":2732.114498759,"data":"Sinh 2 đoạn, input=211 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2767.126456367,"data":"Sinh xong sau 35.4s; tokens=[418, 416]; cờ=[[], []]\n"}
+,{"stream_name":"stdout","time":2767.126492593,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.127; đạt=True, cờ=[]: Tên của danh hiệu khoa cử: Quang Minh Phổ, Khuê Viên Đế – biểu tượng cho khát vọng thành danh  \n"}
+,{"stream_name":"stdout","time":2767.126500987,"data":"Thơ văn và những tấm gương đức hạnh tạo nên tiếng vang lâu dài; tên tuổi và phúc thọ được ban tặng bởi thần linh  \n"}
+,{"stream_name":"stdout","time":2767.126507509,"data":"Tiếng vang rộng khắp núi non xa xôi; âm thanh ấy bỗng nhiên trở nên rõ ràng hơn trong gia\n"}
+,{"stream_name":"stdout","time":2767.126513051,"data":"21/21 đoạn; còn ~0.0 phút; VRAM peak GiB=[8.05, 7.4]; cờ batch: [[]]\n"}
+,{"stream_name":"stdout","time":2767.908310526,"data":"Chạy thêm một lượt cho các đoạn còn thiếu hoặc chưa đạt.\n"}
+,{"stream_name":"stdout","time":2768.066851638,"data":"Bắt đầu worker; 21 đoạn. Log: /kaggle/working/dich_raw/c6d8a90d5be2c945/_dich.log\n"}
+,{"stream_name":"stdout","time":2773.069894248,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":2773.069965274,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":2773.069972795,"data":"Đã import torch; đang import Transformers...\n"}
+,{"stream_name":"stdout","time":2773.069978437,"data":"Torch 2.11.0+cu130; CUDA 13.0; GPU: 2\n"}
+,{"stream_name":"stdout","time":2773.069982923,"data":"GPU 0: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB\n"}
+,{"stream_name":"stdout","time":2773.069987599,"data":"GPU 1: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB\n"}
+,{"stream_name":"stdout","time":2773.070018522,"data":"Đang nạp tokenizer...\n"}
+,{"stream_name":"stdout","time":2778.071091344,"data":"Đang nạp model lên GPU...\n"}
+,{"stream_name":"stdout","time":2778.071213225,"data":"\n"}
+,{"stream_name":"stdout","time":2783.072505433,"data":"Loading checkpoint shards:   0%|          | 0/4 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":2783.072535573,"data":"Loading checkpoint shards:  25%|██▌       | 1/4 [00:04\u003c00:13,  4.61s/it]\n"}
+,{"stream_name":"stdout","time":2788.073127361,"data":"Loading checkpoint shards:  50%|█████     | 2/4 [00:09\u003c00:09,  4.62s/it]\n"}
+,{"stream_name":"stdout","time":2793.074203339,"data":"Loading checkpoint shards:  75%|███████▌  | 3/4 [00:13\u003c00:04,  4.57s/it]\n"}
+,{"stream_name":"stdout","time":2793.074237444,"data":"Loading checkpoint shards: 100%|██████████| 4/4 [00:14\u003c00:00,  3.22s/it]\n"}
+,{"stream_name":"stdout","time":2793.074243774,"data":"Loading checkpoint shards: 100%|██████████| 4/4 [00:14\u003c00:00,  3.73s/it]\n"}
+,{"stream_name":"stdout","time":2793.074267309,"data":"Đã nạp model. Device map: {'model.embed_tokens': 0, 'lm_head': 0, 'model.layers.0': 0, 'model.layers.1': 0, 'model.layers.2': 0, 'model.layers.3': 0, 'model.layers.4': 0, 'model.layers.5': 0, 'model.layers.6': 0, 'model.layers.7': 0, 'model.layers.8': 0, 'model.layers.9': 0, 'model.layers.10': 0, 'model.layers.11': 0, 'model.layers.12': 0, 'model.layers.13': 0, 'model.layers.14': 0, 'model.layers.15': 1, 'model.layers.16': 1, 'model.layers.17': 1, 'model.layers.18': 1, 'model.layers.19': 1, 'model.layers.20': 1, 'model.layers.21': 1, 'model.layers.22': 1, 'model.layers.23': 1, 'model.layers.24': 1, 'model.layers.25': 1, 'model.layers.26': 1, 'model.layers.27': 1, 'model.layers.28': 1, 'model.layers.29': 1, 'model.layers.30': 1, 'model.layers.31': 1, 'model.norm': 1, 'model.rotary_emb': 1}\n"}
+,{"stream_name":"stdout","time":2793.074274472,"data":"Kiểm tra mẫu sách: dankhe_title\n"}
+,{"stream_name":"stdout","time":2793.074278546,"data":"Sinh 1 đoạn, input=117 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":2793.074282074,"data":"Sinh xong sau 1.9s; tokens=[14]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":2793.074285611,"data":"Mẫu dankhe_title: Đan Khê tâm pháp quyển một | đạt=True\n"}
+,{"stream_name":"stdout","time":2793.07430934,"data":"Kiểm tra mẫu sách: dankhe_prevention\n"}
+,{"stream_name":"stdout","time":2793.074317334,"data":"Sinh 1 đoạn, input=108 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":2798.082100477,"data":"Sinh xong sau 3.9s; tokens=[49]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":2798.082151723,"data":"Mẫu dankhe_prevention: Thay vì điều trị khi đã mắc bệnh, tốt hơn hết là chăm sóc sức khỏe ngay từ khi còn khỏe mạnh. | đạt=True\n"}
+,{"stream_name":"stdout","time":2798.082160313,"data":"Kiểm tra mẫu sách: dankhe_stroke\n"}
+,{"stream_name":"stdout","time":2798.082165602,"data":"Sinh 1 đoạn, input=151 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":2803.076960751,"data":"Sinh xong sau 6.0s; tokens=[78]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":2803.076993159,"data":"Mẫu dankhe_stroke: Trúng phong thường do huyết hư và có đàm gây ra; việc điều trị đàm phải được ưu tiên hàng đầu, sau đó mới bồi dưỡng huyết và thúc đẩy sự lưu thông của huyết. | đạt=True\n"}
+,{"stream_name":"stdout","time":2803.07700211,"data":"Kiểm tra mẫu sách: dankhe_formula_lichung\n"}
+,{"stream_name":"stdout","time":2803.077008681,"data":"Sinh 1 đoạn, input=204 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":2808.078434923,"data":"Sinh xong sau 5.6s; tokens=[70]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":2808.078472627,"data":"Mẫu dankhe_formula_lichung: Nhân sâm, Cam thảo, Can khương, Bạch truật (lấy lượng bằng nhau). Mỗi lần uống, dùng 5 tiền (đơn vị cổ), sắc với nước rồi uống ấm. | đạt=True\n"}
+,{"stream_name":"stdout","time":2808.078480746,"data":"Kiểm tra mẫu sách: dankhe_bachtruat\n"}
+,{"stream_name":"stdout","time":2808.078483663,"data":"Sinh 1 đoạn, input=162 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":2813.079255367,"data":"Sinh xong sau 4.0s; tokens=[51]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":2813.079310129,"data":"Mẫu dankhe_bachtruat: Viên Bạch truật. Bạch truật (1 lạng), Thược dược (nửa lạng). Vào tháng đông không sử dụng Thược dược. | đạt=True\n"}
+,{"stream_name":"stdout","time":2813.079348609,"data":"Kiểm tra mẫu sách: dankhe_nhuantrang\n"}
+,{"stream_name":"stdout","time":2813.079354144,"data":"Sinh 1 đoạn, input=249 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":2823.081212177,"data":"Sinh xong sau 9.2s; tokens=[115]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":2823.081247903,"data":"Sinh 1 đoạn, input=240 token, max_new=768, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2833.08980459,"data":"Sinh xong sau 9.1s; tokens=[115]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":2833.089835857,"data":"Mẫu dankhe_nhuantrang: Viên bổ ruột dùng để giúp dưỡng ẩm máu, điều trị tình trạng táo bón do máu khô. Nguyên liệu gồm Ma tử nhân, Đương quy, Đào nhân, Sinh địa, Chỉ xác (mỗi loại 1 lạng (đơn vị cổ)). Nghiền các nguyên liệu thành bột rồi làm viên với mật. | đạt=False\n"}
+,{"stream_name":"stdout","time":2833.089844197,"data":"Mẫu sách: 6/6 sinh được tiếng Việt; 5/6 qua từ khóa/số; chế độ=continue.\n"}
+,{"stream_name":"stdout","time":2833.089849269,"data":"Đang dịch batch 1-4/10...\n"}
+,{"stream_name":"stdout","time":2833.089854177,"data":"Sinh 4 đoạn, input=478 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":2933.098054791,"data":"Sinh xong sau 101.5s; tokens=[144, 622, 669, 946]; cờ=[['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":2933.098092792,"data":"Sinh 1 đoạn, input=111 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":2943.091999579,"data":"Sinh xong sau 11.9s; tokens=[153]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":2943.092056191,"data":"Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.8; đạt=False, cờ=['han_outside_uncertainty_marker']: Thuốc “Hư Tam Ngũ Thất㪚”  \n"}
+,{"stream_name":"stdout","time":2943.092062702,"data":"Dùng để điều trị các triệu chứng như cảm lạnh, chóng mặt do thân thể suy yếu  \n"}
+,{"stream_name":"stdout","time":2943.092066901,"data":"\n"}
+,{"stream_name":"stdout","time":2943.092070338,"data":"Ngũ có tác dụng chống lại tình trạng âm hàn, suy nhược, cảm lạnh và chóng mặt  \n"}
+,{"stream_name":"stdout","time":2943.092074264,"data":"Các triệu chứng này thường xuất hiện liên tiếp; cần sử dụng thuốc ngay khi chúng mới bắt đầu xuất hiện\n"}
+,{"stream_name":"stdout","time":2943.092078103,"data":"Sinh 1 đoạn, input=467 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3043.114021102,"data":"Sinh xong sau 101.1s; tokens=[1147]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":3043.114077654,"data":"Sinh 3 đoạn, input=258 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3083.109997593,"data":"Sinh xong sau 38.8s; tokens=[362, 425, 169]; cờ=[['han_outside_uncertainty_marker'], [], []]\n"}
+,{"stream_name":"stdout","time":3083.110032548,"data":"Sinh 1 đoạn, input=258 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3118.114033159,"data":"Sinh xong sau 32.2s; tokens=[402]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":3118.114071024,"data":"Sinh 4 đoạn, input=170 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3138.108283567,"data":"Sinh xong sau 21.9s; tokens=[179, 241, 130, 130]; cờ=[['han_outside_uncertainty_marker'], [], [], ['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":3138.108341035,"data":"Sinh 1 đoạn, input=167 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3148.110071135,"data":"Sinh xong sau 11.8s; tokens=[153]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":3148.110112435,"data":"Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.11; đạt=False, cờ=['han_outside_uncertainty_marker']: Ba\n"}
+,{"stream_name":"stdout","time":3148.110119718,"data":"○𠁊 Não bộ\n"}
+,{"stream_name":"stdout","time":3148.110124733,"data":"Uống một lần liều lớn trên đại lục rộng lớn này để kéo dài tuổi thọ và tăng cường sức sống.\n"}
+,{"stream_name":"stdout","time":3148.110142853,"data":"Đau ở vai và cổ họng, máu chảy từ miệng; đây là triệu chứng cần được điều trị bằng phương pháp phù hợp để loại bỏ nguyên nhân gây bệnh.\n"}
+,{"stream_name":"stdout","time":3148.110149977,"data":"Nhanh chóng kiểm soát mạch máu, nó sẽ tự động được điều chỉ\n"}
+,{"stream_name":"stdout","time":3148.110153717,"data":"Sinh 1 đoạn, input=407 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3208.12212226,"data":"Sinh xong sau 55.9s; tokens=[668]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":3208.122160565,"data":"Sinh 3 đoạn, input=221 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3243.124928786,"data":"Sinh xong sau 35.0s; tokens=[387, 131, 202]; cờ=[['han_outside_uncertainty_marker'], [], []]\n"}
+,{"stream_name":"stdout","time":3243.124965055,"data":"Sinh 1 đoạn, input=221 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3268.119677321,"data":"Sinh xong sau 28.8s; tokens=[364]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":3268.119713177,"data":"Sinh 4 đoạn, input=162 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3293.134776078,"data":"Sinh xong sau 23.2s; tokens=[164, 213, 256, 166]; cờ=[['han_outside_uncertainty_marker'], [], [], []]\n"}
+,{"stream_name":"stdout","time":3293.134812114,"data":"Sinh 1 đoạn, input=162 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3308.124626191,"data":"Sinh xong sau 12.8s; tokens=[165]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":3308.124662314,"data":"Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.46; đạt=False, cờ=['han_outside_uncertainty_marker']: Bổ túc Đinh Lục Bạch 𥼶 Tích Phàm  \n"}
+,{"stream_name":"stdout","time":3308.124671104,"data":"Dùng để trị các chứng ăn uống không tiêu hóa, gây đầy tức ngực, bụng, đau nhói trong bụng và dạ dày.  \n"}
+,{"stream_name":"stdout","time":3308.124711721,"data":"Sử dụng gỗ đinh hương, gỗ quế, hạt ba đậu, bỏ bỏ bốn cánh; gừng tươi và thảo mộc có mùi hôi, mỗi loại 2,5 lạng đơn vị cổ; ba loại khác nữa mỗi loại 1 lạng; cao xa\n"}
+,{"stream_name":"stdout","time":3308.124719374,"data":"Sinh 1 đoạn, input=469 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3388.138245865,"data":"Sinh xong sau 81.4s; tokens=[941]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":3388.138308744,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.5; đạt=True, cờ=[]: Đại hoàng xào với Xuyên khung, Bạch truật, Bán hạ, Bạch thược; sau đó sắc với nước các nguyên liệu trên thành bột mịn. Trước khi sử dụng, hãy súc miệng bằng rau xanh để làm sạch khoang miệng. Dùng hỗn hợp thuốc này bôi lên vùng đau sẽ cảm thấy đau rát nhưng sau đó sẽ giảm đau ngay lập tức. Đối với t\n"}
+,{"stream_name":"stdout","time":3388.13832493,"data":"4/10 đoạn; còn ~13.9 phút; VRAM peak GiB=[8.05, 7.37]; cờ batch: [['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], []]\n"}
+,{"stream_name":"stdout","time":3388.138330568,"data":"Đang dịch batch 5-8/10...\n"}
+,{"stream_name":"stdout","time":3388.138335372,"data":"Sinh 4 đoạn, input=483 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":3463.143493393,"data":"Sinh xong sau 77.5s; tokens=[622, 738, 171, 170]; cờ=[['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['uncertain_source', 'too_short'], ['uncertain_source', 'too_short']]\n"}
+,{"stream_name":"stdout","time":3463.143539639,"data":"Sinh 1 đoạn, input=440 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3518.15143539,"data":"Sinh xong sau 55.3s; tokens=[657]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":3518.151479557,"data":"Sinh 3 đoạn, input=215 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3553.154593873,"data":"Sinh xong sau 31.7s; tokens=[296, 353, 220]; cờ=[['han_outside_uncertainty_marker'], [], []]\n"}
+,{"stream_name":"stdout","time":3553.154630124,"data":"Sinh 1 đoạn, input=215 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3578.144877129,"data":"Sinh xong sau 24.1s; tokens=[305]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":3578.144917926,"data":"Sinh 4 đoạn, input=167 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3593.154881972,"data":"Sinh xong sau 16.9s; tokens=[172, 186, 171, 117]; cờ=[['han_outside_uncertainty_marker'], [], [], []]\n"}
+,{"stream_name":"stdout","time":3593.154917357,"data":"Sinh 1 đoạn, input=127 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3603.14816757,"data":"Sinh xong sau 12.2s; tokens=[159]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":3603.148220669,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.90; đạt=False, cờ=['han_outside_uncertainty_marker']: Nếu bị sốt rét kèm cảm lạnh, uống canh gừng; nếu bị đầy hơi trong ngực, cũng uống canh gừng; nếu có hiện tượng tích tụ và sốt, thì uống canh 𦯧; nếu bị táo bón, uống canh 𦯧; nếu bị tiểu tiện khó khăn, thì uống canh lòng đèn; nếu bị ho đàm và khó thở, thì uống canh nước gừng và nước mía; nếu bị các ch\n"}
+,{"stream_name":"stdout","time":3603.148238842,"data":"Sinh 1 đoạn, input=389 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3653.160644528,"data":"Sinh xong sau 49.3s; tokens=[594]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":3653.160684153,"data":"Sinh 3 đoạn, input=212 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3693.163818871,"data":"Sinh xong sau 39.0s; tokens=[382, 433, 194]; cờ=[['han_outside_uncertainty_marker'], [], ['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":3693.163857265,"data":"Sinh 1 đoạn, input=212 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3723.158714736,"data":"Sinh xong sau 32.1s; tokens=[405]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":3723.158754414,"data":"Sinh 4 đoạn, input=158 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3743.168820888,"data":"Sinh xong sau 19.6s; tokens=[218, 177, 129, 173]; cờ=[['han_outside_uncertainty_marker'], [], [], []]\n"}
+,{"stream_name":"stdout","time":3743.168873212,"data":"Sinh 1 đoạn, input=158 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3758.162833419,"data":"Sinh xong sau 15.2s; tokens=[197]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":3758.162867761,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.91; đạt=False, cờ=['han_outside_uncertainty_marker']: 𠰥敎: Thúc đẩy quá trình tuần hoàn, dùng canh gừng tươi uống cùng với viên thuốc này vẫn không thấy hiệu quả, hãy uống thêm lần nữa; nếu thấy hiệu quả tốt hơn thì ngừng lại ngay, đừng uống khi cơ thể không chịu được nước lạnh. Phụ nữ mang thai không được sử dụng.\n"}
+,{"stream_name":"stdout","time":3758.162890241,"data":"\n"}
+,{"stream_name":"stdout","time":3758.162894609,"data":"Bí quyết gia truyền để chế tạo viên t\n"}
+,{"stream_name":"stdout","time":3758.162899307,"data":"Sinh 1 đoạn, input=469 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":3973.186159318,"data":"Sinh xong sau 214.6s; tokens=[2200]; cờ=[['hit_max']]\n"}
+,{"stream_name":"stdout","time":3973.186212898,"data":"Sinh 3 đoạn, input=217 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":4023.194066679,"data":"Sinh xong sau 50.5s; tokens=[465, 218, 553]; cờ=[[], ['han_outside_uncertainty_marker'], []]\n"}
+,{"stream_name":"stdout","time":4023.194104275,"data":"Sinh 1 đoạn, input=202 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":4043.184171569,"data":"Sinh xong sau 16.3s; tokens=[210]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":4043.184208029,"data":"Sinh 4 đoạn, input=152 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":4058.193557178,"data":"Sinh xong sau 14.0s; tokens=[58, 156, 110, 100]; cờ=[['han_outside_uncertainty_marker'], [], [], []]\n"}
+,{"stream_name":"stdout","time":4058.193590927,"data":"Sinh 1 đoạn, input=144 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":4058.193597146,"data":"Sinh xong sau 4.5s; tokens=[58]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":4058.193602954,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.101; đạt=False, cờ=['uncertain_source', 'too_short']: Tên của bài thuốc phải sử dụng tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay sửa đổi. Đừng đoán đoán hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. Chỉ\n"}
+,{"stream_name":"stdout","time":4058.19363293,"data":"Sinh 1 đoạn, input=474 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":4073.187634388,"data":"Sinh xong sau 11.2s; tokens=[133]; cờ=[['possible_commentary', 'too_short']]\n"}
+,{"stream_name":"stdout","time":4073.187677246,"data":"Sinh 3 đoạn, input=240 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":4108.199041285,"data":"Sinh xong sau 35.8s; tokens=[394, 370, 308]; cờ=[[], [], ['possible_commentary']]\n"}
+,{"stream_name":"stdout","time":4108.19907399,"data":"Sinh 1 đoạn, input=184 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":4128.19286803,"data":"Sinh xong sau 22.6s; tokens=[291]; cờ=[['possible_commentary']]\n"}
+,{"stream_name":"stdout","time":4128.192907376,"data":"Sinh 4 đoạn, input=147 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":4148.202906804,"data":"Sinh xong sau 19.6s; tokens=[95, 92, 219, 60]; cờ=[['uncertain_source'], ['uncertain_source'], ['han_outside_uncertainty_marker'], []]\n"}
+,{"stream_name":"stdout","time":4148.202944981,"data":"Sinh 1 đoạn, input=143 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":4153.196589638,"data":"Sinh xong sau 4.6s; tokens=[59]; cờ=[['not_vietnamese']]\n"}
+,{"stream_name":"stdout","time":4153.196620763,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.102; đạt=False, cờ=['uncertain_source', 'too_short']: Tên các bài thuốc phải sử dụng tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay viết lại. Đừng đoán định hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. Ch\n"}
+,{"stream_name":"stdout","time":4153.196634586,"data":"8/10 đoạn; còn ~5.5 phút; VRAM peak GiB=[8.05, 7.37]; cờ batch: [['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['uncertain_source', 'too_short'], ['uncertain_source', 'too_short']]\n"}
+,{"stream_name":"stdout","time":4153.196639824,"data":"Đang dịch batch 9-10/10...\n"}
+,{"stream_name":"stdout","time":4153.196644204,"data":"Sinh 2 đoạn, input=355 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":4188.208096502,"data":"Sinh xong sau 33.2s; tokens=[169, 382]; cờ=[['uncertain_source', 'too_short'], ['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":4188.208138261,"data":"Sinh 1 đoạn, input=346 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":4193.200974491,"data":"Sinh xong sau 7.6s; tokens=[92]; cờ=[['uncertain_source', 'too_short']]\n"}
+,{"stream_name":"stdout","time":4193.201008458,"data":"Sinh 3 đoạn, input=176 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":4223.214930592,"data":"Sinh xong sau 29.7s; tokens=[95, 335, 35]; cờ=[['uncertain_source'], [], ['uncertain_source', 'too_short']]\n"}
+,{"stream_name":"stdout","time":4223.214964301,"data":"Sinh 1 đoạn, input=152 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":4233.205449841,"data":"Sinh xong sau 10.9s; tokens=[142]; cờ=[['uncertain_source']]\n"}
+,{"stream_name":"stdout","time":4233.205486838,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.109; đạt=True, cờ=['uncertain_source']: Tên của phương thuốc này cần được giữ nguyên dạng phiên âm đặc biệt, không được tổng quát hóa. Những chữ không thể nhận diện được sẽ được đánh dấu là [không rõ: chữ gốc]. Chỉ cung cấp bản dịch tiếng Việt.\n"}
+,{"stream_name":"stdout","time":4233.205513091,"data":"Thời đại này khó có thể phục hồi lại thời đại Đường và Ngụy; vũ trụ này thật đáng thương… Sự sắ\n"}
+,{"stream_name":"stdout","time":4233.20551875,"data":"Sinh 1 đoạn, input=191 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":4268.217139776,"data":"Sinh xong sau 32.1s; tokens=[408]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":4268.21717794,"data":"Sinh 2 đoạn, input=138 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":4288.210740531,"data":"Sinh xong sau 18.3s; tokens=[222, 164]; cờ=[['han_outside_uncertainty_marker'], []]\n"}
+,{"stream_name":"stdout","time":4288.210775709,"data":"Sinh 1 đoạn, input=138 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":4303.221564556,"data":"Sinh xong sau 18.9s; tokens=[246]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":4303.221610053,"data":"Đã lưu Gia_giảm_thập_tam_phương tr.114; đạt=False, cờ=['han_outside_uncertainty_marker']: 𡮢 Nghe nói rằng người ở độ tuổi bảy mươi, từ xưa đã được tôn trọng khắp nơi trên thế giới; vì vậy, trong thơ ca, người ta thường ca ngợi những cặp vợ chồng sống hạnh phúc bên nhau, và cùng nhau ghi nhớ cha mẹ mình. Chỉ có lòng nhân ái và sự thiện lương là do bản tính mang lại; sự chân thành xuất phá\n"}
+,{"stream_name":"stdout","time":4303.221631266,"data":"10/10 đoạn; còn ~0.0 phút; VRAM peak GiB=[8.05, 7.37]; cờ batch: [['uncertain_source'], ['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":4304.220597456,"data":"Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7: 233/236 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":4304.418621506,"data":"Gia_giảm_thập_tam_phương: 224/229 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":4304.418651908,"data":"Đã xuất dich.zip; xem translation_summary.json và đối chiếu với nguồn.\n"}
+,{"stream_name":"stdout","time":4304.418658321,"data":"CHƯA DỊCH HẾT: đạt 457/465 đoạn; còn thiếu 8 (chưa thử: 0; đã thử nhưng chưa đạt: 8).\n"}
+,{"stream_name":"stdout","time":4304.418663651,"data":"Đoạn chưa đạt nằm trong translation_review.jsonl; lần sau sẽ được chọn dịch lại.\n"}
+,{"stream_name":"stdout","time":4304.418668875,"data":"Chạy tiếp: Add Input Output phiên trước có dich_raw/c6d8a90d5be2c945/, giữ nguyên cấu hình dịch và Run All với LIMIT=None.\n"}
+,{"stream_name":"stdout","time":4304.418675464,"data":"{'worker_seconds': 4151.8, 'generation_seconds': {'initial': 600.1, 'retry': 3402.4}, 'completed_generation_calls': {'initial_batch_4': 7, 'retry_batch_1': 63, 'retry_batch_3': 20, 'retry_batch_4': 15, 'retry_batch_2': 7, 'initial_batch_1': 1, 'initial_batch_2': 1}, 'oom_fallbacks': 0, 'source': 'txt', 'requested_batch': 4, 'extra_passes': 1, 'attempted': 465, 'accepted': 457, 'total': 465, 'notebook_seconds': 4292.9}\n"}
+,{"stream_name":"stdout","time":4304.619047046,"data":"\n"}
+,{"stream_name":"stdout","time":4304.619082025,"data":"Nguồn: 内托破毒湯治楊橋或破玉壞或破身仳破頭破𦕨舊度天麻胡麻姜活独活姜蜃膾掸阿民荆为萹荷廿麻川萬當為自事各五草一升煑\n"}
+,{"stream_name":"stdout","time":4304.619092124,"data":"治白寸虫症韶榴核皮忌鉄每君桉榔十曷丁六二十卯人十五个茴六十花右各味散末水煮一夜飲 \n"}
+,{"stream_name":"stdout","time":4304.619118539,"data":"Tiếng Việt: Nội đào phá độc thang dùng để chữa bệnh do loài sâu trắng gây ra; lớp vỏ hạt cau cũng được sử dụng trong bài thuốc này. Cần tránh sử dụng sắt trong quá trình điều trị. Nguyên liệu cần chuẩn bị bao gồm: cây bạch đậu khấu, hạt cau, gừng, hoàng kỳ, gừng biển, màng nhím, a minh kinh, cây bạch hoa, cây hoa mai, cây ma hoàng, cây hoàng liên, cây đại hoàng… Mỗi loại nguyên liệu được sấy khô và nghiền thành bột, sau đó đun sôi với nước qua đêm trước khi uống.\n"}
+,{"stream_name":"stdout","time":4304.619127154,"data":"Kiểm tra tự động chỉ lọc rỗng/cụt/sai ngôn ngữ/lời dẫn, không đánh giá đúng nghĩa.\n"}
+,{"stream_name":"stderr","time":4307.664375618,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4307.664403461,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4307.853891928,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4307.85391896,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4308.692378015,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":4308.80411131,"data":"[NbConvertApp] Writing 161334 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":4311.491520473,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4312.40374466,"data":"[NbConvertApp] Writing 753345 bytes to __results__.html\n"}
+]

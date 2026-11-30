@@ -1,0 +1,306 @@
+[{"stream_name":"stderr","time":6.565550491,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.565640417,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.565656056,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.565663938,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.119201658,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.119259802,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.119266632,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.119276393,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":8.149864636,"data":"PIPELINE: hymt1_5_dankhe_v2_full_20 MODEL: tencent/HY-MT1.5-7B LIMIT: None\n"}
+,{"stream_name":"stdout","time":9.736853539,"data":"Đã khớp 20 trang từ test_chuoi_zh\n"}
+,{"stream_name":"stderr","time":12.522560592,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":12.522588762,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":12.724542807,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":12.7245659,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":12.724570787,"data":"\n"}
+,{"stream_name":"stderr","time":12.724574256,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":12.724577664,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":12.863211494,"data":"pip 26.2.2 from /tmp/han_viet_runtime_v2/13a49305725c/lib/python3.13/site-packages/pip (python 3.13)\n"}
+,{"stream_name":"stdout","time":12.89389184,"data":"pip 26.2.2 from /tmp/han_viet_runtime_v2/13a49305725c/lib/python3.13/site-packages/pip (python 3.13)\n"}
+,{"stream_name":"stdout","time":12.893931286,"data":"Đang chuẩn bị runtime dịch riêng: /tmp/han_viet_runtime_v2/13a49305725c/bin/python\n"}
+,{"stream_name":"stderr","time":12.939158577,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":12.939183475,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":13.141572748,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":13.141597083,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":13.141601694,"data":"\n"}
+,{"stream_name":"stderr","time":13.141605254,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":13.141609252,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":40.630221614,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":40.630277184,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":40.836876937,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":40.836900912,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":40.836910155,"data":"\n"}
+,{"stream_name":"stderr","time":40.836927965,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":40.836943088,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":40.945431168,"data":"No broken requirements found.\n"}
+,{"stream_name":"stdout","time":41.147796292,"data":"No broken requirements found.\n"}
+,{"stream_name":"stdout","time":52.729334994,"data":"Runtime dịch: {'torch': '2.11.0+cu130', 'cuda': '13.0', 'transformers': '4.57.6', 'accelerate': '1.16.0', 'huggingface_hub': '0.36.2'}\n"}
+,{"stream_name":"stdout","time":52.729370962,"data":"Đang tải/kiểm tra model trong cache: tencent/HY-MT1.5-7B\n"}
+,{"stream_name":"stdout","time":125.069185864,"data":"Snapshot: 397085d46158ad0b437ffd74228499e8c2a35c76\n"}
+,{"stream_name":"stdout","time":125.069217855,"data":"Ngân sách còn lại: 598.1 phút\n"}
+,{"stream_name":"stdout","time":125.097203565,"data":"Writing /kaggle/working/dich_worker.py\n"}
+,{"stream_name":"stdout","time":135.430203307,"data":"Cấu hình aa08d74eedf2c601: chọn 74 đoạn mới, tổng 74 đoạn của 20 sách.\n"}
+,{"stream_name":"stdout","time":135.463153469,"data":"Đan_Khê_tâm_pháp__p2 — trang 2, đoạn 0\n"}
+,{"stream_name":"stdout","time":135.463199086,"data":"本書簡介\n"}
+,{"stream_name":"stdout","time":135.46320612,"data":"本書簡介：\n"}
+,{"stream_name":"stdout","time":135.463215817,"data":"《丹溪心法》成書於元末明初，由朱震亨、戴思恭著，成書於西元1347年。這部叢書輯錄了朱丹溪的主要著作和他的私淑弟子戴思恭的一些著作。元·朱震亨著《丹溪心法》，凡書5卷。元·朱震亨著《醫學發明》，凡書1卷。元·朱震亨著《脈訣指掌》又名《脈訣指掌病式圖說》，凡書1卷。明·戴思恭錄《金匱鉤玄》，凡書3卷。明·戴思恭述《証治要訣》，凡書12卷。元·朱震亨著《活法機要》，凡書1卷。明·戴思恭輯《証治要訣類方》，凡書4卷。附錄宋濂撰《故丹溪先生朱公石表辭》。戴九靈撰《丹溪翁傳》。\n"}
+,{"stream_name":"stdout","time":135.46322926,"data":"《丹溪心法》並非朱氏手筆，而是由其門人根據丹翁先生平素所述及臨床治驗記錄整理纂輯成編的。\n"}
+,{"stream_name":"stdout","time":135.463234864,"data":"\n"}
+,{"stream_name":"stdout","time":135.463255696,"data":"Đan_Khê_tâm_pháp__p2 — trang 2, đoạn 1\n"}
+,{"stream_name":"stdout","time":135.463262459,"data":"書中首列十二經見証，不治已病治未病，亢則害承則制，審察病機無失氣宜，能合色脈可以萬全，治病必求於本等6篇醫論。而後以內科雜病為主，兼及外、婦、兒等科，先後分述百餘種病証，並逐一闡發其証治，是一本既有理論又有豐富臨床經驗的綜合性著作。\n"}
+,{"stream_name":"stdout","time":135.463268782,"data":"《金匱鉤玄》、《証治要訣》、《証治要訣類方》（後兩種合稱《秘傳証治要訣及類方》），均為戴思恭所輯錄著述，以臨床病証的辨証論治、處方用藥為主要內容。一般在論述每種病証時，先述病因病機，次言脈証治法，最後處方用藥。所列病証，有論有方，條分縷析，綱舉目張。此書體現了朱氏以養陰為宗的學術思想和重視氣血痰鬱，善治內科雜証的臨床經驗。\n"}
+,{"stream_name":"stdout","time":135.463275297,"data":"\n"}
+,{"stream_name":"stdout","time":135.463279592,"data":"Đan_Khê_tâm_pháp__p2 — trang 2, đoạn 2\n"}
+,{"stream_name":"stdout","time":135.463284071,"data":"\n"}
+,{"stream_name":"stdout","time":135.463290264,"data":"總之，這部叢書匯聚了丹溪先生學術思想的精華，從而豐富了中國傳統醫學的理論，對國內外都有很大影響。現存主要版本：明·弘治年間刻本；明·萬歷二十九年步月樓刻本；明·萬歷二十九年閩書林劉氏喬山堂刻本；清·乾隆年間世德堂刻本；1939年上海商務印書館鉛印叢書集成本；1959年上海科學技術出版社鉛印。\n"}
+,{"stream_name":"stdout","time":135.463309124,"data":"\n"}
+,{"stream_name":"stdout","time":135.463313818,"data":"Đan_Khê_tâm_pháp__p7 — trang 7, đoạn 0\n"}
+,{"stream_name":"stdout","time":135.463318104,"data":"但不管如何，在沒有一個標準出現以前，這些都只是治標不治本，只會造成更多的字碼混亂，任何的人，或者字型檔的開發者，勢必還是需要進行移植的動作，麻煩且費時。\n"}
+,{"stream_name":"stdout","time":135.463322562,"data":"處理中醫古難字，我們的方法說明：\n"}
+,{"stream_name":"stdout","time":135.463326174,"data":"我們必須將4000多字的古難字轉換成Unicode並建立其圖檔\n"}
+,{"stream_name":"stdout","time":135.46332998,"data":"1. 将  $ 0x8140 \\sim 0x8DFE $ 與  $ 0x8E40 \\sim 0xA0FE $ 的字型改用 Unicode\n"}
+,{"stream_name":"stdout","time":135.463334059,"data":"2. 若不存在於 Unicode，則用 CNS 圖片或者自行製作圖片\n"}
+,{"stream_name":"stdout","time":135.463337788,"data":"缺字問題：\n"}
+,{"stream_name":"stdout","time":135.46334128,"data":"\n"}
+,{"stream_name":"stdout","time":135.463344655,"data":"\n"}
+,{"stream_name":"stdout","time":135.463347944,"data":"Sẽ dịch 74 đoạn còn thiếu trong ngân sách chung; LIMIT=None.\n"}
+,{"stream_name":"stdout","time":135.494692617,"data":"Bắt đầu worker; 74 đoạn. Log: /kaggle/working/dich_raw/aa08d74eedf2c601/_dich.log\n"}
+,{"stream_name":"stdout","time":140.496809222,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":140.496854964,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":140.496860522,"data":"Đã import torch; đang import Transformers...\n"}
+,{"stream_name":"stdout","time":145.49829012,"data":"Torch 2.11.0+cu130; CUDA 13.0; GPU: 2\n"}
+,{"stream_name":"stdout","time":145.498321302,"data":"GPU 0: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB\n"}
+,{"stream_name":"stdout","time":145.498326316,"data":"GPU 1: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB\n"}
+,{"stream_name":"stdout","time":145.498329439,"data":"Đang nạp tokenizer...\n"}
+,{"stream_name":"stdout","time":145.498332498,"data":"Đang nạp model lên GPU...\n"}
+,{"stream_name":"stdout","time":145.498335316,"data":"\n"}
+,{"stream_name":"stdout","time":150.499770932,"data":"Loading checkpoint shards:   0%|          | 0/4 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":160.501198789,"data":"Loading checkpoint shards:  25%|██▌       | 1/4 [00:06\u003c00:19,  6.43s/it]\n"}
+,{"stream_name":"stdout","time":170.506289985,"data":"Loading checkpoint shards:  50%|█████     | 2/4 [00:14\u003c00:15,  7.58s/it]\n"}
+,{"stream_name":"stdout","time":175.503791062,"data":"Loading checkpoint shards:  75%|███████▌  | 3/4 [00:25\u003c00:08,  8.86s/it]\n"}
+,{"stream_name":"stdout","time":175.503825941,"data":"Loading checkpoint shards: 100%|██████████| 4/4 [00:30\u003c00:00,  7.30s/it]\n"}
+,{"stream_name":"stdout","time":175.503832756,"data":"Loading checkpoint shards: 100%|██████████| 4/4 [00:30\u003c00:00,  7.52s/it]\n"}
+,{"stream_name":"stdout","time":175.503841711,"data":"Đã nạp model. Device map: {'model.embed_tokens': 0, 'lm_head': 0, 'model.layers.0': 0, 'model.layers.1': 0, 'model.layers.2': 0, 'model.layers.3': 0, 'model.layers.4': 0, 'model.layers.5': 0, 'model.layers.6': 0, 'model.layers.7': 0, 'model.layers.8': 0, 'model.layers.9': 0, 'model.layers.10': 0, 'model.layers.11': 0, 'model.layers.12': 0, 'model.layers.13': 0, 'model.layers.14': 0, 'model.layers.15': 1, 'model.layers.16': 1, 'model.layers.17': 1, 'model.layers.18': 1, 'model.layers.19': 1, 'model.layers.20': 1, 'model.layers.21': 1, 'model.layers.22': 1, 'model.layers.23': 1, 'model.layers.24': 1, 'model.layers.25': 1, 'model.layers.26': 1, 'model.layers.27': 1, 'model.layers.28': 1, 'model.layers.29': 1, 'model.layers.30': 1, 'model.layers.31': 1, 'model.norm': 1, 'model.rotary_emb': 1}\n"}
+,{"stream_name":"stdout","time":175.503861839,"data":"Kiểm tra mẫu sách: dankhe_title\n"}
+,{"stream_name":"stdout","time":175.503865474,"data":"Sinh 1 đoạn, input=117 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":180.504968843,"data":"Sinh xong sau 2.8s; tokens=[14]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":180.505004049,"data":"Mẫu dankhe_title: Đan Khê tâm pháp quyển một | đạt=True\n"}
+,{"stream_name":"stdout","time":180.505009953,"data":"Kiểm tra mẫu sách: dankhe_prevention\n"}
+,{"stream_name":"stdout","time":180.505013818,"data":"Sinh 1 đoạn, input=108 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":185.506467187,"data":"Sinh xong sau 3.7s; tokens=[49]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":185.506508689,"data":"Mẫu dankhe_prevention: Thay vì điều trị khi đã mắc bệnh, tốt hơn hết là chăm sóc sức khỏe ngay từ khi còn khỏe mạnh. | đạt=True\n"}
+,{"stream_name":"stdout","time":185.50651407,"data":"Kiểm tra mẫu sách: dankhe_stroke\n"}
+,{"stream_name":"stdout","time":185.506517109,"data":"Sinh 1 đoạn, input=151 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":190.50718574,"data":"Sinh xong sau 5.9s; tokens=[78]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":190.50724051,"data":"Mẫu dankhe_stroke: Trúng phong thường do huyết hư và có đàm gây ra; việc điều trị đàm phải được ưu tiên hàng đầu, sau đó mới bồi dưỡng huyết và thúc đẩy sự lưu thông của huyết. | đạt=True\n"}
+,{"stream_name":"stdout","time":190.507255862,"data":"Kiểm tra mẫu sách: dankhe_formula_lichung\n"}
+,{"stream_name":"stdout","time":190.507260089,"data":"Sinh 1 đoạn, input=204 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":195.508618071,"data":"Sinh xong sau 5.5s; tokens=[70]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":195.508656525,"data":"Mẫu dankhe_formula_lichung: Nhân sâm, Cam thảo, Can khương, Bạch truật (lấy lượng bằng nhau). Mỗi lần uống, dùng 5 tiền (đơn vị cổ), sắc với nước rồi uống ấm. | đạt=True\n"}
+,{"stream_name":"stdout","time":195.508663883,"data":"Kiểm tra mẫu sách: dankhe_bachtruat\n"}
+,{"stream_name":"stdout","time":195.508668913,"data":"Sinh 1 đoạn, input=162 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":200.513139007,"data":"Sinh xong sau 4.0s; tokens=[51]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":200.513167766,"data":"Mẫu dankhe_bachtruat: Viên Bạch truật. Bạch truật (1 lạng), Thược dược (nửa lạng). Vào tháng đông không sử dụng Thược dược. | đạt=True\n"}
+,{"stream_name":"stdout","time":200.513173783,"data":"Kiểm tra mẫu sách: dankhe_nhuantrang\n"}
+,{"stream_name":"stdout","time":200.513177457,"data":"Sinh 1 đoạn, input=249 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":205.51149123,"data":"Sinh xong sau 9.1s; tokens=[115]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":205.51151978,"data":"Sinh 1 đoạn, input=240 token, max_new=768, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":215.513502438,"data":"Sinh xong sau 9.1s; tokens=[115]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":215.513541998,"data":"Mẫu dankhe_nhuantrang: Viên bổ ruột dùng để giúp dưỡng ẩm máu, điều trị tình trạng táo bón do máu khô. Nguyên liệu gồm Ma tử nhân, Đương quy, Đào nhân, Sinh địa, Chỉ xác (mỗi loại 1 lạng (đơn vị cổ)). Nghiền các nguyên liệu thành bột rồi làm viên với mật. | đạt=False\n"}
+,{"stream_name":"stdout","time":215.513550101,"data":"Mẫu sách: 6/6 sinh được tiếng Việt; 5/6 qua từ khóa/số; chế độ=continue.\n"}
+,{"stream_name":"stdout","time":215.513555328,"data":"Đang dịch batch 1-4/74...\n"}
+,{"stream_name":"stdout","time":215.513560411,"data":"Sinh 4 đoạn, input=449 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":305.524255135,"data":"Sinh xong sau 90.0s; tokens=[537, 845, 346, 421]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":305.524308847,"data":"Đã lưu Đan_Khê_tâm_pháp__p2 tr.2; đạt=True, cờ=[]: Giới thiệu về cuốn sách này:\n"}
+,{"stream_name":"stdout","time":305.524313925,"data":"Đan Khê tâm pháp được biên soạn vào cuối thời Nguyên và đầu thời Minh, do Chu Chấn Hanh và Đới Tư Cung cùng nhau viết, hoàn thành vào năm 1347. Bộ sách này tập hợp các tác phẩm chính của Chu Đan Khê cùng một số tác phẩm của đệ tử thân cận của ông là Đới Tư Cung. Chu Chấn\n"}
+,{"stream_name":"stdout","time":305.524319415,"data":"Đã lưu Đan_Khê_tâm_pháp__p2 tr.2; đạt=True, cờ=[]: Cuốn sách này bắt đầu với 12 chương thảo luận về việc phòng ngừa bệnh tật trước khi nó xảy ra, cũng như cách kiểm soát những triệu chứng bệnh đã xuất hiện. Các phương pháp được đề cập đều dựa trên việc phân tích kỹ lưỡng nguyên nhân và cơ chế bệnh, đảm bảo rằng việc sử dụng các phương pháp điều trị \n"}
+,{"stream_name":"stdout","time":305.524325091,"data":"Đã lưu Đan_Khê_tâm_pháp__p2 tr.2; đạt=True, cờ=[]: Nói chung, bộ sách này tập hợp những tinh hoa trong tư tưởng học thuật của ông Dan Xi, từ đó làm phong phú thêm lý thuyết y học truyền thống Trung Quốc và có ảnh hưởng lớn cả trong nước lẫn quốc tế. Các phiên bản chính hiện còn tồn tại bao gồm: bản in vào thời kỳ Hoàng đế Hongzhi của triều đại Minh;\n"}
+,{"stream_name":"stdout","time":305.524330295,"data":"Đã lưu Đan_Khê_tâm_pháp__p7 tr.7; đạt=True, cờ=[]: Nhưng dù thế nào đi nữa, trước khi có một tiêu chuẩn chung được đặt ra, tất cả những biện pháp này chỉ giải quyết được các vấn đề bề ngoài mà chưa thể loại bỏ nguyên nhân gốc rễ; chúng chỉ khiến cho tình trạng lộn xộn về các ký tự càng trở nên nghiêm trọng hơn. Bất kỳ ai, hoặc những người phát triển\n"}
+,{"stream_name":"stdout","time":305.524335789,"data":"4/74 đoạn; còn ~26.3 phút; VRAM peak GiB=[8.05, 7.33]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":305.52434069,"data":"Đang dịch batch 5-8/74...\n"}
+,{"stream_name":"stdout","time":305.524343801,"data":"Sinh 4 đoạn, input=274 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":345.52787637,"data":"Sinh xong sau 37.2s; tokens=[371, 386, 334, 321]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":345.527916907,"data":"Đã lưu Đan_Khê_tâm_pháp__p7 tr.7; đạt=True, cờ=[]: Do những ký tự bị thiếu thường thuộc loại có kích thước không cố định và có định dạng phức tạp, để quản lý chúng một cách thống nhất, chúng tôi sẽ sử dụng các tệp hình ảnh để thực hiện việc chuyển đổi, đồng thời lưu trữ chúng theo mã nguồn gốc của văn bản. Trong tương lai, các chương trình sẽ có thể\n"}
+,{"stream_name":"stdout","time":345.527941346,"data":"Đã lưu Đan_Khê_tâm_pháp__p7 tr.7; đạt=True, cờ=[]: Bước 3: Hệ thống sử dụng cơ chế tương ứng giữa bảng mã phức tạp và đơn giản của Java Zhcode để thực hiện việc chuyển đổi mã. Tuy nhiên, trong bảng mã Đại Ngũ chỉ có các ký tự từ 0xA140 đến 0xF9FE có thể được tương ứng một cách đầy đủ; các ký tự được tạo ra bởi người dùng thì không thể được hệ thống \n"}
+,{"stream_name":"stdout","time":345.527949253,"data":"Đã lưu Đan_Khê_tâm_pháp__p7 tr.7; đạt=True, cờ=[]: Chúng tôi thực sự mong muốn xây dựng một nền tảng đọc sách miễn phí dành cho công chúng, để mọi người có thể bất cứ lúc nào, ở bất cứ đâu cũng có thể tiếp cận với các tác phẩm y học cổ truyền Trung Quốc thông qua nhiều phương thức khác nhau như đọc trực tuyến tại các điểm cố định, tìm kiếm thông tin\n"}
+,{"stream_name":"stdout","time":345.527955636,"data":"Đã lưu Đan_Khê_tâm_pháp__p18 tr.18; đạt=True, cờ=[]: Trong số đó, có người ngồi ở nơi cao ráo, học hỏi dưới sự chỉ dạy của Kỳ Bá, và truyền bá giáo lý cho Lôi Công. Người này nói rằng âm dương chính là đạo lý của trời đất, là nguyên tắc điều khiển mọi sự thay đổi và biến hóa của vạn vật, cũng như bí mật của sự sinh sôi và tử vong. Chắc chắn có những t\n"}
+,{"stream_name":"stdout","time":345.527964212,"data":"8/74 đoạn; còn ~17.5 phút; VRAM peak GiB=[8.05, 7.33]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":345.527968367,"data":"Đang dịch batch 9-12/74...\n"}
+,{"stream_name":"stdout","time":345.527972268,"data":"Sinh 4 đoạn, input=551 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":435.534366859,"data":"Sinh xong sau 91.0s; tokens=[830, 683, 773, 256]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":435.534403193,"data":"Đã lưu Đan_Khê_tâm_pháp__p24 tr.24; đạt=True, cờ=[]: Nguyên liệu gồm lạng (đơn vị cổ) Đương quy và Phục linh mỗi thứ hai lạng; việc sử dụng những nguyên liệu này nhằm khắc phục tình trạng thấp nước trong tạng Tỳ. Vào cuối mùa thu, sau thời điểm Đại Thử, trong công thức này cần thêm một lạng Hòa bạch và một lạng Hương hoa; việc này nhằm chặn đứng sự xâ\n"}
+,{"stream_name":"stdout","time":435.534412303,"data":"Đã lưu Đan_Khê_tâm_pháp__p24 tr.24; đạt=True, cờ=[]: Bạch truật, Sa nhân, Phục linh trắng, Hương phụ, Phòng phong, Xuyên khung, Cam thảo, Nhân sâm (mỗi loại nửa lạng), Bạch chỉ (một lạng), Qiang huo, Độc huo, Bạc hà (mỗi loại hai tiền rưỡi), Hòa hương, Bạch đàn hương (mỗi loại một tiền rưỡi), Tri mẫu, Tế tinh (mỗi loại hai tiền), Lá tre ngọt (hai lạng\n"}
+,{"stream_name":"stdout","time":435.534419433,"data":"Đã lưu Đan_Khê_tâm_pháp__p24 tr.24; đạt=True, cờ=[]: Điều trị trúng phong gây ra tình trạng đổ mồ hôi tự nhiên, choáng váng, sốt nhưng không cảm thấy lạnh, và không thể nằm yên; nguyên nhân là do nhiệt và gió gây ra sự bất an trong cơ thể. Sử dụng Đương quy, Xuyên khung, Quế tử, Qiang hoạt, Đại hoàng, Phòng phong, Long đảm thảo (mỗi loại lấy lượng bằn\n"}
+,{"stream_name":"stdout","time":435.534435641,"data":"Đã lưu Đan_Khê_tâm_pháp__p24 tr.24; đạt=True, cờ=[]: Nhân sâm, Hoàng kỳ (mỗi loại 4 lạng), Địa long, Mộc ngư tử (mỗi loại 2 lạng), Dâu tây, Bạch Phụ tử, Đậu dây, Đậu đỏ, Nam tinh, Cốt phá bổ, Qiang hoạt, Hà thủ ô, Gou jǐ, Bì xích, Phòng phong, Ô dược (mỗi loại 2 lạng), Bạch truật, Cam thảo, Bạch Phục linh, Xuyên ô (mỗi loại 1 lạng), Nhân sâm, Hoàng kỳ\n"}
+,{"stream_name":"stdout","time":435.534441676,"data":"12/74 đoạn; còn ~18.8 phút; VRAM peak GiB=[8.05, 7.36]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":435.534450662,"data":"Đang dịch batch 13-16/74...\n"}
+,{"stream_name":"stdout","time":435.534457208,"data":"Sinh 4 đoạn, input=519 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":515.540718369,"data":"Sinh xong sau 78.5s; tokens=[634, 722, 730, 464]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":515.540771255,"data":"Đã lưu Đan_Khê_tâm_pháp__p35 tr.35; đạt=True, cờ=[]: Dùng Nhị trần thang gồm Bạch truật, Cam thảo và các vị khác để loại bỏ tà khí. Thang Lục hòa: Nhân sâm, Tri mẫu, Thảo quả, Bối mẫu, Ô mai, Bạch truật, Binh lang, Chai hu (mỗi vị 1 tiền (đơn vị cổ), trộn với rượu), Thường sơn (2 tiền). Các vị trên được nghiền thành bột, sau đó sắc với nước; thêm 3 lá\n"}
+,{"stream_name":"stdout","time":515.540784496,"data":"Đã lưu Đan_Khê_tâm_pháp__p35 tr.35; đạt=True, cờ=[]: Cỏ quả, Xuyên khung, lá Tía tô, Bạch chỉ, Sinh khương, Cam thảo được nướng chín, Vỏ chanh xanh (đã bỏ lớp trắng và rang), Vỏ quýt khô (đã bỏ lớp trắng). Tất cả các nguyên liệu trên được cắt nhỏ đều nhau, mỗi lần dùng uống 3 tiền (đơn vị cổ), dùng 1 chén nước, sắc với nước cho đến khi còn 7 phần nước\n"}
+,{"stream_name":"stdout","time":515.5407927,"data":"Đã lưu Đan_Khê_tâm_pháp__p35 tr.35; đạt=True, cờ=[]: Bài thuốc Chai Hú (tám lạng), Hoàng Kinh, Nhân sâm, Cam thảo (đều được sao chế, mỗi loại ba lạng), Bán hạ (ba lạng). Cắt nhỏ các nguyên liệu trên, mỗi lần dùng năm tiền (đơn vị cổ), thêm nửa chén nước và năm lát Sinh khương, một quả táo tây, sau đó sắc với nước và uống, không kể thời gian nào. Bài t\n"}
+,{"stream_name":"stdout","time":515.540800809,"data":"Đã lưu Đan_Khê_tâm_pháp__p35 tr.35; đạt=True, cờ=[]: Bệnh tiêu chảy loại “chín lần tiêu chảy, phân màu đỏ” thuộc về huyết, loại “phân màu trắng” thuộc về khí; bệnh nhân thường có triệu chứng sốt, cảm giác nặng nề ở vùng hậu môn, đau bụng, đi ngoài ra máu. Nếu sốt kèm theo các triệu chứng do nhiễm lạnh từ bên ngoài, có thể sử dụng bài thuốc Tiểu Thái H\n"}
+,{"stream_name":"stdout","time":515.540808696,"data":"16/74 đoạn; còn ~17.9 phút; VRAM peak GiB=[8.05, 7.36]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":515.540816118,"data":"Đang dịch batch 17-20/74...\n"}
+,{"stream_name":"stdout","time":515.540820881,"data":"Sinh 4 đoạn, input=592 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":620.548246947,"data":"Sinh xong sau 109.2s; tokens=[689, 618, 972, 253]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":620.548290126,"data":"Đã lưu Đan_Khê_tâm_pháp__p40 tr.40; đạt=True, cờ=[]: Cuối cùng, cho bốn tiền (đơn vị cổ) bột mì trắng vào, thêm nước và nghiền thành bột, vo thành những viên nhỏ bằng kích thước đầu ngón tay, để khô trong bóng tối. Trước khi ăn, hòa với nước để nhuyễn rồi uống; nếu phân có màu đen thì rất tốt. Viên Súc Cảm: Trộn đều hai loại thuốc là viên Súc Hợp Hươn\n"}
+,{"stream_name":"stdout","time":620.54831158,"data":"Đã lưu Đan_Khê_tâm_pháp__p40 tr.40; đạt=True, cờ=[]: Qiang huó, Độc huó, Phòng phong (mỗi loại nửa lạng), Chai hú, Bạch truật, Phục linh (nếu khát thì không dùng), Tế tả (mỗi loại ba tiền (đơn vị cổ)), Hoàng qí (hai lạng), Nhân sâm, Bán hạ, Cam thảo (đều sao chín một lạng), Hoàng liên (một tiền), Trần bì (bốn tiền), Bạch thược (năm tiền). Nghiền nhỏ, \n"}
+,{"stream_name":"stdout","time":620.548319342,"data":"Đã lưu Đan_Khê_tâm_pháp__p40 tr.40; đạt=True, cờ=[]: Đun sôi nước pha với gelatin, trộn đều với hai loại bột nghiền thành bột, sau đó uống cùng cơm. Viên bổ khí hư (xem mục dành cho phụ nữ). Thuốc trừ đàm ẩm (xem mục về các bệnh tiêu chảy). Thuốc Nhị trần thang bổ toàn diện (xem mục về các bệnh do khí hư gây ra). == Mười phương pháp trị tiêu chảy. Tiê\n"}
+,{"stream_name":"stdout","time":620.548328781,"data":"Đã lưu Đan_Khê_tâm_pháp__p40 tr.40; đạt=True, cờ=[]: Trong tháng đông và đầu mùa xuân, có thể thay thế bằng nhục đậu khấu; có thể dùng dưới dạng bột hoặc pha thành canh, đặc biệt thích hợp khi dùng để làm bánh. Nếu gặp tình trạng ăn không tiêu hóa được, có thể sử dụng lại loại này để giúp tiêu hóa. Các loại như thần mỳ và đại hoàng có thể được nghiền \n"}
+,{"stream_name":"stdout","time":620.548339994,"data":"20/74 đoạn; còn ~18.3 phút; VRAM peak GiB=[8.05, 7.42]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":620.548343207,"data":"Đang dịch batch 21-24/74...\n"}
+,{"stream_name":"stdout","time":620.548347401,"data":"Sinh 4 đoạn, input=500 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":715.55530717,"data":"Sinh xong sau 95.2s; tokens=[672, 395, 879, 546]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":715.555344208,"data":"Đã lưu Đan_Khê_tâm_pháp__p51 tr.51; đạt=True, cờ=[]: Cho một ít muối vào, sắc với nước, uống khi bụng trống. Đây là một loại thuốc bí ẩn, dùng để điều trị tình trạng thở gấp, khó nằm xuống được. Nguyên liệu gồm: vỏ quýt khô, Cát cánh, Tử thảo, Ngũ vị tử, Nhân sâm (đều chia đều). Mỗi lần uống dùng bốn tiền (đơn vị cổ), sắc với nước, uống sau bữa ăn. Đâ\n"}
+,{"stream_name":"stdout","time":715.555355704,"data":"Đã lưu Đan_Khê_tâm_pháp__p51 tr.51; đạt=True, cờ=[]: Súc tử, Trần bì, Chí Phục linh, Táo bì trắng, Ma hoàng (mỗi loại 1 lạng), Cam thảo (5 tiền (đơn vị cổ) hoặc thêm Hạnh nhân). Nghiền thành bột, mỗi lần uống 2 tiền, sắc với nước, uống sau bữa ăn. Thang Cửu Bảo. Dùng để trị ho kèm sốt, khó thở và cảm lạnh. Ma hoàng, Bạc hà, Trần bì, Quế, Tử tô, Hạnh n\n"}
+,{"stream_name":"stdout","time":715.555364411,"data":"Đã lưu Đan_Khê_tâm_pháp__p51 tr.51; đạt=True, cờ=[]: Ho có nguyên nhân do phong hàn, đàm ứ, hỏa, lao ho, phổi sưng; vào mùa xuân, do khí của mùa xuân tăng lên, nên dùng các loại thuốc mát lành như Nhị trần thang kết hợp với Bạch chỉ; vào mùa hè, do hỏa khí bốc lên mạnh mẽ, nên dùng Cây hoàng cúc và Cây Thảo quế; vào mùa thu, do thấp nhiệt gây tổn thươ\n"}
+,{"stream_name":"stdout","time":715.555372742,"data":"Đã lưu Đan_Khê_tâm_pháp__p51 tr.51; đạt=True, cờ=[]: Vị tử và Ngũ bái tử có tác dụng giảm đàm; những người ho nhiều vào lúc canh tối thường do thức ăn tích tụ trong dạ dày, khiến hỏa khí chuyển vào phổi. Do đó, cần sử dụng các vị thuốc như Thục địa, Địa cốt bì để giảm hỏa khí trong phổi; tình trạng phổi sưng và ho có thể xảy ra ở bên trái hoặc bên phả\n"}
+,{"stream_name":"stdout","time":715.555397713,"data":"24/74 đoạn; còn ~17.4 phút; VRAM peak GiB=[8.05, 7.42]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":715.555403844,"data":"Đang dịch batch 25-28/74...\n"}
+,{"stream_name":"stdout","time":715.555407917,"data":"Sinh 4 đoạn, input=591 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":815.563929853,"data":"Sinh xong sau 98.6s; tokens=[600, 648, 886, 259]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":815.563970613,"data":"Đã lưu Đan_Khê_tâm_pháp__p57 tr.57; đạt=True, cờ=[]: Sinh địa, Thục địa, Hoàng qí, Nhân sâm, Bạch truật, Chí linh, Phục linh (mỗi loại nửa lạng), Mạch môn đông, Mạch môn đông, Bạch thược, Chí mẫu, Hoàng bá (rang), Ngũ vị tử, Bạch thược, Bạch hoa xà, Địa cốt bì, Cam thảo, Trần bì (mỗi loại hai lạng), Liên tâm (nửa lạng). Dùng ba lát Sinh khương và một \n"}
+,{"stream_name":"stdout","time":815.563982107,"data":"Đã lưu Đan_Khê_tâm_pháp__p57 tr.57; đạt=True, cờ=[]: Dùng mật ong nghiền thành bột, vo thành những viên to bằng hạt bi, sau khi ăn uống xong, hãy pha nước bạc hà đặc để súc họng trước, sau đó nhai từ từ một viên, dùng nước bọt nuốt xuống. Trước khi đi ngủ, hãy uống thêm một viên nữa. Nếu đàm quá nhiều, có thể trộn 100 viên thuốc với đường mật để uống \n"}
+,{"stream_name":"stdout","time":815.563990358,"data":"Đã lưu Đan_Khê_tâm_pháp__p57 tr.57; đạt=True, cờ=[]: Chảy máu do dương thịnh âm hư; máu không thể đi xuống được, nên bị đẩy lên trên do sức mạnh của hỏa; mạch đập chắc chắn sẽ to và mềm; mạch to là dấu hiệu của sốt, mạch mềm là do máu ứ đọng hoặc mất máu; phương pháp chính là bổ âm và kiềm hỏa để máu trở lại vị trí bình thường. Dùng 5 tiền (đơn vị cổ)\n"}
+,{"stream_name":"stdout","time":815.564002191,"data":"Đã lưu Đan_Khê_tâm_pháp__p57 tr.57; đạt=True, cờ=[]: Nếu trên lưỡi bất ngờ xuất hiện vết chảy máu dạng những đường máu không ngừng, hãy sử dụng hoa hoàng đàn rang thành bột, trộn với gạo khô để làm thuốc. Nếu bị nôn ra máu đỏ, hãy pha hỗn hợp gồm một phần nước tiểu của trẻ em và nửa phần rượu; uống hỗn hợp này khi còn ấm, nhưng phải dùng rượu mới có t\n"}
+,{"stream_name":"stdout","time":815.564007824,"data":"28/74 đoạn; còn ~16.4 phút; VRAM peak GiB=[8.05, 7.42]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":815.564012847,"data":"Đang dịch batch 29-32/74...\n"}
+,{"stream_name":"stdout","time":815.564016284,"data":"Sinh 4 đoạn, input=618 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":915.57033515,"data":"Sinh xong sau 100.7s; tokens=[808, 899, 674, 111]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":915.570373406,"data":"Đã lưu Đan_Khê_tâm_pháp__p69 tr.69; đạt=True, cờ=[]: Cảm thấy buồn nôn thực sự không phải là bệnh do tâm kinh gây ra, mà đều xuất phát từ vấn đề về dạ dày. Nên sử dụng Sinh khương, bởi vì nó có tác dụng kích thích tiêu hóa và giúp loại bỏ đàm. Phụ lục: Nếu cảm thấy buồn nôn nhưng không thể nôn ra được, và trong lòng cảm thấy bất an như người sợ đi thu\n"}
+,{"stream_name":"stdout","time":915.570402226,"data":"Đã lưu Đan_Khê_tâm_pháp__p69 tr.69; đạt=True, cờ=[]: Đàm gây khí hư dẫn đến tình trạng nôn ói, cần dùng nước mật để nhổ đàm ra ngoài; đàm ở đây được tạo thành từ vỏ quýt và Bán hạ. Đối với người khí hư, nên sử dụng Nhân sâm, Bạch truật; đối với tình trạng âm hỏa quá mức, cần dùng Hoàng liên, Hoàng bá và Thạch cao. Đối với những trường hợp nôn ói kèm t\n"}
+,{"stream_name":"stdout","time":915.570410121,"data":"Đã lưu Đan_Khê_tâm_pháp__p69 tr.69; đạt=True, cờ=[]: ==Các bài thuốc phụ.  \n"}
+,{"stream_name":"stdout","time":915.570415211,"data":"**Canh vỏ cam và Can khương:** Dùng để trị chứng ho không ngừng. Nguyên liệu gồm: vỏ cam, Thông thảo, Can khương, Quế tâm, Cam thảo (mỗi loại nghiền thành bột 2 lạng), Nhân sâm (1 lạng). Sắc với nước 5 tiền (đơn vị cổ) để uống.  \n"}
+,{"stream_name":"stdout","time":915.570421965,"data":"\n"}
+,{"stream_name":"stdout","time":915.570425526,"data":"**Canh Sinh khương và Bán hạ:** Dùng để trị ch\n"}
+,{"stream_name":"stdout","time":915.570429632,"data":"Đã lưu Đan_Khê_tâm_pháp__p69 tr.69; đạt=True, cờ=[]: Vỏ cam (một lạng), măng tre (một lạng rưỡi), Cam thảo (rang chín hai lượng), Nhân sâm (nửa lượng), đào khô (ba mươi quả), Sinh khương (nửa lượng). Cho tất cả vào nồi, đổ mười chén nước, sắc còn lại ba chén, chia làm ba liều uống.\n"}
+,{"stream_name":"stdout","time":915.570435641,"data":"32/74 đoạn; còn ~15.3 phút; VRAM peak GiB=[8.05, 7.42]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":915.570439775,"data":"Đang dịch batch 33-36/74...\n"}
+,{"stream_name":"stdout","time":915.570443641,"data":"Sinh 4 đoạn, input=497 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":995.57657176,"data":"Sinh xong sau 76.8s; tokens=[721, 613, 648, 322]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":995.57660698,"data":"Đã lưu Đan_Khê_tâm_pháp__p74 tr.74; đạt=True, cờ=[]: Ba nguyên phương Bạch truật tán, mạch hồi chặt; Ba nguyên Đương quy Bạch truật tán, Kỳ sinh phương Ngũ linh gia Cát căn thang. Chứng nữ lao đậu, do sau quan hệ tình dục bị thấp nhiệt xâm nhập, nên trán đen, da vàng, bụng dưới đầy và đau nhức, tiểu tiện khó khăn; dùng một nắm lúa mì lớn, kết hợp với \n"}
+,{"stream_name":"stdout","time":995.576617545,"data":"Đã lưu Đan_Khê_tâm_pháp__p74 tr.74; đạt=True, cờ=[]: Cam thảo nghiền thành bột, trộn với nước cơm lúa mì lớn và uống 2 tiền (đơn vị cổ) mỗi ngày, ba lần; sau đó phải mặc quần áo ấm để đổ mồ hôi. Bài thuốc từ hạt dưa hấu: Hạt dưa hấu (2 tiền), hương thảo mẹ (1 tiền), gạo lứt (49 hạt), đậu đỏ nhỏ (nửa tiền); nghiền chúng thành bột, mỗi tối nhai vào bên \n"}
+,{"stream_name":"stdout","time":995.576632454,"data":"Đã lưu Đan_Khê_tâm_pháp__p74 tr.74; đạt=True, cờ=[]: Quế tâm, Bạch truật (mỗi loại một lạng), đậu chí, khô cúc, hạnh nhân, Cam thảo (mỗi loại nửa lạng), Chỉ thực (bỏ lớp vỏ và rang). Nhai nhỏ, mỗi lần uống bốn tiền (đơn vị cổ), sắc với nước thành 7 phần, uống trước bữa ăn. Thang Đương quy Bạch truật. Bạch truật, Phục linh (mỗi loại ba lạng), Đương quy\n"}
+,{"stream_name":"stdout","time":995.576638146,"data":"Đã lưu Đan_Khê_tâm_pháp__p74 tr.74; đạt=True, cờ=[]: Hàm bên phải, 5 lát gừng, sắc với nước và uống bất kỳ lúc nào. Bài thuốc Yinchen Sini Tang: trong trường hợp bị hàn lạnh, cần thêm Yinchen vào công thức. == Phần về tình trạng phù nề (trang 38): Tình trạng phù nề xảy ra do tỳ yếu không thể kiểm soát nước, khiến nước tích tụ một cách không ngăn chặn \n"}
+,{"stream_name":"stdout","time":995.576652733,"data":"36/74 đoạn; còn ~13.7 phút; VRAM peak GiB=[8.05, 7.42]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":995.576655803,"data":"Đang dịch batch 37-40/74...\n"}
+,{"stream_name":"stdout","time":995.576660042,"data":"Sinh 4 đoạn, input=488 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":1075.582287217,"data":"Sinh xong sau 81.3s; tokens=[763, 671, 566, 607]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1075.582324204,"data":"Đã lưu Đan_Khê_tâm_pháp__p85 tr.85; đạt=True, cờ=[]: Rễ cây Chu (một lạng rưỡi). Nghiền thành bột, làm thành viên, mỗi lần uống ba mươi viên. Phụ lục: Có bốn nguyên nhân gây tình trạng xuất tinh không tự chủ: Thứ nhất, do tâm trí quá tập trung, khiến tâm không kiểm soát được thận, dẫn đến xuất tinh; thứ hai, do ham muốn tình dục không được thỏa mãn, k\n"}
+,{"stream_name":"stdout","time":1075.582335513,"data":"Đã lưu Đan_Khê_tâm_pháp__p85 tr.85; đạt=True, cờ=[]: Dùng Phục linh nghiền thành bột, hòa với mật ong để làm thành viên, kích thước khoảng bằng hạt bi. Mỗi lần uống một viên, nhai kỹ trong bụng rồi nuốt xuống; nếu nước tiểu trong là tốt. Cần tránh dùng giấm gạo. Bài thuốc Tám vị thang (xem mục Bổ hư). Nước uống thanh lọc (xem mục Đục loại). Viên rễ câ\n"}
+,{"stream_name":"stdout","time":1075.582345481,"data":"Đã lưu Đan_Khê_tâm_pháp__p85 tr.85; đạt=True, cờ=[]: Sau khi bệnh nội thương đã thuyên giảm, nhưng vẫn còn cảm giác khát nước không thể giải quyết được, điều này chứng tỏ còn dư nhiệt trong kinh phổi. Có thể sử dụng một lượng nhỏ Nhân sâm, Cam thảo, Hoàng liên, kết hợp với Sinh khương và Sinh địa, trộn đều rồi uống lạnh; hoặc có thể dùng thìa cà phê m\n"}
+,{"stream_name":"stdout","time":1075.582357932,"data":"Đã lưu Đan_Khê_tâm_pháp__p85 tr.85; đạt=True, cờ=[]: Phụ lục: Nước bao trùm trời đất, các bậc tiền bối đã từng nói về điều này. Vậy thì, nước ở giữa trời đất và cơ thể con người có thể nuôi dưỡng và làm mềm các tạng phủ không? Người ta nói rằng thận chính là cơ quan chủ chốt điều hòa nước trong cơ thể; bàng quang là nơi lưu trữ dịch tiết, có nhiệm vụ \n"}
+,{"stream_name":"stdout","time":1075.582363929,"data":"40/74 đoạn; còn ~12.2 phút; VRAM peak GiB=[8.05, 7.42]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1075.582369243,"data":"Đang dịch batch 41-44/74...\n"}
+,{"stream_name":"stdout","time":1075.582372839,"data":"Sinh 4 đoạn, input=495 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":1160.58919007,"data":"Sinh xong sau 87.5s; tokens=[722, 502, 814, 440]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1160.589261388,"data":"Đã lưu Đan_Khê_tâm_pháp__p91 tr.91; đạt=True, cờ=[]: Nhân sâm, Thảo dược rắn (mỗi loại đều được xào nhẹ 1 lạng), hai đầu nhọn (2,5 tiền (đơn vị cổ)). Các nguyên liệu trên được nghiền thành bột, sau đó làm thành viên, mỗi lần uống 30 viên, uống với nước muối loãng. Viên Bảo Dương. Vỏ rùa (nướng chín), Tri mẫu (xào với rượu), Hoàng bá (xào với rượu, mỗi\n"}
+,{"stream_name":"stdout","time":1160.589298876,"data":"Đã lưu Đan_Khê_tâm_pháp__p91 tr.91; đạt=True, cờ=[]: Hoàng bá (rang đến màu nâu vàng), Chí mẫu (ngâm rượu rồi rang, mỗi loại 4 lạng), Thục địa (hấp với rượu), Mai rùa (nướng cho giòn, mỗi loại 6 lạng). Tất cả các nguyên liệu trên được nghiền thành bột, sau đó trộn với tủy sống heo và làm viên với mật; uống 70 viên, dùng khi bụng trống, kèm theo nước s\n"}
+,{"stream_name":"stdout","time":1160.589308574,"data":"Đã lưu Đan_Khê_tâm_pháp__p91 tr.91; đạt=True, cờ=[]: Trong sách của Đan Huy không có chuyên mục nào nói riêng về việc bổ tư âm; các loại thuốc bổ tư âm đều được đề cập trong các chứng bệnh khác nhau. Gia đình Dương đã tập hợp chúng lại ở đây, đồng thời cũng thêm vào những bài thuốc kích thích dương khí do tính nóng khô gây ra. Người ta không hiểu rằng\n"}
+,{"stream_name":"stdout","time":1160.589317776,"data":"Đã lưu Đan_Khê_tâm_pháp__p91 tr.91; đạt=True, cờ=[]: Nhân sâm, quả Schisandra chinensis (mỗi loại 4 lạng), Cây Alisma orientale, vỏ Mẫu đơn, Phục linh trắng (mỗi loại 3 lạng), Thục địa. Nghiền thành bột, làm viên với mật, kích thước bằng hạt cây Bồ đề; uống 50–60 viên, uống khi bụng trống với nước ấm. Đây là bài thuốc “Tam Tài Phong Tủy Đan”: có tác d\n"}
+,{"stream_name":"stdout","time":1160.58932668,"data":"44/74 đoạn; còn ~10.8 phút; VRAM peak GiB=[8.05, 7.42]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1160.589332349,"data":"Đang dịch batch 45-48/74...\n"}
+,{"stream_name":"stdout","time":1160.589338699,"data":"Sinh 4 đoạn, input=531 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":1235.594535427,"data":"Sinh xong sau 70.6s; tokens=[569, 628, 661, 251]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1235.594570157,"data":"Đã lưu Đan_Khê_tâm_pháp__p102 tr.102; đạt=True, cờ=[]: Dùng đàm, Bạch truật, Phòng đãi, Xuyên khung làm chính, hoặc dùng Thang lục vật Phụ tử, hoặc Thang Đương quy Niêm đau. Đối với những trường hợp bệnh chân thối do đàm ẩm và khí uất nặng, có thể dùng Viên chu thuyền, Đan trừ ẩm; nếu người bệnh có thói quen uống rượu, có thể dùng Viên Đông Nguyên Khai \n"}
+,{"stream_name":"stdout","time":1235.594580238,"data":"Đã lưu Đan_Khê_tâm_pháp__p102 tr.102; đạt=True, cờ=[]: Khuang hoạt (nửa lạng), Nhân sâm, Khổ sâm (chế biến với rượu), Thăng ma, Cúc căn, Thảo manh (mỗi loại một tiền (đơn vị cổ)), Cam thảo nướng, Hoàng cầm (chế biến với rượu), Cây cỏ mộc (rang với rượu, mỗi loại nửa lạng), Phòng phong, Quy thân, Chí mẫu (rang với rượu), Tự thủy, Chuồn chuồn, Bạch truật \n"}
+,{"stream_name":"stdout","time":1235.594588083,"data":"Đã lưu Đan_Khê_tâm_pháp__p102 tr.102; đạt=True, cờ=[]: Ma hoàng, Can khương, Tích tinh, Bạch truật, Phục linh, Phòng tử, Quế, Qiang hoạt, Cam thảo, Phòng phong. Nghiền nhỏ, mỗi lần dùng nửa lạng, cho vào nước sắc gừng và táo để uống. Bài thuốc Ngũ tích tán: Bạch chỉ (một lạng rưỡi), Trần bì (ba lạng), Hòa bộc (đã được chế biến với gừng, hai lạng), Khoai\n"}
+,{"stream_name":"stdout","time":1235.594595202,"data":"Đã lưu Đan_Khê_tâm_pháp__p102 tr.102; đạt=True, cờ=[]: Qiang Huo, Độc Huo (mỗi loại nửa lạng), Phòng Tỵ, Đương quy (mỗi loại hai tiền (đơn vị cổ)), Đại Hoàng (ngâm rượu rồi hầm một lạng), Chỉ Thực (rang hai tiền). Nên nhai nhỏ trước khi uống, mỗi lần uống năm tiền hoặc bảy tiền, sắc với nước để dùng. Bát Vị Hoàn (xem mục các bệnh do hư tổn gây ra). Độc \n"}
+,{"stream_name":"stdout","time":1235.594617953,"data":"48/74 đoạn; còn ~9.2 phút; VRAM peak GiB=[8.05, 7.42]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1235.594621102,"data":"Đang dịch batch 49-52/74...\n"}
+,{"stream_name":"stdout","time":1235.594625062,"data":"Sinh 4 đoạn, input=518 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":1305.6005619,"data":"Sinh xong sau 72.7s; tokens=[497, 683, 670, 648]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1305.600640844,"data":"Đã lưu Đan_Khê_tâm_pháp__p107 tr.107; đạt=True, cờ=[]: Hạ (2 lạng rưỡi), Phục linh trắng, Hòa bộc (mỗi loại 1 lạng rưỡi), Phục thần, Tử tô (mỗi loại 1 lạng), Viễn chí (rang), Cam thảo (nướng ½ lạng). Mỗi lần uống dùng 4 tiền (đơn vị cổ), 5 lát Sinh khương, 1 inch Thạch căn, 1 quả Đào, sắc với nước để uống. Viên An thần từ Nhũ hương. Nhũ hương (5 tiền, s\n"}
+,{"stream_name":"stdout","time":1305.600652224,"data":"Đã lưu Đan_Khê_tâm_pháp__p107 tr.107; đạt=True, cờ=[]: Phụ lục: Đối với những người hay quên, các triệu chứng này đều do lo lắng quá mức gây tổn hại đến tâm hồn, khiến tâm trí không yên ổn và dễ quên mọi thứ. Nguyên nhân chính là do suy nghĩ quá nhiều, bệnh liên quan đến tâm và tỳ. Cũng có quan điểm cho rằng suy nghĩ quá nhiều sẽ làm tổn thương tỳ, dẫn \n"}
+,{"stream_name":"stdout","time":1305.600672019,"data":"Đã lưu Đan_Khê_tâm_pháp__p107 tr.107; đạt=True, cờ=[]: Đau nhức ở các chi và khớp là biểu hiện của chứng huyết hư; một số phương pháp điều trị gọi đây là chứng “phong tấn vào các khớp do hổ trắng gây ra”. Nguyên nhân chủ yếu là do đàm, phong nhiệt, phong thấp hoặc huyết hư. Nếu nguyên nhân do phong, có thể sử dụng Nhị trần thang; nếu do thấp, có thể dùn\n"}
+,{"stream_name":"stdout","time":1305.600680096,"data":"Đã lưu Đan_Khê_tâm_pháp__p107 tr.107; đạt=True, cờ=[]: Nam Tinh (đã được chế biến với Can khương), Thảo mãnh (ngâm trong nước gạo), Hoàng bá (rang với rượu, mỗi loại 2 lạng), Xuyên khung (1 lạng), Bạch truật, Thần mạch (rang 1 lạng), Đào nhân (nửa lạng), Uy linh tiên (trộn với rượu, 3 tiền (đơn vị cổ)), Qiang hoạt (3 tiền, dùng để điều trị các khớp xươn\n"}
+,{"stream_name":"stdout","time":1305.600687903,"data":"52/74 đoạn; còn ~7.7 phút; VRAM peak GiB=[8.05, 7.42]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1305.600693141,"data":"Đang dịch batch 53-56/74...\n"}
+,{"stream_name":"stdout","time":1305.600699302,"data":"Sinh 4 đoạn, input=565 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":1395.609151874,"data":"Sinh xong sau 89.6s; tokens=[749, 768, 819, 263]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1395.609204217,"data":"Đã lưu Đan_Khê_tâm_pháp__p118 tr.118; đạt=True, cờ=[]: Dùng thuốc này, Viên Thảo đậu khấu rất hiệu quả trong việc điều trị tình trạng khí hàn xâm nhập dạ dày gây đau nhức. == Phụ phương: Viên Thảo đậu khấu. Đây là loại viên thuốc thích hợp để điều trị chứng đau dạ dày do lạnh xâm nhập; ngay cả trong trường hợp nhiệt cũng có thể sử dụng, chỉ cần uống 1–2\n"}
+,{"stream_name":"stdout","time":1395.609217491,"data":"Đã lưu Đan_Khê_tâm_pháp__p118 tr.118; đạt=True, cờ=[]: Điều trị chứng đau do khí ở tim không thể chịu đựng được, đau do khí ở ruột non. Dùng bột bồ công anh (rang), vàng linh chất (nghiền với rượu, rửa sạch cát và bụi, chia đều thành các phần bằng nhau). Trước tiên, dùng hai tiền (đơn vị cổ) của hỗn hợp trên pha với giấm thành hỗn hợp sánh mịn, sau đó s\n"}
+,{"stream_name":"stdout","time":1395.609254321,"data":"Đã lưu Đan_Khê_tâm_pháp__p118 tr.118; đạt=True, cờ=[]: Đàm được nghiền thành bột, lấy thịt quả mơ đen và làm viên với mật, kích thước bằng hạt đỗ quyên; mỗi lần uống 50 viên, uống với nước muối khi bụng trống. Đào nhân Thăng khí thang (xem mục về chứng ho ra máu). Tiểu Vị Đan (xem mục về đàm). Ngũ Linh Tán (xem mục về chứng say nắng). == Đau sườn, trườn\n"}
+,{"stream_name":"stdout","time":1395.609262101,"data":"Đã lưu Đan_Khê_tâm_pháp__p118 tr.118; đạt=True, cờ=[]: Dưới nách có đàm ứ đọng, nên dùng Ngô thù du sao cháy Hoàng liên; bài thuốc Khống tiên đan có tác dụng giảm đau toàn thân và đau vùng nách; trong trường hợp đàm kèm theo máu đông, nên dùng viên nặn từ Đào nhân; đau vùng nách bên phải có thể sử dụng bài thuốc Thúy khí tán theo phương pháp của gia đìn\n"}
+,{"stream_name":"stdout","time":1395.609268405,"data":"56/74 đoạn; còn ~6.3 phút; VRAM peak GiB=[8.05, 7.42]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1395.609274019,"data":"Đang dịch batch 57-60/74...\n"}
+,{"stream_name":"stdout","time":1395.609277851,"data":"Sinh 4 đoạn, input=471 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":1480.612299599,"data":"Sinh xong sau 84.3s; tokens=[747, 794, 749, 420]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1480.6123374,"data":"Đã lưu Đan_Khê_tâm_pháp__p124 tr.124; đạt=True, cờ=[]: Nghiền thành bột, trộn với rượu thành viên, có kích thước bằng hạt cây tung, uống 70 viên khi bụng đói, có tác dụng chữa các chứng liên quan đến khí ở ruột non và thận. Dùng 500g cây Đen Kéo Bò, nhồi đầy bằng nước tiểu heo, buộc chặt miệng bằng dây, sau đó cho một bát rượu tốt, một bát gạo và một bá\n"}
+,{"stream_name":"stdout","time":1480.61234822,"data":"Đã lưu Đan_Khê_tâm_pháp__p124 tr.124; đạt=True, cờ=[]: Bọ cạp đen toàn thân (một lạng tiền (đơn vị cổ)), quả bàng (một lạng tiền (đơn vị cổ)), hạt cây rắn (một lạng tiền (đơn vị cổ)), lưu huỳnh (một lạng tiền (đơn vị cổ)). Bốn vị này được nghiền nhuyễn thành bột mịn, trộn với dầu mè, xoa nóng vào lòng bàn tay, hít vào ba lần, sau đó dùng tay áp bột lên \n"}
+,{"stream_name":"stdout","time":1480.612362528,"data":"Đã lưu Đan_Khê_tâm_pháp__p124 tr.124; đạt=True, cờ=[]: Tai bị ẩm ướt, sưng đau; dùng bài thuốc Lương Cách Tán kết hợp với Đại hoàng được xào với rượu, Hoàng cầm, Phòng phong ngâm trong rượu, Kinh giới, Qiang hoạt; nếu tai tiết nhiều dịch ẩm thì thêm Khô lạc để xịt vào tai; tình trạng tai có tiếng ù ù bên trong cũng là do âm hư gây ra. Đối với những trườ\n"}
+,{"stream_name":"stdout","time":1480.612368276,"data":"Đã lưu Đan_Khê_tâm_pháp__p124 tr.124; đạt=True, cờ=[]: Tai là nơi các mạch máu quan trọng liên kết với nhau. Khi các mạch này yếu ớt, tà khí gió sẽ xâm nhập vào, khiến dòng khí trong cơ thể bị tắc nghẽn và không thể lưu thông được, đây chính là nguyên nhân gây ra tình trạng điếc do gió. Người bị bệnh này thường sẽ có triệu chứng đau đầu. Việc lao động q\n"}
+,{"stream_name":"stdout","time":1480.61238079,"data":"60/74 đoạn; còn ~4.9 phút; VRAM peak GiB=[8.05, 7.42]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1480.612384796,"data":"Đang dịch batch 61-64/74...\n"}
+,{"stream_name":"stdout","time":1480.612387319,"data":"Sinh 4 đoạn, input=493 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":1565.619063877,"data":"Sinh xong sau 87.1s; tokens=[811, 790, 731, 252]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1565.619124874,"data":"Đã lưu Đan_Khê_tâm_pháp__p135 tr.135; đạt=True, cờ=[]: Nên sử dụng nhiều hơn bài thuốc Thông Thánh Tán ở phía trên cơ thể, còn ở phía dưới thì cần phải dùng những phương pháp khác; đối với tình trạng chân sưng và chảy máu do thấp nhiệt, cần sử dụng thuốc phù hợp. Trong các bài thuốc, có ba loại mụn nhọt khác nhau: Mụn nhọt chứa mủ cần điều trị chủ yếu t\n"}
+,{"stream_name":"stdout","time":1565.619133641,"data":"Đã lưu Đan_Khê_tâm_pháp__p135 tr.135; đạt=True, cờ=[]: Cỏ mần, bạch phàn (khô), thạch cao mềm, đại hoàng, camphor (mỗi loại nửa lạng đưa vào sau), quán trung, tỳ thảo tử (mỗi loại một lạng), lưu huỳnh, hùng hoàng (mỗi loại hai tiền rưỡi). Những nguyên liệu trên được nghiền thành bột, trộn với dầu thơm, sau đó phải rửa vết thương sạch, loại bỏ vảy trước \n"}
+,{"stream_name":"stdout","time":1565.619138919,"data":"Đã lưu Đan_Khê_tâm_pháp__p135 tr.135; đạt=True, cờ=[]: Bài thuốc Gia đình Quách: Thang sinh ma niu bàng tử. Dùng để trị các loại độc tố thời hiện đại, các loại phát ban, mạch máu nổi, những trường hợp đỏ ở bề mặt cơ thể, hoặc khi các vết thương xuất hiện ở đầu, mặt, vùng ngực và xương sườn. Nguyên liệu gồm: sinh ma, niu bàng tử, Cam thảo, Cát cánh, Kê c\n"}
+,{"stream_name":"stdout","time":1565.61914438,"data":"Đã lưu Đan_Khê_tâm_pháp__p135 tr.135; đạt=True, cờ=[]: Những vết thương xuất hiện trên bụng là do nhiệt lượng bên trong lan ra bên ngoài; trong trường hợp này, nên sử dụng bột Thông Thánh Sàn (xem mục về các loại bệnh nổi ban). Đối với chứng bỏng lạnh, hãy dùng dầu tung đã được đun chín trộn với bột Mật Đà Sư rồi bôi lên vùng bị thương. Nếu vết loét ở c\n"}
+,{"stream_name":"stdout","time":1565.619149402,"data":"64/74 đoạn; còn ~3.5 phút; VRAM peak GiB=[8.05, 7.42]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1565.619153991,"data":"Đang dịch batch 65-68/74...\n"}
+,{"stream_name":"stdout","time":1565.619157062,"data":"Sinh 4 đoạn, input=435 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":1655.62643608,"data":"Sinh xong sau 88.3s; tokens=[583, 832, 617, 595]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1655.626475638,"data":"Đã lưu Đan_Khê_tâm_pháp__p140 tr.140; đạt=True, cờ=[]: Đã tan biến hết. Ngọn nến ngọc cũng tàn đi. Đây là bài thuốc chữa các khối u ở cổ, giúp hòa hợp máu và thông qua kinh mạch; uống vào sẽ tự động tan biến. Nên uống mỗi ngày một liều, sau bảy tám ngày sẽ thấy hiệu quả (xem thêm phần dành cho phụ nữ). Đông Viên Thăng Dương Điều Kinh Thang: Được dùng để\n"}
+,{"stream_name":"stdout","time":1655.626485396,"data":"Đã lưu Đan_Khê_tâm_pháp__p140 tr.140; đạt=True, cờ=[]: Lấy một nửa số nguyên liệu kia nghiền thành bột, trộn với mật ong để làm thành viên, kích thước bằng hạt đậu xanh; mỗi lần uống dùng khoảng hơn một trăm viên. Nửa số còn lại được nghiền nhỏ hơn, mỗi lần uống dùng năm tiền (đơn vị cổ). Nếu người bệnh có thể ăn được, và phân cứng, có thể tăng lượng lê\n"}
+,{"stream_name":"stdout","time":1655.626505238,"data":"Đã lưu Đan_Khê_tâm_pháp__p140 tr.140; đạt=True, cờ=[]: Dầu tung (hai tiền (đơn vị cổ)), nước (hai tiền (đơn vị cổ)). Lấy hai nguyên liệu trên, dùng cành đào và liễu khuấy liên tục cho đến khi chúng hòa quyện thành hỗn hợp dạng cao, sau đó thêm một ít nước để hòa tan. Dùng hỗn hợp này phết lên vùng da bị bệnh, sau đó rắc thêm lông mịn ở phần bụng mèo lên\n"}
+,{"stream_name":"stdout","time":1655.626512827,"data":"Đã lưu Đan_Khê_tâm_pháp__p140 tr.140; đạt=True, cờ=[]: Phương pháp thứ nhất: Dùng dầu thơm sắc với nước để đun sôi tóc khoảng ba đến năm lần, sau đó lấy tóc ra, cho vào sáp vàng, keo trắng có mùi thơm, tiếp tục thêm xương rồng, máu khô, đá đỏ, trộn đều, cho hỗn hợp này vào bát nước, đợi nguội, sau đó đựng vào đồ gốm từ tính. Mỗi khi có vết thương, lấy h\n"}
+,{"stream_name":"stdout","time":1655.626520538,"data":"68/74 đoạn; còn ~2.1 phút; VRAM peak GiB=[8.05, 7.42]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1655.626526748,"data":"Đang dịch batch 69-72/74...\n"}
+,{"stream_name":"stdout","time":1655.62653232,"data":"Sinh 4 đoạn, input=482 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":1735.635884606,"data":"Sinh xong sau 80.0s; tokens=[749, 550, 745, 554]; cờ=[[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1735.635942155,"data":"Đã lưu Đan_Khê_tâm_pháp__p151 tr.151; đạt=True, cờ=[]: Bệnh phát ban màu tím, cơ bắp có màu tím nhạt; kết hợp với các triệu chứng như suy dinh dưỡng ở trẻ em, khát nước, tiêu chảy, da mặt nhợt nhạt, xương lộ ra ngoài, răng mở to, bụng cứng và không thể ăn uống được, tất cả đều là những trường hợp nguy kịch. Đối với những trường hợp này, việc sử dụng phư\n"}
+,{"stream_name":"stdout","time":1735.635959015,"data":"Đã lưu Đan_Khê_tâm_pháp__p151 tr.151; đạt=True, cờ=[]: Hạt cà rốt (nghiền thành bột 1 lạng), vỏ quýt, vỏ chanh, trái bàng, hạt đen chưa chín hẳn (nửa chín nửa sống), tảo ngư, phục linh đỏ, củ atractylodes (nướng mỗi loại ½ lạng), mộc hương (2 tiền (đơn vị cổ)). Tất cả các nguyên liệu trên được nghiền thành bột, trộn với bột mì làm thành những viên thuốc\n"}
+,{"stream_name":"stdout","time":1735.635969095,"data":"Đã lưu Đan_Khê_tâm_pháp__p151 tr.151; đạt=True, cờ=[]: Sao dạ dày bò (cần dùng dạ dày bò đực màu vàng, vào tháng Chạp, lấy Sao nam tinh nghiền thành bột, trộn đều rồi phơi khô; sau một năm mới sử dụng lại dạ dày bò; tốt nhất là sử dụng từ ba đến bốn lần), Bán hạ Đại Trần (0,5 lạng), Sao nam tinh nghiền thành bột (1 lạng, cắt thành từng miếng, ngâm trong\n"}
+,{"stream_name":"stdout","time":1735.635977078,"data":"Đã lưu Đan_Khê_tâm_pháp__p151 tr.151; đạt=True, cờ=[]: Hạt cà rốt (hấp chín), thân lá tía tô, kê khô, vỏ quýt (cắt đều), Cam thảo (giảm một nửa lượng), những người ăn ít có thể thêm một số nguyên liệu khác để sắc uống. Trẻ em thích ăn bánh chưng và dễ bị đầy bụng đau bụng; có thể dùng bột gạo nếp trộn với bột Hoàng liên để làm thành viên uống, sẽ có hiệ\n"}
+,{"stream_name":"stdout","time":1735.635997072,"data":"72/74 đoạn; còn ~0.7 phút; VRAM peak GiB=[8.05, 7.42]; cờ batch: [[], [], [], []]\n"}
+,{"stream_name":"stdout","time":1735.636002894,"data":"Đang dịch batch 73-74/74...\n"}
+,{"stream_name":"stdout","time":1735.636006987,"data":"Sinh 2 đoạn, input=530 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":1815.638703314,"data":"Sinh xong sau 81.2s; tokens=[876, 21]; cờ=[[], []]\n"}
+,{"stream_name":"stdout","time":1815.6387597,"data":"Đã lưu Đan_Khê_tâm_pháp__p163 tr.163; đạt=True, cờ=[]: Dùng hoa cúc vàng ngâm rồi rang; Nam tinh (4 lạng sống), Bán hạ (rửa bằng nước sôi 7 lần), sau đó nghiền thành bột, trộn với bột Can khương để làm thành viên. Thuốc này dùng để điều trị tình trạng ngực và bụng chặn nghẽn, gây khó tiêu hóa. Hoa hồng quế (dùng bao nhiêu cũng được, hấp chín rồi phơi kh\n"}
+,{"stream_name":"stdout","time":1815.638772662,"data":"Đã lưu Đan_Khê_tâm_pháp__p163 tr.163; đạt=True, cờ=[]: Đan Khê tâm pháp quyển năm, kết thúc.\n"}
+,{"stream_name":"stdout","time":1815.638779355,"data":"74/74 đoạn; còn ~0.0 phút; VRAM peak GiB=[8.05, 7.42]; cờ batch: [[], []]\n"}
+,{"stream_name":"stdout","time":1817.401392571,"data":"Đan_Khê_tâm_pháp__p2: 3/3 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401425351,"data":"Đan_Khê_tâm_pháp__p7: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401431642,"data":"Đan_Khê_tâm_pháp__p18: 1/1 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401438506,"data":"Đan_Khê_tâm_pháp__p24: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401443964,"data":"Đan_Khê_tâm_pháp__p35: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401449427,"data":"Đan_Khê_tâm_pháp__p40: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401454502,"data":"Đan_Khê_tâm_pháp__p51: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401459677,"data":"Đan_Khê_tâm_pháp__p57: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401464834,"data":"Đan_Khê_tâm_pháp__p69: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401469905,"data":"Đan_Khê_tâm_pháp__p74: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401474907,"data":"Đan_Khê_tâm_pháp__p85: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401479951,"data":"Đan_Khê_tâm_pháp__p91: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401485332,"data":"Đan_Khê_tâm_pháp__p102: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401490534,"data":"Đan_Khê_tâm_pháp__p107: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.40149568,"data":"Đan_Khê_tâm_pháp__p118: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401500638,"data":"Đan_Khê_tâm_pháp__p124: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401506051,"data":"Đan_Khê_tâm_pháp__p135: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401522765,"data":"Đan_Khê_tâm_pháp__p140: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401527466,"data":"Đan_Khê_tâm_pháp__p151: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401531605,"data":"Đan_Khê_tâm_pháp__p163: 2/2 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":1817.401536337,"data":"Đã xuất test_chuoi.zip; xem translation_summary.json và đối chiếu với nguồn.\n"}
+,{"stream_name":"stdout","time":1817.418187,"data":"ĐÃ DỊCH HẾT: 74/74 đoạn đạt kiểm tra định dạng tiếng Việt.\n"}
+,{"stream_name":"stdout","time":1817.418215987,"data":"{'worker_seconds': 1681.8, 'generation_seconds': {'initial': 1599.8}, 'completed_generation_calls': {'initial_batch_4': 18, 'initial_batch_2': 1}, 'oom_fallbacks': 0, 'source': 'test_chuoi_zh', 'requested_batch': 4, 'extra_passes': 0, 'attempted': 74, 'accepted': 74, 'total': 74, 'notebook_seconds': 1809.3}\n"}
+,{"stream_name":"stdout","time":1817.451652644,"data":"\n"}
+,{"stream_name":"stdout","time":1817.451680713,"data":"Nguồn: 本書簡介\n"}
+,{"stream_name":"stdout","time":1817.451686404,"data":"本書簡介：\n"}
+,{"stream_name":"stdout","time":1817.451695284,"data":"《丹溪心法》成書於元末明初，由朱震亨、戴思恭著，成書於西元1347年。這部叢書輯錄了朱丹溪的主要著作和他的私淑弟子戴思恭的一些著作。元·朱震亨著《丹溪心法》，凡書5卷。元·朱震亨著《醫學發明》，凡書1卷。元·朱震亨著《脈訣指掌》又名《脈訣指掌病式圖說》，凡書1卷。明·戴思恭錄《金匱鉤玄》，凡書3卷。明·戴思恭述《証治要訣》，凡書12卷。元·朱震亨著《活法機要》，凡書1卷。明·戴思恭輯《証治要訣類方》，凡書4卷。附錄宋濂撰《故丹溪先生朱公石表辭》。戴九靈撰《丹溪翁傳》。\n"}
+,{"stream_name":"stdout","time":1817.451702868,"data":"《丹溪心法》並非朱氏手筆，而是由其門人根據丹翁先生平素所述及臨床治驗記錄整理纂輯成編的。 \n"}
+,{"stream_name":"stdout","time":1817.451707048,"data":"Tiếng Việt: Giới thiệu về cuốn sách này:\n"}
+,{"stream_name":"stdout","time":1817.451723135,"data":"Đan Khê tâm pháp được biên soạn vào cuối thời Nguyên và đầu thời Minh, do Chu Chấn Hanh và Đới Tư Cung cùng nhau viết, hoàn thành vào năm 1347. Bộ sách này tập hợp các tác phẩm chính của Chu Đan Khê cùng một số tác phẩm của đệ tử thân cận của ông là Đới Tư Cung. Chu Chấn Hanh của triều Nguyên đã viết Đan Khê tâm pháp, gồm 5 quyển; ông cũng viết Y học phát minh, gồm 1 quyển; và Mạch giải chỉ chưởng, còn có tên khác là Mạch giải chỉ chưởng bệnh thức đồ thuyết, cũng gồm 1 quyển. Đới Tư Cung của triều Minh đã ghi chép Kim quỹ câu huyền, gồm 3 quyển; ông cũng soạn Thuyết trị yếu giải, gồm 12 quyển. Chu Chấn Hanh của triều Nguyên còn viết Hoạt pháp cơ yếu, gồm 1 quyển; Đới Tư Cung của triều Minh tổng hợp Thuyết trị yếu giải loại phương, gồm 4 quyển. Ngoài ra, còn có phụ lục gồm Lời từ biệt của Song Lian dành cho cụ Chu Đan Khê và Tiểu sử của Chu Đan Khê do Đới Cửu Linh viết.\n"}
+,{"stream_name":"stdout","time":1817.451739554,"data":"\n"}
+,{"stream_name":"stdout","time":1817.451743089,"data":"Đan Khê tâm pháp không phải là tác phẩm do chính Chu Đan Khê viết ra, mà là do các môn đệ của ông dựa trên những gì ông thường nói và các ghi chép về kinh nghiệm lâm sàng để biên soạn thành cuốn sách này.\n"}
+,{"stream_name":"stdout","time":1817.451760956,"data":"Kiểm tra tự động chỉ lọc rỗng/cụt/sai ngôn ngữ/lời dẫn, không đánh giá đúng nghĩa.\n"}
+,{"stream_name":"stderr","time":1820.32895821,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1820.328986706,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1820.490832553,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1820.490863739,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1821.342658688,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1821.439500284,"data":"[NbConvertApp] Writing 123674 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1824.182011266,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1824.990526875,"data":"[NbConvertApp] Writing 599876 bytes to __results__.html\n"}
+]

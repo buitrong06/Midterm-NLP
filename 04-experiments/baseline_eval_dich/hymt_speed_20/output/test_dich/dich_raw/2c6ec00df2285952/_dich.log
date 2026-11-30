@@ -1,0 +1,78 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+Đã import torch; đang import Transformers...
+Torch 2.11.0+cu130; CUDA 13.0; GPU: 2
+GPU 0: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB
+GPU 1: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB
+Đang nạp tokenizer...
+Đang nạp model lên GPU...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:06<00:19,  6.58s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:14<00:15,  7.59s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:25<00:09,  9.17s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:30<00:00,  7.45s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:30<00:00,  7.69s/it]
+Đã nạp model. Device map: {'model.embed_tokens': 0, 'lm_head': 0, 'model.layers.0': 0, 'model.layers.1': 0, 'model.layers.2': 0, 'model.layers.3': 0, 'model.layers.4': 0, 'model.layers.5': 0, 'model.layers.6': 0, 'model.layers.7': 0, 'model.layers.8': 0, 'model.layers.9': 0, 'model.layers.10': 0, 'model.layers.11': 0, 'model.layers.12': 0, 'model.layers.13': 0, 'model.layers.14': 0, 'model.layers.15': 1, 'model.layers.16': 1, 'model.layers.17': 1, 'model.layers.18': 1, 'model.layers.19': 1, 'model.layers.20': 1, 'model.layers.21': 1, 'model.layers.22': 1, 'model.layers.23': 1, 'model.layers.24': 1, 'model.layers.25': 1, 'model.layers.26': 1, 'model.layers.27': 1, 'model.layers.28': 1, 'model.layers.29': 1, 'model.layers.30': 1, 'model.layers.31': 1, 'model.norm': 1, 'model.rotary_emb': 1}
+Kiểm tra mẫu sách: dankhe_title
+Sinh 1 đoạn, input=117 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 5.1s; tokens=[14]; cờ=[[]]
+Mẫu dankhe_title: Đan Khê tâm pháp quyển một | đạt=True
+Kiểm tra mẫu sách: dankhe_prevention
+Sinh 1 đoạn, input=108 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 3.7s; tokens=[49]; cờ=[[]]
+Mẫu dankhe_prevention: Thay vì điều trị khi đã mắc bệnh, tốt hơn hết là chăm sóc sức khỏe ngay từ khi còn khỏe mạnh. | đạt=True
+Kiểm tra mẫu sách: dankhe_stroke
+Sinh 1 đoạn, input=151 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 5.9s; tokens=[78]; cờ=[[]]
+Mẫu dankhe_stroke: Trúng phong thường do huyết hư và có đàm gây ra; việc điều trị đàm phải được ưu tiên hàng đầu, sau đó mới bồi dưỡng huyết và thúc đẩy sự lưu thông của huyết. | đạt=True
+Kiểm tra mẫu sách: dankhe_formula_lichung
+Sinh 1 đoạn, input=204 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 5.3s; tokens=[70]; cờ=[[]]
+Mẫu dankhe_formula_lichung: Nhân sâm, Cam thảo, Can khương, Bạch truật (lấy lượng bằng nhau). Mỗi lần uống, dùng 5 tiền (đơn vị cổ), sắc với nước rồi uống ấm. | đạt=True
+Kiểm tra mẫu sách: dankhe_bachtruat
+Sinh 1 đoạn, input=162 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 3.9s; tokens=[51]; cờ=[[]]
+Mẫu dankhe_bachtruat: Viên Bạch truật. Bạch truật (1 lạng), Thược dược (nửa lạng). Vào tháng đông không sử dụng Thược dược. | đạt=True
+Kiểm tra mẫu sách: dankhe_nhuantrang
+Sinh 1 đoạn, input=249 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 8.9s; tokens=[115]; cờ=[[]]
+Sinh 1 đoạn, input=240 token, max_new=768, attention=sdpa, retry=True
+Sinh xong sau 8.8s; tokens=[115]; cờ=[[]]
+Mẫu dankhe_nhuantrang: Viên bổ ruột dùng để giúp dưỡng ẩm máu, điều trị tình trạng táo bón do máu khô. Nguyên liệu gồm Ma tử nhân, Đương quy, Đào nhân, Sinh địa, Chỉ xác (mỗi loại 1 lạng (đơn vị cổ)). Nghiền các nguyên liệu thành bột rồi làm viên với mật. | đạt=False
+Mẫu sách: 6/6 sinh được tiếng Việt; 5/6 qua từ khóa/số; chế độ=continue.
+Đang dịch batch 1-4/20...
+Sinh 4 đoạn, input=449 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 91.6s; tokens=[537, 468, 324, 879]; cờ=[[], [], [], []]
+Đã lưu Đan_Khê_tâm_pháp__p2 tr.2; đạt=True, cờ=[]: Giới thiệu về cuốn sách này:
+Đan Khê tâm pháp được biên soạn vào cuối thời Nguyên và đầu thời Minh, do Chu Chấn Hanh và Đới Tư Cung cùng nhau viết, hoàn thành vào năm 1347. Bộ sách này tập hợp các tác phẩm chính của Chu Đan Khê cùng một số tác phẩm của đệ tử thân cận của ông là Đới Tư Cung. Chu Chấn
+Đã lưu Đan_Khê_tâm_pháp__p7 tr.7; đạt=True, cờ=[]: Nhưng dù thế nào đi nữa, trước khi có một tiêu chuẩn được đặt ra, tất cả những biện pháp này chỉ giải quyết được các vấn đề bề ngoài mà chưa thể loại bỏ nguyên nhân gốc rễ; chúng chỉ khiến cho sự lộn xộn về các ký tự càng trở nên nghiêm trọng hơn mà thôi. Bất kỳ ai, hoặc những người phát triển các b
+Đã lưu Đan_Khê_tâm_pháp__p18 tr.18; đạt=True, cờ=[]: Trong số đó, có người ngồi ở nơi cao ráo, học hỏi dưới sự chỉ dạy của Kỳ Bá, và truyền bá giáo lý cho Lôi Công. Người này nói rằng âm dương chính là đạo lý của trời đất, là nguyên tắc điều khiển mọi sự thay đổi và biến hóa của vạn vật, cũng như bí mật của sự sinh sôi và tử vong. Chắc chắn có những t
+Đã lưu Đan_Khê_tâm_pháp__p24 tr.24; đạt=True, cờ=[]: Nguyên liệu gồm lạng (đơn vị cổ) Đương quy và Phục linh mỗi thứ hai lạng; việc sử dụng những nguyên liệu này nhằm khắc phục tình trạng thấp nước trong cơ thể do tỳ thổ gây ra. Vào cuối mùa thu, sau thời điểm Đại Thử, trong công thức này cần thêm một lạng Hòa bạch và một lạng Hương hoa; việc làm này 
+4/20 đoạn; còn ~6.1 phút; VRAM peak GiB=[8.05, 7.34]; cờ batch: [[], [], [], []]
+Đang dịch batch 5-8/20...
+Sinh 4 đoạn, input=596 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 81.5s; tokens=[621, 753, 689, 629]; cờ=[[], [], [], []]
+Đã lưu Đan_Khê_tâm_pháp__p35 tr.35; đạt=True, cờ=[]: Dùng Nhị trần thang gồm Bạch truật, Cam thảo và các vị khác để loại bỏ tà khí. Thang Lục hòa: Nhân sâm, Tri mẫu, Thảo quả, Bối mẫu, Ô mai, Bạch truật, Bàng lang, Chai hu (mỗi vị 1 tiền (đơn vị cổ), trộn với rượu), Thường sơn (2 tiền). Các vị trên được nghiền thành bột, sau đó sắc với nước; thêm 3 lá
+Đã lưu Đan_Khê_tâm_pháp__p40 tr.40; đạt=True, cờ=[]: Cuối cùng, cho bốn tiền (đơn vị cổ) bột mì trắng vào, thêm một ít nước, nghiền chúng thành hình những viên nhỏ bằng kích thước đầu ngón tay, để khô trong bóng tối. Trước khi ăn, hãy ngâm những viên này trong nước rồi nghiền nhuyễn và uống. Nếu phân có màu đen thì hiệu quả sẽ tốt nhất. Đây là thuốc S
+Đã lưu Đan_Khê_tâm_pháp__p51 tr.51; đạt=True, cờ=[]: Cho một ít muối vào, sắc với nước, uống khi bụng trống. Đây là loại thuốc bí ẩn, dùng để chữa tình trạng thở gấp, khó nằm xuống được. Nguyên liệu gồm: vỏ quýt khô, Cát cánh, Tử thảo, Ngũ vị tử, Nhân sâm (các nguyên liệu này được chia đều nhau). Mỗi lần uống, lấy 4 tiền (đơn vị cổ), sắc với nước, uốn
+Đã lưu Đan_Khê_tâm_pháp__p57 tr.57; đạt=True, cờ=[]: Sinh địa, Thục địa, Hoàng qí, Nhân sâm, Bạch truật, Chí linh, Phục linh (mỗi loại nửa lạng), Mạch môn đông, Mạch môn đông, Bạch thược, Chí mẫu, Hoàng bá (rang), Ngũ vị tử, Bạch thược, Bạch hoa xà, Địa cốt bì, Cam thảo, Trần bì (mỗi loại hai lạng), Tâm sen (nửa lạng). Dùng sinh khương ba lát và một q
+8/20 đoạn; còn ~4.3 phút; VRAM peak GiB=[8.05, 7.35]; cờ batch: [[], [], [], []]
+Đang dịch batch 9-12/20...
+Sinh 4 đoạn, input=528 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 89.9s; tokens=[840, 708, 806, 654]; cờ=[[], [], [], []]
+Đã lưu Đan_Khê_tâm_pháp__p69 tr.69; đạt=True, cờ=[]: Cảm thấy buồn nôn thực sự không phải là bệnh do tâm kinh gây ra, mà đều xuất phát từ vấn đề về dạ dày. Nên sử dụng Sinh khương, bởi vì nó có tác dụng kích thích tiêu hóa và giúp loại bỏ đàm. Phụ lục: Nếu cảm thấy buồn nôn nhưng không thể nôn ra được, và trong lòng cảm thấy bất an như người sợ đi thu
+Đã lưu Đan_Khê_tâm_pháp__p74 tr.74; đạt=True, cờ=[]: Ba nguyên phương Bạch truật tán, mạch hẹp và khô; Ba nguyên Đương quy Bạch truật tán, phương Cứu sinh Ngũ linh gia Cát căn thang. Bệnh vàng da ở phụ nữ do quan hệ tình dục sau đó bị thấp nhiệt xâm nhập, gây ra hiện tượng trán đen, da vàng, bụng dưới đầy và đau nhức, tiểu tiện khó khăn; có thể dùng m
+Đã lưu Đan_Khê_tâm_pháp__p85 tr.85; đạt=True, cờ=[]: Rễ cây Chu và vỏ trắng của nó (một lạng rưỡi). Nghiền thành bột, làm thành viên, mỗi lần uống ba mươi viên. Phụ lục: Có bốn nguyên nhân gây ra tình trạng xuất tinh không tự chủ: Thứ nhất, do tâm trí quá vận động mạnh mẽ, khiến tâm không thể kiểm soát thận, dẫn đến tình trạng xuất tinh; thứ hai, do h
+Đã lưu Đan_Khê_tâm_pháp__p91 tr.91; đạt=True, cờ=[]: Nhân sâm, Thảo dược rắn (mỗi loại đều được xào nhẹ 1 lạng), hai đầu nhọn (2,5 tiền (đơn vị cổ)). Phần còn lại nghiền thành bột, trộn với rượu để làm thành viên; mỗi lần uống 30 viên, uống cùng nước muối loãng. Viên Thúc Dương. Vỏ rùa (nướng chín), Tri mẫu (xào với rượu), Hoàng bá (xào với rượu, mỗi 
+12/20 đoạn; còn ~2.9 phút; VRAM peak GiB=[8.05, 7.35]; cờ batch: [[], [], [], []]
+Đang dịch batch 13-16/20...
+Sinh 4 đoạn, input=545 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 81.3s; tokens=[725, 500, 674, 761]; cờ=[[], [], [], []]
+Đã lưu Đan_Khê_tâm_pháp__p102 tr.102; đạt=True, cờ=[]: Dùng đàm, Bạch truật, Phòng đã, Xuyên khung làm chính, hoặc dùng bài Thang Lục vật Phụ tử, hoặc Thang Đương quy Niêm đau. Đối với những trường hợp bệnh chân thối do đàm và khí uất trầm trọng, có thể dùng Viên Châu xa, Đan Trừ thấm; nếu người bệnh có thói quen uống rượu, có thể dùng Viên Đông Nguyên 
+Đã lưu Đan_Khê_tâm_pháp__p107 tr.107; đạt=True, cờ=[]: Hạ (2 lạng rưỡi), Phục linh trắng, Hòa bộc (mỗi loại 1 lạng rưỡi), Phục thần, Tử tô (mỗi loại 1 lạng), Viễn chí (rang), Cam thảo (nướng ½ lạng). Mỗi lần uống dùng 4 tiền (đơn vị cổ), 5 lát Sinh khương, 1 inch Thạch thiên bào, 1 quả Đào, sắc với nước để uống. Viên An thần nhựa thạch cao. Nhựa thạch c
+Đã lưu Đan_Khê_tâm_pháp__p118 tr.118; đạt=True, cờ=[]: Dùng để giải tỏa, Viên Thảo đậu khấu rất hiệu quả trong việc điều trị tình trạng khí hàn làm suy yếu tâm hồn và gây đau tim. == Phụ phương: Viên Thảo đậu khấu. Dành cho những người bị đau dạ dày do lạnh xâm nhập; người bị nhiệt cũng có thể sử dụng, uống 1–2 viên là đủ. Nguyên liệu: Thảo đậu khấu (1 
+Đã lưu Đan_Khê_tâm_pháp__p124 tr.124; đạt=True, cờ=[]: Nghiền thành bột, trộn với rượu thành viên, có kích thước bằng hạt cây đa, uống 70 viên khi bụng trống, kèm theo nước muối. Đây là bài thuốc dùng để điều trị tình trạng khí ở ruột non và thận bị lệch vị trí. Dùng 500g cây Đen Kéo Bò, nhồi đầy bằng nước tiểu heo, buộc chặt miệng bằng dây, sau đó cho 
+16/20 đoạn; còn ~1.4 phút; VRAM peak GiB=[8.05, 7.35]; cờ batch: [[], [], [], []]
+Đang dịch batch 17-20/20...
+Sinh 4 đoạn, input=530 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 90.0s; tokens=[840, 565, 709, 813]; cờ=[[], [], [], []]
+Đã lưu Đan_Khê_tâm_pháp__p135 tr.135; đạt=True, cờ=[]: Nên sử dụng nhiều hơn bài thuốc Thông Thánh Tán ở phía trên cơ thể, còn ở phía dưới thì cần phải dùng những phương pháp khác; đối với tình trạng chân sưng và chảy máu do thấp nhiệt, cần sử dụng phù hợp các loại thuốc tương ứng. Trong các công thức điều trị, có ba loại bệnh ngoài da khác nhau. Đối vớ
+Đã lưu Đan_Khê_tâm_pháp__p140 tr.140; đạt=True, cờ=[]: Tan biến hết. Ngọn nến ngọc tan thành mây. Điều trị các khối u ở cổ, giúp hòa hợp máu và thông qua kinh mạch; uống thuốc này sẽ tự tan biến. Uống mỗi ngày một liều, sau bảy tám ngày sẽ thấy hiệu quả (công thức này được ghi trong phần về bệnh của phụ nữ). Đông Viên Thăng Dương Điều Kinh Thang: Điều t
+Đã lưu Đan_Khê_tâm_pháp__p151 tr.151; đạt=True, cờ=[]: Bệnh ban tím, cơ bắp có màu tím nhạt; kết hợp với các triệu chứng như suy dinh dưỡng ở trẻ em, khát nước, tiêu chảy, da mặt nhợt nhạt, xương lộ ra ngoài, răng mở to, bụng cứng và không thể ăn uống được, tất cả đều là những trường hợp nguy kịch. Đối với những trường hợp này, việc sử dụng phương pháp 
+Đã lưu Đan_Khê_tâm_pháp__p163 tr.163; đạt=True, cờ=[]: Dùng hoa cúc vàng ngâm rồi rang; Nam tinh (4 lạng sống), Bán hạ (rửa bằng nước sôi 7 lần), sau đó nghiền thành bột, trộn với bột Can khương để làm viên. Viên Khoáng trung dùng để điều trị tình trạng ngực và bụng chặn nghẽn, gây khó tiêu hóa. Hoa hồng quế (dùng bao nhiêu cũng được, hấp chín rồi phơi 
+20/20 đoạn; còn ~0.0 phút; VRAM peak GiB=[8.05, 7.35]; cờ batch: [[], [], [], []]

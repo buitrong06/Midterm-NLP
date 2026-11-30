@@ -1,0 +1,318 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+Đã import torch; đang import Transformers...
+Torch 2.11.0+cu130; CUDA 13.0; GPU: 2
+GPU 0: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB
+GPU 1: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB
+Đang nạp tokenizer...
+Đang nạp model lên GPU...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:05<00:17,  5.99s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:14<00:15,  7.68s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:25<00:09,  9.01s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:29<00:00,  6.97s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:29<00:00,  7.32s/it]
+Đã nạp model. Device map: {'model.embed_tokens': 0, 'lm_head': 0, 'model.layers.0': 0, 'model.layers.1': 0, 'model.layers.2': 0, 'model.layers.3': 0, 'model.layers.4': 0, 'model.layers.5': 0, 'model.layers.6': 0, 'model.layers.7': 0, 'model.layers.8': 0, 'model.layers.9': 0, 'model.layers.10': 0, 'model.layers.11': 0, 'model.layers.12': 0, 'model.layers.13': 0, 'model.layers.14': 0, 'model.layers.15': 1, 'model.layers.16': 1, 'model.layers.17': 1, 'model.layers.18': 1, 'model.layers.19': 1, 'model.layers.20': 1, 'model.layers.21': 1, 'model.layers.22': 1, 'model.layers.23': 1, 'model.layers.24': 1, 'model.layers.25': 1, 'model.layers.26': 1, 'model.layers.27': 1, 'model.layers.28': 1, 'model.layers.29': 1, 'model.layers.30': 1, 'model.layers.31': 1, 'model.norm': 1, 'model.rotary_emb': 1}
+Kiểm tra mẫu sách: dankhe_title
+Sinh 1 đoạn, input=117 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 3.7s; tokens=[14]; cờ=[[]]
+Mẫu dankhe_title: Đan Khê tâm pháp quyển một | đạt=True
+Kiểm tra mẫu sách: dankhe_prevention
+Sinh 1 đoạn, input=108 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 3.6s; tokens=[49]; cờ=[[]]
+Mẫu dankhe_prevention: Thay vì điều trị khi đã mắc bệnh, tốt hơn hết là chăm sóc sức khỏe ngay từ khi còn khỏe mạnh. | đạt=True
+Kiểm tra mẫu sách: dankhe_stroke
+Sinh 1 đoạn, input=151 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 5.9s; tokens=[78]; cờ=[[]]
+Mẫu dankhe_stroke: Trúng phong thường do huyết hư và có đàm gây ra; việc điều trị đàm phải được ưu tiên hàng đầu, sau đó mới bồi dưỡng huyết và thúc đẩy sự lưu thông của huyết. | đạt=True
+Kiểm tra mẫu sách: dankhe_formula_lichung
+Sinh 1 đoạn, input=204 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 5.4s; tokens=[70]; cờ=[[]]
+Mẫu dankhe_formula_lichung: Nhân sâm, Cam thảo, Can khương, Bạch truật (lấy lượng bằng nhau). Mỗi lần uống, dùng 5 tiền (đơn vị cổ), sắc với nước rồi uống ấm. | đạt=True
+Kiểm tra mẫu sách: dankhe_bachtruat
+Sinh 1 đoạn, input=162 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 3.9s; tokens=[51]; cờ=[[]]
+Mẫu dankhe_bachtruat: Viên Bạch truật. Bạch truật (1 lạng), Thược dược (nửa lạng). Vào tháng đông không sử dụng Thược dược. | đạt=True
+Kiểm tra mẫu sách: dankhe_nhuantrang
+Sinh 1 đoạn, input=249 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 8.9s; tokens=[115]; cờ=[[]]
+Sinh 1 đoạn, input=240 token, max_new=768, attention=sdpa, retry=True
+Sinh xong sau 8.9s; tokens=[115]; cờ=[[]]
+Mẫu dankhe_nhuantrang: Viên bổ ruột dùng để giúp dưỡng ẩm máu, điều trị tình trạng táo bón do máu khô. Nguyên liệu gồm Ma tử nhân, Đương quy, Đào nhân, Sinh địa, Chỉ xác (mỗi loại 1 lạng (đơn vị cổ)). Nghiền các nguyên liệu thành bột rồi làm viên với mật. | đạt=False
+Mẫu sách: 6/6 sinh được tiếng Việt; 5/6 qua từ khóa/số; chế độ=continue.
+Đang dịch batch 1-4/24...
+Sinh 4 đoạn, input=476 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 73.9s; tokens=[144, 622, 475, 716]; cờ=[['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], [], ['han_outside_uncertainty_marker']]
+Sinh 1 đoạn, input=111 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 8.7s; tokens=[118]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.8; đạt=False, cờ=['han_outside_uncertainty_marker']: Thuốc “Hư Tam Ngũ Thất㪚”  
+Dùng để điều trị các triệu chứng như cảm lạnh, chóng mặt do thân thể suy yếu  
+
+Ngũ có tác dụng chống lại tình trạng âm hàn, suy nhược, cảm lạnh và chóng mặt  
+Các triệu chứng này thường xuất hiện liên tiếp; cần sử dụng thuốc ngay khi chúng mới bắt đầu xuất hiện
+Sinh 1 đoạn, input=467 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 90.1s; tokens=[1045]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.11; đạt=False, cờ=['han_outside_uncertainty_marker']: Ba
+○𠁊 Não bộ
+Uống một lần liều lớn trên đại lục rộng lớn này để kéo dài tuổi thọ và tăng cường sức sống.
+Đau ở vai và cổ họng, máu chảy từ miệng; đây là triệu chứng cần được điều trị bằng phương pháp phù hợp để loại bỏ nguyên nhân gây bệnh.
+Nhanh chóng kiểm soát mạch máu, nó sẽ tự động được điều chỉ
+Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.16; đạt=True, cờ=[]: Hoặc có thể sử dụng công thức sau: một lượng đàm, Xuyên khung, hai cân hạt Cang ear, hai muỗng canh bột Bạch chỉ, một cân gừng, nghiền nhuyễn và trộn đều với các nguyên liệu khác. Công thức này có tác dụng rất tốt trong việc điều trị các chứng đau đầu, đau phần sau đầu, đau bên trong cơ thể… Đại hoà
+Sinh 1 đoạn, input=314 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 53.2s; tokens=[655]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.26; đạt=False, cờ=['han_outside_uncertainty_marker']: Người nào không sử dụng Xuyên khung hoặc Thược dược thì…  
+㪚  
+Hãy sử dụng phương pháp trên để điều trị.  
+Nếu đau ở vùng đầu, lông mày, hốc mắt đến mức không thể chịu đựng được, hãy uống canh Zhongyu.  
+Đây là phương pháp hiệu quả để giảm đau.  
+Xem phần dưới để biết thêm thông tin.  
+Hoặc có thể s
+4/24 đoạn; còn ~18.8 phút; VRAM peak GiB=[8.05, 7.3]; cờ batch: [['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], [], ['han_outside_uncertainty_marker']]
+Đang dịch batch 5-8/24...
+Sinh 4 đoạn, input=416 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 62.6s; tokens=[624, 490, 511, 1]; cờ=[['han_outside_uncertainty_marker'], ['uncertain_source', 'han_outside_uncertainty_marker', 'too_short'], ['han_outside_uncertainty_marker'], ['not_vietnamese']]
+Sinh 1 đoạn, input=407 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 77.1s; tokens=[915]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.46; đạt=False, cờ=['han_outside_uncertainty_marker']: Bổ tục Đinh Lục Bạch 𥼶 Tích Phàm  
+Dùng để trị các chứng ăn uống không tiêu hóa, gây đầy ở ngực và bụng, cảm giác đau nhói trong lòng và ruột.  
+Dùng gỗ đinh hương, mộc hương, ba đậu, bỏ bỏ bốn cánh; gừng tốt và thứ có mùi hôi, mỗi loại hai lạng rưỡi; ba góc một tháng, xà phòng tám lít, vỏ xanh… Trộ
+Sinh 1 đoạn, input=362 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 8.2s; tokens=[101]; cờ=[['uncertain_source', 'too_short']]
+Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.87; đạt=False, cờ=['uncertain_source', 'han_outside_uncertainty_marker', 'too_short']: Tên các bài thuốc phải sử dụng những tên gọi riêng biệt bằng tiếng Việt đã được cung cấp ở trên; không được tổng hợp hay viết lại một cách sơ lược. Đừng đoán đoán hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ những ký tự không thể đọc được mới được đánh dấu là [không rõ: chữ gốc], v
+Sinh 1 đoạn, input=328 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 37.6s; tokens=[467]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.106; đạt=False, cờ=['han_outside_uncertainty_marker']: Mộc 𠜇 cái, bỏ ruột, rửa sạch rồi rang  
+Cây Thảo mộc, bóc vỏ và rang  
+Chí Tiểu Huyền, rang và nghiền nhỏ  
+Mộc Hương, bỏ lớp vỏ bên ngoài  
+Vị thuốc Vĩ Linh Tiên và Ô đầu  
+Cây Thiên Tiên Đằng và khoai lang  
+Pha hỗn hợp bằng nửa rượu và các nguyên liệu khác  
+Vị thuốc Đại Hoàng, uống 70 viên vào b
+Sinh 1 đoạn, input=80 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 0.2s; tokens=[1]; cờ=[['not_vietnamese']]
+Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.137; đạt=False, cờ=['not_vietnamese']: □
+8/24 đoạn; còn ~13.7 phút; VRAM peak GiB=[8.05, 7.3]; cờ batch: [['han_outside_uncertainty_marker'], ['uncertain_source', 'han_outside_uncertainty_marker', 'too_short'], ['han_outside_uncertainty_marker'], ['not_vietnamese']]
+Đang dịch batch 9-12/24...
+Sinh 4 đoạn, input=525 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 97.3s; tokens=[910, 176, 680, 677]; cờ=[['han_outside_uncertainty_marker'], ['uncertain_source', 'too_short'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker']]
+Sinh 1 đoạn, input=469 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 80.5s; tokens=[942]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Gia_giảm_thập_tam_phương tr.5; đạt=False, cờ=['han_outside_uncertainty_marker']: Đại hoàng xào Xuyên khung, Bạch truật xào, Bán hạ xào, Bạch thược xào, xương đùi cừu xào cùng các loại dược liệu khác; trước tiên hãy súc miệng bằng rau xanh cho sạch. Sau đó dùng loại thuốc này bôi lên những vùng đau nhức; nếu cảm thấy đau như có côn trùng bên trong, hãy bôi thuốc vào những vị trí 
+Sinh 1 đoạn, input=368 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 7.6s; tokens=[93]; cờ=[['uncertain_source', 'too_short']]
+Đã lưu Gia_giảm_thập_tam_phương tr.12; đạt=False, cờ=['uncertain_source', 'too_short']: Tên các bài thuốc phải sử dụng những tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay sửa đổi. Đừng đoán đoán hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đ
+Sinh 1 đoạn, input=486 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 59.9s; tokens=[712]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Gia_giảm_thập_tam_phương tr.40; đạt=False, cờ=['han_outside_uncertainty_marker']: Điểm đen trên mắt do nhiệt tích tụ ở kinh tâm, nên dùng Thang㵼 Tâm
+Hoàng liên, Hoàng cầm, Đại hoàng, Liên kiều, Kinh giới, Chích shāo, Cúc hoa, Bạc hà
+Nổi các nốt đỏ trên mặt do nhiệt độc ở kinh vị, nên dùng Thang Thối Chí Hồng, Hoàng cầm, Hoàng liên
+Nên dùng Chích shāo, Zhī zǐ, Sang bạch bì, Mù thô
+Sinh 1 đoạn, input=516 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 51.4s; tokens=[612]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Gia_giảm_thập_tam_phương tr.48; đạt=False, cờ=['han_outside_uncertainty_marker']: Bạch thược, Zé Qì bất phục, thêm Táo nhân; hỏa hư, đàm thêm Huyền sâm; âm hư, hỏa động thêm Tri Bái.  
+㵼 đi, thêm Phục linh, Zé Lịch, Bạch thược, đau bụng, tứ chi lạnh cứng thêm Phụ tử; đau bụng tim thêm Bạch đậu.  
+𭁵 Ăn không tiêu hóa được thêm Sơn Chá, Mạch yên, Thần quế; mộng tinh thêm Long cốt, 
+12/24 đoạn; còn ~11.8 phút; VRAM peak GiB=[8.05, 7.38]; cờ batch: [['han_outside_uncertainty_marker'], ['uncertain_source', 'too_short'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker']]
+Đang dịch batch 13-16/24...
+Sinh 4 đoạn, input=449 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 73.2s; tokens=[209, 3, 715, 695]; cờ=[['han_outside_uncertainty_marker'], ['too_short'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker']]
+Sinh 1 đoạn, input=171 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 17.7s; tokens=[232]; cờ=[[]]
+Đã lưu Gia_giảm_thập_tam_phương tr.61; đạt=True, cờ=[]: **Thạch Cam Tán**  
+**Cách chế biến:**  
+Lấy **Băng phiến**, **Ba phần**, **Sinh vật**, **Ngũ vị**… nghiền nhuyễn thành bột mịn, sau đó trộn đều với **Hương phân** và bảo quản trong **Tám tiểu bình** kín đáo. Đây là bài thuốc có tác dụng nhanh chóng và hiệu quả trong việc điều trị các chứng như mắt 
+Sinh 1 đoạn, input=304 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 0.6s; tokens=[3]; cờ=[['too_short']]
+Đã lưu Gia_giảm_thập_tam_phương tr.81; đạt=False, cờ=['too_short']: Đàm
+Sinh 1 đoạn, input=440 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 91.0s; tokens=[1060]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Gia_giảm_thập_tam_phương tr.90; đạt=False, cờ=['han_outside_uncertainty_marker']: Nếu bị sốt rét kèm theo cảm lạnh, uống canh gừng; nếu có hiện tượng bụng phình to, cũng uống canh gừng; nếu có tình trạng tích tụ chất và sốt, thì uống canh 𦯧; nếu bị táo bón, uống canh 𦯧; nếu tiểu tiện khó khăn, thì uống canh lòng đèn; nếu ho có đàm và khó thở, thì uống canh nước gừng và nước mía; 
+Sinh 1 đoạn, input=389 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 38.2s; tokens=[469]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Gia_giảm_thập_tam_phương tr.91; đạt=False, cờ=['han_outside_uncertainty_marker']: 𠰥敎 khuyên nên sử dụng trà gừng để thúc đẩy quá trình tiêu hóa; nếu dùng thuốc dạng viên mà vẫn không thấy hiệu quả, hãy tiếp tục uống để tăng cường tác dụng. Tuy nhiên, không nên uống khi nước lạnh, và phụ nữ mang thai tuyệt đối không được sử dụng.
+
+Đây là bài thuốc gia truyền bí mật: để chế biến th
+16/24 đoạn; còn ~7.7 phút; VRAM peak GiB=[8.05, 7.38]; cờ batch: [[], ['too_short'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker']]
+Đang dịch batch 17-20/24...
+Sinh 4 đoạn, input=483 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 17.9s; tokens=[170, 172, 170, 168]; cờ=[['uncertain_source', 'too_short'], ['uncertain_source', 'too_short'], ['uncertain_source', 'too_short'], ['uncertain_source', 'too_short']]
+Sinh 1 đoạn, input=469 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 42.2s; tokens=[509]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Gia_giảm_thập_tam_phương tr.101; đạt=False, cờ=['uncertain_source', 'too_short']: Tên bài thuốc phải sử dụng tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay sửa đổi. Đừng đoán đoán hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. Chỉ cần
+Sinh 1 đoạn, input=474 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 7.9s; tokens=[93]; cờ=[['uncertain_source', 'too_short']]
+Đã lưu Gia_giảm_thập_tam_phương tr.102; đạt=False, cờ=['uncertain_source', 'too_short']: Tên các bài thuốc phải sử dụng tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay viết lại. Đừng đoán đoán hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. Ch
+Sinh 1 đoạn, input=466 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 8.4s; tokens=[100]; cờ=[['too_short']]
+Đã lưu Gia_giảm_thập_tam_phương tr.103; đạt=False, cờ=['uncertain_source', 'too_short']: Tên các bài thuốc phải sử dụng tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay viết lại. Đừng đoán đoán hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. Ch
+Sinh 1 đoạn, input=346 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 7.5s; tokens=[92]; cờ=[['uncertain_source', 'too_short']]
+Đã lưu Gia_giảm_thập_tam_phương tr.109; đạt=False, cờ=['uncertain_source', 'too_short']: Tên của phương thuốc phải sử dụng tên tiếng Việt chuyên mục đã được đưa ra ở trên, không được tổng quát hóa hay viết lại. Đừng đoán đoán hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. C
+20/24 đoạn; còn ~3.4 phút; VRAM peak GiB=[8.05, 7.38]; cờ batch: [['uncertain_source', 'too_short'], ['uncertain_source', 'too_short'], ['uncertain_source', 'too_short'], ['uncertain_source', 'too_short']]
+Đang dịch batch 21-24/24...
+Sinh 4 đoạn, input=402 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 42.0s; tokens=[426, 170, 173, 171]; cờ=[['han_outside_uncertainty_marker'], ['uncertain_source', 'too_short'], ['uncertain_source', 'too_short'], ['uncertain_source', 'too_short']]
+Sinh 1 đoạn, input=191 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 33.0s; tokens=[425]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Gia_giảm_thập_tam_phương tr.114; đạt=False, cờ=['han_outside_uncertainty_marker']: 𡮢 Nghe nói rằng người ở độ tuổi bảy mươi, từ xưa đã được tôn trọng khắp nơi trên thế giới; vì vậy, trong thơ ca, người ta thường ca ngợi những cặp vợ chồng sống hạnh phúc bên nhau và cùng nhau chăm sóc cha mẹ. Chỉ có lòng nhân ái và sự tử tế là do bản chất tự nhiên ban tặng; sự chân thành xuất phát 
+Sinh 1 đoạn, input=393 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 88.6s; tokens=[1043]; cờ=[[]]
+Đã lưu Gia_giảm_thập_tam_phương tr.122; đạt=True, cờ=[]: Đỉnh núi sát biển, nơi các vị vua cổ đại đã tụ họp, uy linh của họ được dùng để ban phước cho những kẻ hung bạo ở nơi xa xôi kia. Ta, với những cỗ xe và kỹ năng của mình, sẽ dập tắt sự hung hãn của chúng và xóa bỏ nhục nhã cho chúng. Nếu chúng có cha mẹ, ta sẽ an ủi họ; nếu chúng có con cháu, ta sẽ 
+Sinh 1 đoạn, input=321 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 7.4s; tokens=[92]; cờ=[['uncertain_source', 'too_short']]
+Đã lưu Gia_giảm_thập_tam_phương tr.125; đạt=False, cờ=['uncertain_source', 'too_short']: Tên của phương thuốc phải sử dụng tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay sửa đổi. Đừng đoán định hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể nhận diện được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấ
+Sinh 1 đoạn, input=339 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 7.3s; tokens=[90]; cờ=[['uncertain_source', 'too_short']]
+Đã lưu Gia_giảm_thập_tam_phương tr.127; đạt=False, cờ=['uncertain_source', 'too_short']: Tên của phương thuốc phải sử dụng tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay sửa đổi. Đừng đoán định hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. 
+24/24 đoạn; còn ~0.0 phút; VRAM peak GiB=[8.05, 7.38]; cờ batch: [['han_outside_uncertainty_marker'], [], ['uncertain_source', 'too_short'], ['uncertain_source', 'too_short']]
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+Đã import torch; đang import Transformers...
+Torch 2.11.0+cu130; CUDA 13.0; GPU: 2
+GPU 0: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB
+GPU 1: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB
+Đang nạp tokenizer...
+Đang nạp model lên GPU...
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:04<00:13,  4.34s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:08<00:08,  4.30s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:12<00:04,  4.26s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:13<00:00,  3.00s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:13<00:00,  3.47s/it]
+Đã nạp model. Device map: {'model.embed_tokens': 0, 'lm_head': 0, 'model.layers.0': 0, 'model.layers.1': 0, 'model.layers.2': 0, 'model.layers.3': 0, 'model.layers.4': 0, 'model.layers.5': 0, 'model.layers.6': 0, 'model.layers.7': 0, 'model.layers.8': 0, 'model.layers.9': 0, 'model.layers.10': 0, 'model.layers.11': 0, 'model.layers.12': 0, 'model.layers.13': 0, 'model.layers.14': 0, 'model.layers.15': 1, 'model.layers.16': 1, 'model.layers.17': 1, 'model.layers.18': 1, 'model.layers.19': 1, 'model.layers.20': 1, 'model.layers.21': 1, 'model.layers.22': 1, 'model.layers.23': 1, 'model.layers.24': 1, 'model.layers.25': 1, 'model.layers.26': 1, 'model.layers.27': 1, 'model.layers.28': 1, 'model.layers.29': 1, 'model.layers.30': 1, 'model.layers.31': 1, 'model.norm': 1, 'model.rotary_emb': 1}
+Kiểm tra mẫu sách: dankhe_title
+Sinh 1 đoạn, input=117 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 1.9s; tokens=[14]; cờ=[[]]
+Mẫu dankhe_title: Đan Khê tâm pháp quyển một | đạt=True
+Kiểm tra mẫu sách: dankhe_prevention
+Sinh 1 đoạn, input=108 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 3.6s; tokens=[49]; cờ=[[]]
+Mẫu dankhe_prevention: Thay vì điều trị khi đã mắc bệnh, tốt hơn hết là chăm sóc sức khỏe ngay từ khi còn khỏe mạnh. | đạt=True
+Kiểm tra mẫu sách: dankhe_stroke
+Sinh 1 đoạn, input=151 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 5.9s; tokens=[78]; cờ=[[]]
+Mẫu dankhe_stroke: Trúng phong thường do huyết hư và có đàm gây ra; việc điều trị đàm phải được ưu tiên hàng đầu, sau đó mới bồi dưỡng huyết và thúc đẩy sự lưu thông của huyết. | đạt=True
+Kiểm tra mẫu sách: dankhe_formula_lichung
+Sinh 1 đoạn, input=204 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 5.4s; tokens=[70]; cờ=[[]]
+Mẫu dankhe_formula_lichung: Nhân sâm, Cam thảo, Can khương, Bạch truật (lấy lượng bằng nhau). Mỗi lần uống, dùng 5 tiền (đơn vị cổ), sắc với nước rồi uống ấm. | đạt=True
+Kiểm tra mẫu sách: dankhe_bachtruat
+Sinh 1 đoạn, input=162 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 4.0s; tokens=[51]; cờ=[[]]
+Mẫu dankhe_bachtruat: Viên Bạch truật. Bạch truật (1 lạng), Thược dược (nửa lạng). Vào tháng đông không sử dụng Thược dược. | đạt=True
+Kiểm tra mẫu sách: dankhe_nhuantrang
+Sinh 1 đoạn, input=249 token, max_new=512, attention=sdpa, retry=False
+Sinh xong sau 9.0s; tokens=[115]; cờ=[[]]
+Sinh 1 đoạn, input=240 token, max_new=768, attention=sdpa, retry=True
+Sinh xong sau 9.0s; tokens=[115]; cờ=[[]]
+Mẫu dankhe_nhuantrang: Viên bổ ruột dùng để giúp dưỡng ẩm máu, điều trị tình trạng táo bón do máu khô. Nguyên liệu gồm Ma tử nhân, Đương quy, Đào nhân, Sinh địa, Chỉ xác (mỗi loại 1 lạng (đơn vị cổ)). Nghiền các nguyên liệu thành bột rồi làm viên với mật. | đạt=False
+Mẫu sách: 6/6 sinh được tiếng Việt; 5/6 qua từ khóa/số; chế độ=continue.
+Đang dịch batch 1-4/21...
+Sinh 4 đoạn, input=476 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 111.8s; tokens=[144, 622, 731, 1043]; cờ=[['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker']]
+Sinh 1 đoạn, input=111 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 10.2s; tokens=[137]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.8; đạt=False, cờ=['han_outside_uncertainty_marker']: Thuốc “Hư Tam Ngũ Thất㪚”  
+Dùng để điều trị các triệu chứng như cảm lạnh, chóng mặt do thân thể suy yếu  
+
+Ngũ có tác dụng chống lại tình trạng âm hàn, suy nhược, cảm lạnh và chóng mặt  
+Các triệu chứng này thường xuất hiện liên tiếp; cần sử dụng thuốc ngay khi chúng mới bắt đầu xuất hiện
+Sinh 1 đoạn, input=467 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 95.1s; tokens=[1097]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.11; đạt=False, cờ=['han_outside_uncertainty_marker']: Ba
+○𠁊 Não bộ
+Uống một lần liều lớn trên đại lục rộng lớn này để kéo dài tuổi thọ và tăng cường sức sống.
+Đau ở vai và cổ họng, máu chảy từ miệng; đây là triệu chứng cần được điều trị bằng phương pháp phù hợp để loại bỏ nguyên nhân gây bệnh.
+Nhanh chóng kiểm soát mạch máu, nó sẽ tự động được điều chỉ
+Sinh 1 đoạn, input=314 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 59.3s; tokens=[726]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.26; đạt=False, cờ=['han_outside_uncertainty_marker']: Người nào không sử dụng Xuyên khung hoặc Thược dược thì…  
+㪚  
+Hãy sử dụng phương pháp trên để điều trị.  
+Nếu đau ở vùng đầu, lông mày, hốc mắt đến mức không thể chịu đựng được, hãy uống canh Zhuanxiao.  
+Đây là phương pháp hiệu quả.  
+Xem phần dưới để biết thêm thông tin.  
+Hoặc có thể sử dụng phư
+Sinh 1 đoạn, input=407 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 67.1s; tokens=[803]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.46; đạt=False, cờ=['han_outside_uncertainty_marker']: Bổ túc Đinh Lục Bạch 𥼶 Tích Phàm  
+Dùng để chữa các chứng ăn uống không tiêu hóa, gây đầy tức ngực, bụng, đau nhói trong lòng và ruột.  
+Dùng gỗ đinh hương, gỗ quế, hạt ba đậu, bỏ bỏ bốn cánh; gừng tươi và thảo mộc có mùi hôi, mỗi loại hai lạng rưỡi; ba loại cỏ khác mỗi loại ba lạng; một tháng sử dụ
+4/21 đoạn; còn ~24.3 phút; VRAM peak GiB=[8.05, 7.4]; cờ batch: [['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker']]
+Đang dịch batch 5-8/21...
+Sinh 4 đoạn, input=478 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 100.7s; tokens=[173, 522, 1, 951]; cờ=[['uncertain_source', 'too_short'], ['han_outside_uncertainty_marker'], ['not_vietnamese'], ['han_outside_uncertainty_marker']]
+Sinh 1 đoạn, input=362 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 8.2s; tokens=[101]; cờ=[['uncertain_source', 'too_short']]
+Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.87; đạt=False, cờ=['uncertain_source', 'too_short']: Tên các bài thuốc phải sử dụng những tên tiếng Việt chuyên mục đã được đưa ra ở trên, không được tổng quát hóa hay viết lại. Đừng đoán đoán hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó
+Sinh 1 đoạn, input=328 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 38.5s; tokens=[477]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.106; đạt=False, cờ=['han_outside_uncertainty_marker']: Mộc 𠜇 cái đi, đất canh tác được giữ lại  
+Cây Thảo mộc Ô đầu bóc vỏ, rang lên  
+Chuột đỏ nhỏ được rang, chim Sichuan được nướng chín  
+Mộc hương bỏ đi phần thừa, thêm vỏ vào  
+Vị thuốc Vĩ Linh Tiên và Ô đầu  
+Cây Thiên Tiên Đằng và khoai lang  
+Phần bên phải được trộn với rượu và các nguyên liệu khá
+Sinh 1 đoạn, input=80 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 0.2s; tokens=[1]; cờ=[['not_vietnamese']]
+Đã lưu Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.137; đạt=False, cờ=['not_vietnamese']: □
+Sinh 1 đoạn, input=469 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 100.4s; tokens=[1153]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Gia_giảm_thập_tam_phương tr.5; đạt=False, cờ=['han_outside_uncertainty_marker']: Đại hoàng xào Xuyên khung, Bạch truật xào, Bán hạ xào, Bạch thược xào, xương đùi cừu xào cùng các loại dược liệu khác; trước tiên hãy súc miệng bằng rau xanh cho sạch. Sau đó dùng loại thuốc này bôi lên những vùng đau nhức; nếu cảm thấy đau như có côn trùng bên trong, hãy bôi thuốc vào đó và cơn đau
+8/21 đoạn; còn ~16.0 phút; VRAM peak GiB=[8.05, 7.4]; cờ batch: [['uncertain_source', 'too_short'], ['han_outside_uncertainty_marker'], ['not_vietnamese'], ['han_outside_uncertainty_marker']]
+Đang dịch batch 9-12/21...
+Sinh 4 đoạn, input=525 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 65.7s; tokens=[173, 625, 632, 3]; cờ=[['uncertain_source', 'too_short'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['too_short']]
+Sinh 1 đoạn, input=368 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 7.6s; tokens=[93]; cờ=[['uncertain_source', 'too_short']]
+Đã lưu Gia_giảm_thập_tam_phương tr.12; đạt=False, cờ=['uncertain_source', 'too_short']: Tên các bài thuốc phải sử dụng những tên tiếng Việt chuyên mục đã được đưa ra ở trên, không được tổng quát hóa hay sửa đổi. Đừng đoán đoán hay sửa chữa những lỗi trong việc chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. Chỉ 
+Sinh 1 đoạn, input=486 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 61.1s; tokens=[724]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Gia_giảm_thập_tam_phương tr.40; đạt=False, cờ=['han_outside_uncertainty_marker']: Điểm đen trên mắt do nhiệt tích tụ ở kinh tâm, nên dùng thang㵼 Tâm Thang.
+Hoàng liên, Hoàng cầm, Đại hoàng, Liên kiều, Kinh giới, Chích shao, Cúc hoa, Bạc hà.
+
+Nổi các nốt đỏ trên mặt do nhiệt độc ở kinh vị, nên dùng thang Thối Chí Hồng, Hoàng cầm, Hoàng liên.
+
+Nếu có các điểm đen như hạt ngọc trên 
+Sinh 1 đoạn, input=516 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 214.2s; tokens=[2200]; cờ=[['hit_max', 'han_outside_uncertainty_marker']]
+Đã lưu Gia_giảm_thập_tam_phương tr.48; đạt=False, cờ=['han_outside_uncertainty_marker']: Bạch thược, Zé Qì bất phục, thêm Táo nhân; hỏa hư, đàm thêm Huyền sâm; âm hư, hỏa động thêm Tri Bái.  
+㵼 đi, thêm Phục linh, Zé Lịch, Bạch thược, đau bụng, tứ chi lạnh cứng thêm Phụ tử; đau bụng tim thêm Bạch đậu.  
+𭁵 Ăn không tiêu thụ được thêm Sơn Chá, Mạch yên, Thần Quế; mộng xuất tinh thêm Long 
+Sinh 1 đoạn, input=304 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 0.6s; tokens=[3]; cờ=[['too_short']]
+Đã lưu Gia_giảm_thập_tam_phương tr.81; đạt=False, cờ=['too_short']: Đàm
+12/21 đoạn; còn ~11.8 phút; VRAM peak GiB=[8.05, 7.4]; cờ batch: [['uncertain_source', 'too_short'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker'], ['too_short']]
+Đang dịch batch 13-16/21...
+Sinh 4 đoạn, input=483 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 82.0s; tokens=[786, 699, 164, 170]; cờ=[['han_outside_uncertainty_marker'], ['uncertain_source', 'han_outside_uncertainty_marker'], ['uncertain_source', 'too_short'], ['uncertain_source', 'too_short']]
+Sinh 1 đoạn, input=440 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 67.9s; tokens=[807]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Gia_giảm_thập_tam_phương tr.90; đạt=False, cờ=['han_outside_uncertainty_marker']: Nếu bị sốt rét kèm theo cảm lạnh, uống canh gừng; nếu có hiện tượng bụng phình to, cũng uống canh gừng; nếu có tình trạng tích tụ chất và sốt lên, thì uống canh 𦯧; nếu bị táo bón, uống canh 𦯧; nếu tiểu tiện khó khăn, thì uống canh lòng đèn; nếu ho có đàm và khó thở, thì uống canh nước gừng và nước m
+Sinh 1 đoạn, input=389 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 36.6s; tokens=[450]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Gia_giảm_thập_tam_phương tr.91; đạt=False, cờ=['uncertain_source', 'han_outside_uncertainty_marker']: 𠰥敎 khuyên nên sử dụng trà gừng để thúc đẩy quá trình tiêu hóa; nếu dùng viên thuốc mà vẫn không thấy hiệu quả, hãy tiếp tục uống thêm. Tuy nhiên, cần tránh uống nước lạnh. Phụ nữ mang thai không được sử dụng phương pháp này.
+
+Đây là bài thuốc gia truyền bí mật: để chế tạo viên thuốc “Hóa Phàm”, cần 
+Sinh 1 đoạn, input=469 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 48.9s; tokens=[588]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Gia_giảm_thập_tam_phương tr.101; đạt=False, cờ=['uncertain_source', 'too_short']: Tên bài thuốc phải sử dụng tên tiếng Việt được cung cấp ở trên, không được tổng quát hóa hay sửa đổi. Đừng đoán đoán hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. Chỉ cần cung cấp bản 
+Sinh 1 đoạn, input=474 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 14.2s; tokens=[171]; cờ=[['possible_commentary', 'too_short']]
+Đã lưu Gia_giảm_thập_tam_phương tr.102; đạt=False, cờ=['uncertain_source', 'too_short']: Tên các bài thuốc phải sử dụng tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay viết lại. Đừng đoán đoán hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. Ch
+16/21 đoạn; còn ~6.2 phút; VRAM peak GiB=[8.05, 7.4]; cờ batch: [['han_outside_uncertainty_marker'], ['uncertain_source', 'han_outside_uncertainty_marker'], ['uncertain_source', 'too_short'], ['uncertain_source', 'too_short']]
+Đang dịch batch 17-20/21...
+Sinh 4 đoạn, input=475 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 35.5s; tokens=[170, 171, 353, 171]; cờ=[['uncertain_source', 'too_short'], ['uncertain_source', 'too_short'], ['han_outside_uncertainty_marker'], ['uncertain_source', 'too_short']]
+Sinh 1 đoạn, input=466 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 8.4s; tokens=[100]; cờ=[['too_short']]
+Đã lưu Gia_giảm_thập_tam_phương tr.103; đạt=False, cờ=['uncertain_source', 'too_short']: Tên các bài thuốc phải sử dụng tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay viết lại. Đừng đoán đoán hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. Ch
+Sinh 1 đoạn, input=346 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 7.5s; tokens=[92]; cờ=[['uncertain_source', 'too_short']]
+Đã lưu Gia_giảm_thập_tam_phương tr.109; đạt=False, cờ=['uncertain_source', 'too_short']: Tên của bài thuốc phải sử dụng tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay sửa đổi. Đừng đoán đoán hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. Chỉ
+Sinh 1 đoạn, input=191 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 31.0s; tokens=[399]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Gia_giảm_thập_tam_phương tr.114; đạt=False, cờ=['han_outside_uncertainty_marker']: 𡮢 Nghe nói rằng người ở độ tuổi bảy mươi thường được tôn trọng khắp nơi; vì vậy, trong thơ ca, người ta thường ca ngợi những cặp vợ chồng sống hạnh phúc bên nhau và cùng nhau chăm sóc cha mẹ. Chỉ có lòng nhân ái và sự tử tế là những đức tính bẩm sinh; sự chân thành xuất phát từ trái tim mới có thể g
+Sinh 1 đoạn, input=321 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 7.5s; tokens=[92]; cờ=[['uncertain_source', 'too_short']]
+Đã lưu Gia_giảm_thập_tam_phương tr.125; đạt=False, cờ=['uncertain_source', 'too_short']: Tên của bài thuốc phải sử dụng tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay sửa đổi. Đừng đoán định hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể đọc được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấu đó. Chỉ
+20/21 đoạn; còn ~1.1 phút; VRAM peak GiB=[8.05, 7.4]; cờ batch: [['uncertain_source', 'too_short'], ['uncertain_source', 'too_short'], ['han_outside_uncertainty_marker'], ['uncertain_source', 'too_short']]
+Đang dịch batch 21-21/21...
+Sinh 1 đoạn, input=348 token, max_new=1600, attention=sdpa, retry=False
+Sinh xong sau 13.9s; tokens=[173]; cờ=[['uncertain_source', 'too_short']]
+Sinh 1 đoạn, input=339 token, max_new=2200, attention=sdpa, retry=True
+Sinh xong sau 51.1s; tokens=[627]; cờ=[['han_outside_uncertainty_marker']]
+Đã lưu Gia_giảm_thập_tam_phương tr.127; đạt=False, cờ=['uncertain_source', 'too_short']: Tên của phương thuốc phải sử dụng tên tiếng Việt chuyên mục đã được cung cấp ở trên, không được tổng quát hóa hay sửa đổi. Đừng đoán đoán hay sửa chữa những lỗi trong quá trình chuyển đổi văn bản; chỉ cần đánh dấu những ký tự không thể nhận diện được là [không rõ: chữ gốc], và đừng đặt cả câu vào dấ
+21/21 đoạn; còn ~0.0 phút; VRAM peak GiB=[8.05, 7.4]; cờ batch: [['uncertain_source', 'too_short']]

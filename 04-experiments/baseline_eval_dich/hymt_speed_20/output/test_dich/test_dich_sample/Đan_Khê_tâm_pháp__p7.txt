@@ -1,0 +1,8 @@
+Nhưng dù thế nào đi nữa, trước khi có một tiêu chuẩn được đặt ra, tất cả những biện pháp này chỉ giải quyết được các vấn đề bề ngoài mà chưa thể loại bỏ nguyên nhân gốc rễ; chúng chỉ khiến cho sự lộn xộn về các ký tự càng trở nên nghiêm trọng hơn mà thôi. Bất kỳ ai, hoặc những người phát triển các bộ phông chữ, đều sẽ phải tiến hành các thao tác chuyển đổi những ký tự này sang định dạng Unicode, và đây là một công việc tốn công sức và thời gian.
+
+Đối với việc xử lý các ký tự cổ trong y học Trung Quốc, phương pháp của chúng tôi như sau:
+Chúng tôi cần phải chuyển đổi hơn 4000 ký tự cổ này sang định dạng Unicode và tạo ra các tập tin hình ảnh tương ứng cho chúng:
+1. Thay thế các phông chữ thuộc khoảng mã từ 0x8140 đến 0x8DFE và từ 0x8E40 đến 0xA0FE bằng các phông chữ Unicode.
+2. Nếu những ký tự đó không tồn tại trong bộ mã Unicode, thì sử dụng hình ảnh từ bộ sưu tập CNS hoặc tự thiết kế hình ảnh riêng.
+
+Vấn đề về những ký tự còn thiếu:

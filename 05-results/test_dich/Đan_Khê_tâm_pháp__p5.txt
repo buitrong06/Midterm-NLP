@@ -1,0 +1,11 @@
+Lời nói đầu của cuốn sách điện tử chứa các tác phẩm cổ điển về y học Trung Quốc được tạo ra tự động  
+Mục tiêu của chúng tôi là xây dựng một trung tâm lưu trữ số và nền tảng nghiên cứu các tác phẩm cổ điển về y học Trung Quốc. Các công việc cụ thể bao gồm:  
+(1) Lưu trữ số tất cả các tài liệu y học Trung Quốc trước thời kỳ nước Cộng hòa Nhân dân Trung Hoa;  
+(2) Sử dụng công nghệ thông tin AJAX mới nhất để xây dựng nền tảng tìm kiếm tức thì, không có sự chênh lệch về thời gian;  
+(3) Thiết lập 5 nền tảng nghiên cứu khác nhau, bao gồm: tìm kiếm và xem theo tác giả, theo loại hình, theo tên sách, theo thời đại, và theo từ khóa;  
+(4) Giải quyết vấn đề hiển thị trên mạng đối với 4900 ký tự cổ trong y học Trung Quốc mà khó có thể đọc được.
+
+(5). Nếu chỉ xây dựng một hệ thống tìm kiếm và tra cứu trực tuyến, thì giá trị ứng dụng của nó sẽ khá hạn chế. Do đó, chúng tôi hy vọng có thể sử dụng các phương pháp trình bày hiện đại để biên soạn từng cuốn sách cổ thành các tập tin sách điện tử đẹp mắt (định dạng PDF, Word, Flash, PDA, điện thoại di động), cho phép mọi người tải về miễn phí và in ra thành sách. Dù sao thì, việc in ra dưới dạng sách in đẹp mắt mới là cách giúp mọi người có thể thường xuyên tra cứu và đọc kỹ các nội dung trong sách. Chúng tôi cũng hy vọng rằng cách làm này sẽ góp phần nhỏ bé vào việc quảng bá và truyền bá y học Trung Quốc!
+Để giải quyết vấn đề sự khác biệt về mã ký tự giữa tiếng Trung chuẩn và tiếng Trung giản hóa, sau khi thực hiện việc chuyển đổi, chúng tôi cần phải chuyển đổi chúng sang Unicode để người dùng có thể sử dụng mà không cần hệ thống của họ hỗ trợ thêm các mã ký tự khác.
+Hình ảnh minh họa vấn đề mã hóa các ký tự khó trong y học Trung Quốc cổ  
+Hình ảnh minh họa cách lưu trữ và mã hóa văn bản

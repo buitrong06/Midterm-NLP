@@ -1,0 +1,48 @@
+[{"stream_name":"stderr","time":7.089739041,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.089794722,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.089979931,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.090010068,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.090013727,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.090016643,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.790291807,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.790329572,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.79033482,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.790338793,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":17.617566363,"data":"golden.jsonl: 1233 trang | cuốn chấm dịch: Đan_Khê_tâm_pháp (161 trang)\n"}
+,{"stream_name":"stdout","time":19.450968844,"data":"Engine tìm thấy: ['clc', 'hunyuan', 'paddle', 'vote'] | đang đo: vote\n"}
+,{"stream_name":"stdout","time":21.330423925,"data":"sách                                                          CER   số chữ\n"}
+,{"stream_name":"stdout","time":21.330462595,"data":"Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7                0.448    37011\n"}
+,{"stream_name":"stdout","time":21.330468035,"data":"Gia_giảm_thập_tam_phương                                    0.101    40296\n"}
+,{"stream_name":"stdout","time":21.330471725,"data":"Hoạt_thế_lương_phương                                       1.000    37701\n"}
+,{"stream_name":"stdout","time":21.330475995,"data":"Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược              1.000    32841\n"}
+,{"stream_name":"stdout","time":21.330480043,"data":"Thiên_kim_bảo_yếu                                           1.000    31140\n"}
+,{"stream_name":"stdout","time":21.330483618,"data":"Tân_san_phổ_tế_lương_phương                                 1.000    41524\n"}
+,{"stream_name":"stdout","time":21.330487744,"data":"Tĩnh_Vân_Trai_tập_nghiệm_phương                             1.000    48350\n"}
+,{"stream_name":"stdout","time":21.330491753,"data":"Y_học_thuyết_nghi                                           1.000    51474\n"}
+,{"stream_name":"stdout","time":21.330495203,"data":"Đan_Khê_tâm_pháp                                            0.003   116446\n"}
+,{"stream_name":"stdout","time":21.330498765,"data":"Đậu_trúng_tạp_chứng                                         1.000    35024\n"}
+,{"stream_name":"stdout","time":21.330502333,"data":"TỔNG                                                        0.634   471807\n"}
+,{"stream_name":"stdout","time":21.330506635,"data":"\n"}
+,{"stream_name":"stdout","time":21.330520341,"data":"Trang có golden mà nhóm chưa OCR (tính CER = 1): 864 ['Hoạt_thế_lương_phương__p1', 'Hoạt_thế_lương_phương__p2', 'Hoạt_thế_lương_phương__p3', 'Hoạt_thế_lương_phương__p4', 'Hoạt_thế_lương_phương__p5']\n"}
+,{"stream_name":"stdout","time":21.330538075,"data":"10 trang CER cao nhất:\n"}
+,{"stream_name":"stdout","time":21.330541932,"data":"(1.0, 'Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7__p38')\n"}
+,{"stream_name":"stdout","time":21.3305458,"data":"(1.0, 'Gia_giảm_thập_tam_phương__p114')\n"}
+,{"stream_name":"stdout","time":21.330549239,"data":"(1.0, 'Hoạt_thế_lương_phương__p1')\n"}
+,{"stream_name":"stdout","time":21.330552682,"data":"(1.0, 'Hoạt_thế_lương_phương__p2')\n"}
+,{"stream_name":"stdout","time":21.330556233,"data":"(1.0, 'Hoạt_thế_lương_phương__p3')\n"}
+,{"stream_name":"stdout","time":21.330559642,"data":"(1.0, 'Hoạt_thế_lương_phương__p4')\n"}
+,{"stream_name":"stdout","time":21.330563416,"data":"(1.0, 'Hoạt_thế_lương_phương__p5')\n"}
+,{"stream_name":"stdout","time":21.330566856,"data":"(1.0, 'Hoạt_thế_lương_phương__p6')\n"}
+,{"stream_name":"stdout","time":21.330570392,"data":"(1.0, 'Hoạt_thế_lương_phương__p7')\n"}
+,{"stream_name":"stdout","time":21.330574354,"data":"(1.0, 'Hoạt_thế_lương_phương__p8')\n"}
+,{"stream_name":"stdout","time":21.988504841,"data":"test_dich  : KHÔNG THẤY -\u003e bỏ qua\n"}
+,{"stream_name":"stdout","time":21.988557395,"data":"test_chuoi : KHÔNG THẤY -\u003e bỏ qua\n"}
+,{"stream_name":"stderr","time":25.22850725,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":25.228546294,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":25.403674827,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":25.403703494,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":26.261695965,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":26.350760995999998,"data":"[NbConvertApp] Writing 18345 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":29.453771426,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":30.106421643,"data":"[NbConvertApp] Writing 331516 bytes to __results__.html\n"}
+]

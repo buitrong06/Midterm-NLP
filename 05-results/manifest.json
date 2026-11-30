@@ -1,0 +1,144 @@
+{
+  "voting_txt_books": 10,
+  "voted_pages_by_book": {
+    "Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7": 88,
+    "Gia_giảm_thập_tam_phương": 112,
+    "Hoạt_thế_lương_phương": 101,
+    "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược": 85,
+    "Thiên_kim_bảo_yếu": 211,
+    "Tân_san_phổ_tế_lương_phương": 124,
+    "Tĩnh_Vân_Trai_tập_nghiệm_phương": 123,
+    "Y_học_thuyết_nghi": 139,
+    "Đan_Khê_tâm_pháp": 163,
+    "Đậu_trúng_tạp_chứng": 85
+  },
+  "raw_ocr_shards_by_book_engine": {
+    "Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7": {
+      "clc": 1,
+      "hunyuan": 2,
+      "paddle": 2
+    },
+    "Gia_giảm_thập_tam_phương": {
+      "clc": 1,
+      "hunyuan": 2,
+      "paddle": 2
+    },
+    "Hoạt_thế_lương_phương": {
+      "clc": 1,
+      "hunyuan": 1,
+      "paddle": 2
+    },
+    "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược": {
+      "clc": 1,
+      "hunyuan": 2,
+      "paddle": 2
+    },
+    "Thiên_kim_bảo_yếu": {
+      "clc": 1,
+      "hunyuan": 1,
+      "paddle": 2
+    },
+    "Tân_san_phổ_tế_lương_phương": {
+      "clc": 2,
+      "hunyuan": 3,
+      "paddle": 3
+    },
+    "Tĩnh_Vân_Trai_tập_nghiệm_phương": {
+      "clc": 2,
+      "hunyuan": 3,
+      "paddle": 3
+    },
+    "Y_học_thuyết_nghi": {
+      "clc": 1,
+      "hunyuan": 2,
+      "paddle": 2
+    },
+    "Đan_Khê_tâm_pháp": {
+      "clc": 1,
+      "hunyuan": 2,
+      "paddle": 2
+    },
+    "Đậu_trúng_tạp_chứng": {
+      "clc": 1,
+      "hunyuan": 1,
+      "paddle": 2
+    }
+  },
+  "whole_book_outputs": [
+    {
+      "owner": "Trọng",
+      "book": "Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7",
+      "file": "05-results/dich/Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7.txt",
+      "source_zip": "03-translation/translate_task/low_agreement_books_final/output/manual_completion/dich.zip",
+      "source_member": "Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7.txt",
+      "missing_markers": 0
+    },
+    {
+      "owner": "Trọng",
+      "book": "Gia_giảm_thập_tam_phương",
+      "file": "05-results/dich/Gia_giảm_thập_tam_phương.txt",
+      "source_zip": "03-translation/translate_task/low_agreement_books_final/output/manual_completion/dich.zip",
+      "source_member": "Gia_giảm_thập_tam_phương.txt",
+      "missing_markers": 0
+    },
+    {
+      "owner": "Nam",
+      "book": "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược",
+      "file": "05-results/dich/Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược.txt",
+      "source_zip": "07-handoffs/tong_hop_teammate/Pham_Huu_Nam_Ban_Giao.zip",
+      "source_member": "Pham_Huu_Nam_Ban_Giao/dich/Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược.txt",
+      "missing_markers": 6
+    },
+    {
+      "owner": "Nam",
+      "book": "Y_học_thuyết_nghi",
+      "file": "05-results/dich/Y_học_thuyết_nghi.txt",
+      "source_zip": "07-handoffs/tong_hop_teammate/Pham_Huu_Nam_Ban_Giao.zip",
+      "source_member": "Pham_Huu_Nam_Ban_Giao/dich/Y_học_thuyết_nghi.txt",
+      "missing_markers": 4
+    },
+    {
+      "owner": "Tôn",
+      "book": "Hoạt_thế_lương_phương",
+      "file": "05-results/dich/Hoạt_thế_lương_phương.txt",
+      "source_zip": "07-handoffs/tong_hop_teammate/TON.zip",
+      "source_member": "TON/codex_dich_bo_sung/Hoạt_thế_lương_phương.txt",
+      "missing_markers": 0
+    },
+    {
+      "owner": "Tôn",
+      "book": "Thiên_kim_bảo_yếu",
+      "file": "05-results/dich/Thiên_kim_bảo_yếu.txt",
+      "source_zip": "07-handoffs/tong_hop_teammate/TON.zip",
+      "source_member": "TON/codex_dich_bo_sung/Thiên_kim_bảo_yếu.txt",
+      "missing_markers": 0
+    },
+    {
+      "owner": "Tôn",
+      "book": "Đậu_trúng_tạp_chứng",
+      "file": "05-results/dich/Đậu_trúng_tạp_chứng.txt",
+      "source_zip": "07-handoffs/tong_hop_teammate/TON.zip",
+      "source_member": "TON/codex_dich_bo_sung/Đậu_trúng_tạp_chứng.txt",
+      "missing_markers": 0
+    },
+    {
+      "owner": "Chương",
+      "book": "Tân_san_phổ_tế_lương_phương",
+      "file": "05-results/dich/Tân_san_phổ_tế_lương_phương.txt",
+      "source_zip": "07-handoffs/tong_hop_teammate/CV07_ban_giao_Chuong.zip",
+      "source_member": "dich/Tân_san_phổ_tế_lương_phương.txt",
+      "missing_markers": 0
+    },
+    {
+      "owner": "Chương",
+      "book": "Tĩnh_Vân_Trai_tập_nghiệm_phương",
+      "file": "05-results/dich/Tĩnh_Vân_Trai_tập_nghiệm_phương.txt",
+      "source_zip": "07-handoffs/tong_hop_teammate/CV07_ban_giao_Chuong.zip",
+      "source_member": "dich/Tĩnh_Vân_Trai_tập_nghiệm_phương.txt",
+      "missing_markers": 0
+    }
+  ],
+  "test_pages_each": 161,
+  "whole_book_segments_present": 1952,
+  "whole_book_segments_total": 1962
+}

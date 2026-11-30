@@ -1,0 +1,17 @@
+{
+  "id": "trongbui06/ocr-clc-3-han-viet-books",
+  "title": "OCR CLC - 3 Han Viet books",
+  "code_file": "1_ocr_clc.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "trongbui06/raw-books-pdf"
+  ],
+  "kernel_sources": [],
+  "competition_sources": [],
+  "model_sources": []
+}

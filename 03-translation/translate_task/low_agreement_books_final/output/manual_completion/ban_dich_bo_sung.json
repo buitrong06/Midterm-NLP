@@ -1,0 +1,139 @@
+{
+  "hymt_accepted": 457,
+  "manually_added": 8,
+  "xich_bich_reference": "https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=882",
+  "segments": [
+    {
+      "id": "c6d8a90d5be2c945|Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7|7|89662c5c2f3bed2c",
+      "book": "Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7",
+      "translation_page": 8,
+      "part": 0,
+      "ocr_page": 3,
+      "pdf_page_1_based": 4,
+      "original_rejection_flags": [
+        "han_outside_uncertainty_marker"
+      ],
+      "translation_method": "manual",
+      "flags_after_manual_translation": [
+        "uncertain_source"
+      ],
+      "ocr_text": "虚三五七㪚\n治湯虛感寒眩連三\n五能攻阴昏虛感寒\n眩連三五乍攻",
+      "vi": "Tam ngũ thất tán. Dùng cho chứng dương hư, gặp lạnh mà sinh choáng váng. Đoạn sau lại nhắc đến Tam ngũ thất tán. [Không rõ lời giải thích cuối đoạn.]"
+    },
+    {
+      "id": "c6d8a90d5be2c945|Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7|13|c329063d9a1fe33b",
+      "book": "Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7",
+      "translation_page": 11,
+      "part": 0,
+      "ocr_page": 5,
+      "pdf_page_1_based": 6,
+      "original_rejection_flags": [
+        "han_outside_uncertainty_marker"
+      ],
+      "translation_method": "manual",
+      "flags_after_manual_translation": [
+        "uncertain_source"
+      ],
+      "ocr_text": "三\n○𠁊火脳\n長壽生𣵀動大長陸上驟服\n合肩棱痛寸口臨𮕜流伏\n此為𤷒之治宜覆𥁞駆𠁅\n快制其脈自應導𡥂得\n加天𬗫蔓荆子塵次ㄢ\n或玉隨散見下退去塵ㄢ\n脈晕二陮湯加酒苓白木\n南星天𬗫養子\n或青卅白水菟莓𠁅次ㄢ\n凡𤷒脳暈\n○半夏白木天霝陽萊薢𬝲\n神通活法散如本塵有\n加參逆蒼少善活\n凡盞者酒炒大黄降木慎下\n結道解活散\n独活去毒尸右要荆子\n梟芦去土四芎䕶露花\n防己去户細辛苦苐各一升\n耳草灸右膏所各半升\n每服三升左姜三折\n中煎食後無厭\n明\n練\n葛太陰脈湯活𠁅𠁅温頭目脈主軍\n耳草參川芎附子白木官桂芎有\n右细劉每般三六姜七斤小煎温服食前\n練\n所\n二因背著湯活胃虚身裏語𠰥如水洗扶不渴橫刺滿\n",
+      "vi": "Ba. Chứng choáng váng do đàm hỏa. Người bệnh có cơn phát đột ngột, vùng vai đau, mạch ở thốn khẩu trầm phục. Phép trị ghi ở đây là trừ đàm để mạch tự điều hòa. Có bài gia Thiên ma và Mạn kinh tử, hoặc dùng Ngọc túy tán, phương xem ở dưới. Với chứng huyễn vựng, sách nhắc đến Nhị trần thang gia Hoàng cầm sao rượu, Bạch truật, Nam tinh và Thiên ma. [Không rõ những vị ghi tiếp sau.] Các vị đọc được ở phần kế gồm Bán hạ, Bạch truật và Thiên ma. Phương tán được dẫn ở mục khác, có chỗ gia Nhân sâm. Trường hợp đàm tích, sách ghi Đại hoàng sao rượu để giáng hạ. [Không rõ một số chữ ở dòng này.]\n\nTán Khu phong giải độc. Độc hoạt, Kinh tử, Xuyên khung, Phòng kỷ và Tế tân. [Có những vị và lượng ghi không rõ.] Sắc với gừng, uống sau bữa ăn. Thái âm mạch thang, dùng để làm ấm vùng đầu và mắt. Các vị đọc được gồm Sâm, Xuyên khung, Phụ tử, Bạch truật và Quan quế. Sắc với gừng và uống ấm trước bữa ăn. [Không rõ số lượng.] Sau đó là bài thang của sách Tam nhân, nói đến vị hư và tình trạng trong người như bị dội nước, miệng không khát. [Không rõ tên đầy đủ của bài và câu cuối.]"
+    },
+    {
+      "id": "c6d8a90d5be2c945|Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7|76|31d843c11dd73a6c",
+      "book": "Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7",
+      "translation_page": 46,
+      "part": 0,
+      "ocr_page": 28,
+      "pdf_page_1_based": 29,
+      "original_rejection_flags": [
+        "han_outside_uncertainty_marker"
+      ],
+      "translation_method": "manual",
+      "flags_after_manual_translation": [
+        "uncertain_source"
+      ],
+      "ocr_text": "補遺丁六白𥼶積凡\n治諸般食即長滯胸脯\n脹满心腸刺痛\n丁香木香巴豆去四瓣\n良姜煩臭各二兩半般三棱一月皂爭八升青皮\n右入百草膏三量同研末糊\n凡赤子大白湯下服十凡\n隂生母\n四時逆痛甚俱不利或\n心下脹神羊狗摩虚汗\n狂言面色供俱青踰稽於\n下阳消於上腹痛欲绝脉\n沉灰青肝陰著土曰阴卅\n待還藏其載湯阴室月呈一\n炎開元長海㝎俱穿川\n補遺回陽母\n治阴毒厥癸腹痛一\n不灰太怯牡蠣燒\n髙良姜炒以薑臭草煎\n白至牢各一射許\n去乏每腹一男用女津\n調產肾女用男湏調產\n桂枝去麦一升膠飴半斤由有微語或唔者不用\n右制每服五丸土盜平萎三洋草木微剪八分么降下駘勝\n西臟許其煎化温服\n丹溪活阴云凢腹痛夨是血該法活不行必用酒效\n",
+      "vi": "Bổ di. Phương hoàn trị tích. Bài này dùng cho các chứng thức ăn đình trệ làm đầy tức ngực, bụng trướng và đau nhói vùng tâm phúc. Các vị đọc được gồm Đinh hương, Mộc hương, Ba đậu, Lương khương, Tam lăng và Thanh bì. [Không rõ một số vị và lượng.] Các vị được nghiền chung thành bột và hòa hồ làm hoàn. Dòng sau có ghi cách dùng cho trẻ nhỏ với nước sắc. [Liều ghi không rõ.]\n\nĐoạn tiếp theo nói về chứng đau dữ, đầy vùng dưới tâm, vã mồ hôi, nói mê, mặt xanh, bụng đau đến gần ngất và mạch trầm. [Không rõ một số chữ trong lời biện chứng.] Bổ di. Hồi dương đan, chủ trị âm độc, tay chân quyết lạnh và đau bụng. Các vị đọc được có Mẫu lệ nung, Cao lương khương sao, Quế chi và keo mạch nha. [Không rõ một phần thành phần và cách điều chế.] Văn bản có ghi dùng năm viên mỗi lần và hòa uống ấm. Đan Khê nói đau bụng nhiều khi do huyết. Khi huyết không vận hành, sách ghi dùng rượu để giúp thuốc phát huy tác dụng."
+    },
+    {
+      "id": "c6d8a90d5be2c945|Gia_giảm_thập_tam_phương|154|d192bb59a6d08860",
+      "book": "Gia_giảm_thập_tam_phương",
+      "translation_page": 90,
+      "part": 0,
+      "ocr_page": 72,
+      "pdf_page_1_based": 73,
+      "original_rejection_flags": [
+        "han_outside_uncertainty_marker"
+      ],
+      "translation_method": "manual",
+      "flags_after_manual_translation": [
+        "uncertain_source"
+      ],
+      "ocr_text": "如瘧疾作寒姜湯下如心膨氣膨姜湯下如積聚発热\n青𦯧湯下如大便闭結𦯧湯下如小便不通燈心湯下\n如咳𠻳痰喘竹瀝姜汁湯下如中凡急慢驚荆芥苻荷湯\n如有他症詳㸔寔寒𤍠量方調下最劾\n秘方化滯丸治一切氣化一切積奪造化有通塞之机調隂陽\n有補瀉之妙乆坚沉固磨之自消痞積留滯道才之立去專治瀉\n痢不问新首治之神效南木香丁香燒青皮橘皮去白黄蓮各一\n京三稜煨奇義尤炒五匕半夏五右八味晒乾為末巳姜壳瀼渴炮去心腹器盛好醋浸过熬至醋乾只取\n五研和前藥末用八烏枚用肉倍乾爲末五重米醋調畧清擾大膏成膏和八前\n葉末練丸如末米大量大小或三五七凡冷水湯下其諸病湯用在後\n一停食飽闷只壳煎湯温送下一腹痛有積塊只壳煎湯待冷送下\n",
+      "vi": "Nếu chứng ngược phát rét hoặc vùng ngực trướng vì khí, dùng nước sắc gừng để uống hoàn. Nếu tích tụ phát sốt, dùng nước sắc thanh diệp. Đại tiện bế kết thì dùng nước sắc lá [không rõ tên lá]. Tiểu tiện không thông thì dùng nước sắc Đăng tâm. Ho, có đàm và thở gấp thì dùng nước Trúc lịch và nước gừng. Với chứng kinh cấp hoặc mạn ở trẻ, sách ghi nước sắc Kinh giới và Bạc hà. Các chứng khác cần xét thực hàn hay thực nhiệt rồi chọn nước sắc tương ứng.\n\nBí phương Hóa trệ hoàn. Sách nói bài này điều khí, tiêu tích, điều hòa âm dương, có phép bổ và tả. Tích tụ lâu ngày, cứng chắc và lưu trệ thì dùng phép tiêu ma. Bài chủ trị chứng tả lỵ, mới mắc hay đã lâu. Các vị đọc được gồm Nam mộc hương, Đinh hương, Thanh bì, vỏ quýt bỏ phần trắng, Hoàng liên, Kinh tam lăng đã bào chế, Nghĩa truật sao và Bán hạ. Tám vị đem phơi khô, tán bột. Phần làm cao có ghi giấm và Ô mai. [Không rõ một số chữ về lượng và cách chế.] Hòa cao với bột thuốc trước để làm hoàn cỡ hạt gạo. Sách ghi dùng ba, năm hoặc bảy viên, đưa xuống bằng nước nguội hoặc nước sắc thích hợp. Nếu thức ăn đình lại, bụng đầy tức, dùng nước sắc Chỉ xác ấm. Nếu bụng đau, có khối tích, dùng nước sắc Chỉ xác để nguội."
+    },
+    {
+      "id": "c6d8a90d5be2c945|Gia_giảm_thập_tam_phương|156|6123efa470710d60",
+      "book": "Gia_giảm_thập_tam_phương",
+      "translation_page": 91,
+      "part": 0,
+      "ocr_page": 73,
+      "pdf_page_1_based": 74,
+      "original_rejection_flags": [
+        "han_outside_uncertainty_marker"
+      ],
+      "translation_method": "manual",
+      "flags_after_manual_translation": [
+        "uncertain_source"
+      ],
+      "ocr_text": "𠰥敎宣泄流通瀼生姜湯下仍如丸效未利再服利多厭冷水即住止孕妇勿服\n家傳秘驗化凡丸川烏去毛根用生半夏南星生麝香䧺黄硝硝\n右各味依如舟内其治法及修練必已詳之兹号所犯歌曰\n化凡南半白附川味每一両鬱五浅欎金今向置中於膽内即牛胆\n百日隂乾取細研同好麴射香五分氷米大䧺黄硝硝各一戝\n密煮成膏練丸法治凡湯用薄荷仙\n化凡丸大凡子九粒射香三班竟一檄葉一神砂一硃砂厂右各味修備\n擇五月𥘉五日午時散末糊為丸一治中凡禁口半水油磨服一治\n小兒驚痢慢脾角弓反張男用荆芥女用薄荷湯下\n一治吐瀉陳皮支子皮湯下一治中凡八𫟚危症白蠟甘遂湯下\n一治諸凡各症寒酒湯下热美葉湯下其婦人胎孕不可服磨藥金之\n",
+      "vi": "Muốn cho thông tả, sách ghi dùng nước sắc gừng tươi để uống hoàn. Nếu chưa đi ngoài thì uống thêm. Khi đi ngoài nhiều, văn bản ghi dùng nước lạnh để dừng lại. Phụ nữ có thai kiêng dùng.\n\nHóa đàm hoàn, phương gia truyền. Văn bản ghi Xuyên ô bỏ rễ lông, dùng sống, cùng Bán hạ, Nam tinh, Xạ hương, Hùng hoàng và một vị tiêu [không rõ tên]. Bài vè nhắc thêm Bạch phụ tử và Uất kim, chế với túi mật bò, hong trong bóng râm một trăm ngày rồi nghiền mịn. Sau đó trộn các vị đã ghi và nấu mật thành cao để làm viên nhỏ như hạt gạo. [Không rõ một số lượng.] Mục tiếp theo có một bài Hóa đàm hoàn khác, ghi Xạ hương, Ban miêu, Thần sa và Chu sa. [Không rõ một số vị và lượng.] Sách ghi chuẩn bị thuốc vào giờ ngọ ngày mồng năm tháng năm, tán bột rồi hòa hồ làm hoàn.\n\nVới chứng trúng đàm, hàm cứng, sách ghi mài hoàn với nước và dầu. Với trẻ bị kinh phong, co cứng và ưỡn cong lưng, dùng nước sắc Kinh giới cho bé trai, Bạc hà cho bé gái. Với chứng nôn và tả, dùng nước sắc Trần bì và vỏ Chi tử. Đoạn về chứng nguy có ghi Bạch lạp và Cam toại. Đối với các chứng đàm khác, bản văn phân theo hàn và nhiệt rồi ghi dùng rượu hoặc nước sắc lá [không rõ tên lá] tương ứng. Phụ nữ có thai kiêng uống."
+    },
+    {
+      "id": "c6d8a90d5be2c945|Gia_giảm_thập_tam_phương|174|4edbfbb9229f0fb1",
+      "book": "Gia_giảm_thập_tam_phương",
+      "translation_page": 101,
+      "part": 0,
+      "ocr_page": 82,
+      "pdf_page_1_based": 83,
+      "original_rejection_flags": [
+        "uncertain_source",
+        "too_short"
+      ],
+      "translation_method": "manual",
+      "flags_after_manual_translation": [],
+      "ocr_text": "前赤壁賦解壬戍吞秋腩黜塊瞎庶披燔宫娥扤蘇合伴䰠伫\n綿础赤壁棚披粼淈寛台童蔬過鄹啼嗨榜粉澜渃沚如粧迭\n迢㨐戰瓊漿捁𤯝嗨佯苘鐮趣庄詩明月噪唛𠇮造吏讀句窈\n窕披衝蹂蟾秋露𣞤東塘𪜱朗蕩鄹廢斗牛昻滝焠爻牟霜\n泊煳朘丞𥈠渃𨙢剡柊桄隻蓴昂藏提词笠弄溟茫絶逢如神\n遷追空珥珥吊別覺豆捋臥兠吏如几猝鬮巨朗翹旦揆\n羅浮運仙恚蘇子吶吶掣計楳隻船喝披排制喝浪掉桂拉蘭\n船汰落攅淉鄹連虎膝腹熇恚低楊遣愧慔鲤澄歇棐边\n吞爻方退蕭固几娘韻喝曲鳴鳴撝撤添油色如怨吏如愁如哭\n如計啭兠冷渧唾承咳沕静汙汃拯懸羕蚕擠絲王皤溇摂越蜹\n𮌆船孤朽寡涙傷淀陳憙蘇子吟嚨掣綏捉禊劔踏嗨蓮\n心粃麻芳朱铖客哪呸嗨買連喰戈句明月炫熛燎鵲意沛\n",
+      "vi": "Giải bài Tiền Xích Bích phú. Mùa thu năm Nhâm Tuất, sau ngày rằm tháng bảy, Tô Tử cùng khách thả thuyền chơi dưới chân núi Xích Bích. Gió mát thổi nhẹ, mặt nước yên. Tô Tử nâng chén mời khách, ngâm bài thơ Minh nguyệt và hát khúc Yểu điệu. Chẳng bao lâu, trăng lên phía núi đông, lững lờ giữa hai sao Đẩu và Ngưu. Sương trắng phủ ngang sông, ánh nước liền với chân trời. Họ buông cho chiếc thuyền nhỏ theo dòng, vượt qua mặt nước mênh mông, thấy như cưỡi gió giữa khoảng không, chẳng biết sẽ dừng ở đâu. Lòng nhẹ lâng lâng như rời cõi tục mà hóa tiên. [Một số lời giải trong bản chép không đọc chắc.]\n\nUống rượu đang vui, họ gõ mạn thuyền mà hát. Chèo quế, mái dầm lan khua làn nước trong, ngược theo dải ánh trăng. Lòng ta xa vời, ngóng người đẹp ở một phương trời. Có người khách thổi tiêu họa theo. Tiếng tiêu nức nở, như oán, như nhớ, như khóc, như than. Dư âm vấn vít như sợi tơ, khiến giao long dưới vực sâu phải múa và người góa phụ trên thuyền cô quạnh phải khóc. Tô Tử sửa áo ngồi ngay ngắn, hỏi vì sao tiếng tiêu buồn đến vậy. Khách đáp rằng trăng sáng, sao thưa, quạ và chim khách bay về nam."
+    },
+    {
+      "id": "c6d8a90d5be2c945|Gia_giảm_thập_tam_phương|176|f4edcd3af064b6a2",
+      "book": "Gia_giảm_thập_tam_phương",
+      "translation_page": 102,
+      "part": 0,
+      "ocr_page": 83,
+      "pdf_page_1_based": 84,
+      "original_rejection_flags": [
+        "uncertain_source",
+        "too_short"
+      ],
+      "translation_method": "manual",
+      "flags_after_manual_translation": [],
+      "ocr_text": "甍低漁樵路僝些於伴穷蚳了狶狔𪅏夷掆船珥俾絲猛蕪\n拮戰飄穷呵啼催杌蚭㪚韓脣吞小囂曷攺且外波撑傷召\n童歇生余祝𠲘㗖淹江捐空催扱仙黜底制排檄腹麻特論蔑\n拱庄别童意唛矜拯因畋傷㗖轣馮朱衝蘇浪客固别空活\n穷䐑怒埃穷朱缄鬆吹沕如貉平意麻𡨦空固覓哴鬆渃溈\n吝繘羕箕腐𡨦論拯矢施鬚疳辭欺变麻存晚帝吞坦姩\n聿麻催自欺拯变麻晻帝低沕丕色柰啗甕廈吞坦唎轑罛\n妬物物弔拱固主張店些拯固𡨦恱酒浪反悮詫王絲恚蓮淹\n怒遹𬌗榜朗堆尚箕腹烟常燔聰晸麻特啐恊相鼈麻\n特麻糙缞鲜祕帝麻妒埃搄撢用意弔固汫特甍意要貼\n造鋪覇停庫𬻀尽朱饒消用麻些貝硝終支胞遹腹穷妥\n穷恊客惆啐戰吏迯誣淩圖菓箴排式搜穷𬌗船棜瞞昂\n盲拯别沱脱祝糊東前解赤壁畢\n",
+      "vi": "Huống chi tôi và ông chỉ đánh cá, kiếm củi trên bãi sông, lấy cá tôm làm bạn, lấy hươu nai làm bầu. Ta đi trên chiếc thuyền nhỏ như lá, nâng bầu rượu mời nhau. Đời người gửi giữa trời đất như con phù du, nhỏ như hạt thóc giữa biển cả. Buồn vì đời mình ngắn ngủi, lại ao ước được dài lâu như sông Trường Giang. Muốn cùng tiên bay đi, ôm trăng sáng mà sống mãi, nhưng biết điều ấy khó có được, đành gửi tiếng tiêu còn vương vào ngọn gió buồn.\n\nTô Tử nói rằng nước cứ trôi như thế mà dòng sông vẫn còn. Trăng có khi đầy, khi khuyết, rốt cuộc cũng chẳng thêm bớt. Xét theo mặt biến đổi, trời đất chẳng đứng yên dù chỉ một thoáng. Xét theo mặt không đổi, vạn vật và ta đều không cùng tận, còn phải ao ước gì nữa? Trong trời đất, vật nào cũng có chủ. Thứ chẳng thuộc về mình, dù nhỏ đến đâu cũng không lấy. Chỉ có gió mát trên sông và trăng sáng giữa núi, tai nghe thành tiếng, mắt gặp thành hình. Hưởng chẳng ai ngăn, dùng chẳng bao giờ hết. Đó là kho vô tận của tạo hóa mà ta và ông cùng hưởng.\n\nKhách vui cười, rửa chén rồi rót rượu lại. Đồ nhắm đã hết, chén đĩa ngổn ngang. Hai người tựa vào nhau ngủ trong thuyền, chẳng hay phía đông đã sáng. Hết phần giải bài Tiền Xích Bích phú. [Một số lời giải trong bản chép không đọc chắc.]"
+    },
+    {
+      "id": "c6d8a90d5be2c945|Gia_giảm_thập_tam_phương|201|8589886eafca6691",
+      "book": "Gia_giảm_thập_tam_phương",
+      "translation_page": 114,
+      "part": 1,
+      "ocr_page": 95,
+      "pdf_page_1_based": 96,
+      "original_rejection_flags": [
+        "han_outside_uncertainty_marker"
+      ],
+      "translation_method": "manual",
+      "flags_after_manual_translation": [],
+      "ocr_text": "𡮢闻七旬古來火一齒天下尊故詩詠夫妻偕傳称父母俱存懿\n惟嚴慈善由性賦誠自心敦香火締縁人定由乎天定隂陽合㔸\n乾元配以坤元慇斯勤斯而悯斯劬劳積廕合矣完矣而美矣\n勤儉培根同心黾勉事各完圓責應冬夏两徴里中推長事",
+      "vi": "Từng nghe, từ xưa người đến tuổi bảy mươi được thiên hạ kính trọng. Bởi vậy thơ ca vịnh cảnh vợ chồng cùng sống đến tuổi già, truyện nhắc niềm vui còn đủ cả cha lẫn mẹ. Cái nghiêm và lòng từ vốn do tính trời phú, còn lòng thành do chính tâm mình vun đắp. Nối việc hương hỏa, kết duyên vợ chồng, việc người cũng có phần do trời định. Âm dương hòa hợp, đạo Càn phối với đạo Khôn. Chăm chỉ, ân cần, thương nhau lúc nhọc nhằn, gây phúc cho con cháu. Như vậy thật trọn vẹn, thật tốt đẹp. Cần kiệm để bồi đắp gốc nhà, đồng lòng gắng sức thì mọi việc đều chu toàn. Việc đông hè đều lo liệu, trong làng được suy tôn là bậc trưởng thượng."
+    }
+  ]
+}

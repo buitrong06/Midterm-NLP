@@ -1,0 +1,12 @@
+book	scored	changed_pages	win	tie	loss	delta_errors	delta_CER_pp
+Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7	32	35	6	3	23	92	+0.5571
+Gia_giảm_thập_tam_phương	59	60	30	5	24	30	+0.1402
+Hoạt_thế_lương_phương	41	37	14	12	15	30	+0.2101
+Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược	34	32	27	5	2	-153	-1.2979
+Thiên_kim_bảo_yếu	110	27	15	88	7	-7	-0.0421
+Tân_san_phổ_tế_lương_phương	54	49	14	15	25	84	+0.5397
+Tĩnh_Vân_Trai_tập_nghiệm_phương	53	51	25	6	22	58	+0.2863
+Y_học_thuyết_nghi	70	69	32	12	26	6	+0.0217
+Đan_Khê_tâm_pháp	72	30	11	45	16	7	+0.0140
+Đậu_trúng_tạp_chứng	34	33	15	3	16	87	+0.6506
+TOTAL	559	423	189	194	176	234	+0.1128

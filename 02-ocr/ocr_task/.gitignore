@@ -1,0 +1,5 @@
+.env
+*.secret
+secrets.json
+CLC_USER
+CLC_PASS

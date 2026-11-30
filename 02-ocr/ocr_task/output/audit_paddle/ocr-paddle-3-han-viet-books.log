@@ -1,0 +1,179 @@
+[{"stream_name":"stderr","time":7.110121192,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.110163072,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.039786586,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.039817172,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.039826849,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.039829524,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.637668569,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.637699699,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.637704967,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.637709001,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.877310306,"data":"\u003e /usr/bin/python3 -m pip install -q pypdfium2 uv\n"}
+,{"stream_name":"stdout","time":14.877339041,"data":"\n"}
+,{"stream_name":"stdout","time":16.961530429,"data":"\u003e /usr/bin/python3 -m uv venv --seed --python 3.11 /tmp/venv_paddle\n"}
+,{"stream_name":"stdout","time":16.961559846,"data":" + setuptools==84.2.1\n"}
+,{"stream_name":"stdout","time":16.961564542,"data":" + wheel==0.48.0\n"}
+,{"stream_name":"stdout","time":16.961568239,"data":"Activate with: source /tmp/venv_paddle/bin/activate\n"}
+,{"stream_name":"stdout","time":305.249157149,"data":"\u003e /tmp/venv_paddle/bin/python -m pip install -q \"paddlepaddle-gpu==3.2.1\" -i https://www.paddlepaddle.org.cn/packages/stable/cu126/ --extra-index-url ht\n"}
+,{"stream_name":"stdout","time":305.249192439,"data":"\n"}
+,{"stream_name":"stdout","time":367.046436899,"data":"\u003e /tmp/venv_paddle/bin/python -m pip install -q \"paddleocr[doc-parser]\" pypdfium2 pillow\n"}
+,{"stream_name":"stdout","time":367.046502433,"data":"\n"}
+,{"stream_name":"stdout","time":375.162441691,"data":"\u003e /tmp/venv_paddle/bin/python -c \"import paddle; paddle.utils.run_check()\"\n"}
+,{"stream_name":"stdout","time":375.162490251,"data":"I1123 19:07:36.942072   148 process_group_nccl.cc:162] ProcessGroupNCCL destruct \n"}
+,{"stream_name":"stdout","time":375.162495544,"data":"I1123 19:07:36.949043   147 process_group_nccl.cc:162] ProcessGroupNCCL destruct \n"}
+,{"stream_name":"stdout","time":375.162516886,"data":"I1123 19:07:37.039927   165 tcp_store.cc:292] receive shutdown event and so quit from MasterDaemon run loop\n"}
+,{"stream_name":"stdout","time":375.183053328,"data":"Writing /kaggle/working/ocr_worker.py\n"}
+,{"stream_name":"stdout","time":375.797036602,"data":"Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7          88 trang\n"}
+,{"stream_name":"stdout","time":375.797076699,"data":"Đan_Khê_tâm_pháp                                     163 trang\n"}
+,{"stream_name":"stdout","time":376.035370092,"data":"Gia_giảm_thập_tam_phương                             114 trang\n"}
+,{"stream_name":"stdout","time":376.035422356,"data":"Tổng 365 trang, 2 GPU\n"}
+,{"stream_name":"stdout","time":376.035428087,"data":"Nạp lại 0 file kết quả cũ\n"}
+,{"stream_name":"stdout","time":467.043232294,"data":"Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 — trang 30: 11 khung: 1.vertical_text, 2.vertical_text, 3.vertical_text, 4.vertical_text, 5.vertical_text, 6.vertical_text, 7.vertical_text, 8.vertical_text, 9.vertical_text, 10.vertical_text, 11.vertical_text\n"}
+,{"stream_name":"stdout","time":467.391580379,"data":"Đan_Khê_tâm_pháp — trang 55: 3 khung: 1.text, 2.number, 3.header\n"}
+,{"stream_name":"stdout","time":468.069541787,"data":"Gia_giảm_thập_tam_phương — trang 39: 15 khung: 1.vertical_text, 2.vertical_text, 3.vertical_text, 4.vertical_text, 5.vertical_text, 6.vertical_text, 7.vertical_text, 8.vertical_text, 9.vertical_text, 10.vertical_text, 11.vertical_text, 12.vertical_text, 13.vertical_text, 14.vertical_text, 15.number\n"}
+,{"stream_name":"stdout","time":588.201344597,"data":"[  2.0 phút] [paddle#0] 1/1 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.1: 7.9s, 119 ký tự | còn ~0 phút |   return tensor(\n"}
+,{"stream_name":"stdout","time":708.204765117,"data":"[  4.0 phút] [paddle#0] 1/1 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.1: 7.9s, 119 ký tự | còn ~0 phút |   return tensor(\n"}
+,{"stream_name":"stdout","time":828.214628436,"data":"[  6.0 phút] [paddle#0] 1/1 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.1: 7.9s, 119 ký tự | còn ~0 phút | [paddle#1] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.2: LỖI TimeoutError: quá 300s\n"}
+,{"stream_name":"stdout","time":948.214539787,"data":"[  8.0 phút] [paddle#0] 1/1 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.1: 7.9s, 119 ký tự | còn ~0 phút | [paddle#1] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.2: LỖI TimeoutError: quá 300s\n"}
+,{"stream_name":"stdout","time":1068.210292532,"data":"[ 10.0 phút] [paddle#0] 1/1 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.1: 7.9s, 119 ký tự | còn ~0 phút | [paddle#1] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.2: LỖI TimeoutError: quá 300s\n"}
+,{"stream_name":"stdout","time":1188.221224559,"data":"[ 12.0 phút] [paddle#0] 1/1 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.1: 7.9s, 119 ký tự | còn ~0 phút | [paddle#1] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.2: LỖI TimeoutError: quá 300s\n"}
+,{"stream_name":"stdout","time":1308.228236434,"data":"[ 14.0 phút] [paddle#0] 1/1 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.1: 7.9s, 119 ký tự | còn ~0 phút | [paddle#1] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.2: LỖI TimeoutError: quá 300s\n"}
+,{"stream_name":"stdout","time":1428.218792438,"data":"[ 16.0 phút] [paddle#0] 1/1 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.1: 7.9s, 119 ký tự | còn ~0 phút | [paddle#1] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.2: LỖI TimeoutError: quá 300s\n"}
+,{"stream_name":"stdout","time":1548.221079101,"data":"[ 18.0 phút] [paddle#0] 1/1 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.1: 7.9s, 119 ký tự | còn ~0 phút | [paddle#1] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.2: LỖI TimeoutError: quá 300s\n"}
+,{"stream_name":"stdout","time":1668.221942621,"data":"[ 20.0 phút] [paddle#0] 1/1 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.1: 7.9s, 119 ký tự | còn ~0 phút | [paddle#1] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.2: LỖI TimeoutError: quá 300s\n"}
+,{"stream_name":"stdout","time":1698.717627241,"data":"!!! _paddle_1.log: treo -\u003e khởi động lại, bỏ trang đang kẹt\n"}
+,{"stream_name":"stdout","time":1758.507231336,"data":"--- Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 — trang 30 (17.7s) ---\n"}
+,{"stream_name":"stdout","time":1758.507303705,"data":"二十二\n"}
+,{"stream_name":"stdout","time":1758.507313791,"data":"西充，\n"}
+,{"stream_name":"stdout","time":1758.507317917,"data":"참가\n"}
+,{"stream_name":"stdout","time":1758.507321702,"data":"砍症\n"}
+,{"stream_name":"stdout","time":1758.507325483,"data":"品無腹中大痛噎吐開流\n"}
+,{"stream_name":"stdout","time":1758.507329471,"data":"砂淫也正氣散加香破\n"}
+,{"stream_name":"stdout","time":1758.507333358,"data":"其劑手足冷與動理中湯\n"}
+,{"stream_name":"stdout","time":1758.507337998,"data":"傷寒門中腹引筆凡常\n"}
+,{"stream_name":"stdout","time":1758.507343,"data":"痛長入腹中滿後淸消\n"}
+,{"stream_name":"stdout","time":1758.507346849,"data":"湯法遠\n"}
+,{"stream_name":"stdout","time":1758.507351334,"data":"補道補胃已得道\n"}
+,{"stream_name":"stdout","time":1758.507355021,"data":"為所屈痛作傷\n"}
+,{"stream_name":"stdout","time":1758.50735882,"data":"疾養黃葉不見泉\n"}
+,{"stream_name":"stdout","time":1758.507362746,"data":"本微事流香四善活五\n"}
+,{"stream_name":"stdout","time":1758.507367421,"data":"紫鄰二二五旱矣\n"}
+,{"stream_name":"stdout","time":1758.507371477,"data":"川事無\n"}
+,{"stream_name":"stdout","time":1758.507375254,"data":"姜彰則殷\n"}
+,{"stream_name":"stdout","time":1758.507379486,"data":"五見脂玄胡索乳香段蓑三棲我本作比服\n"}
+,{"stream_name":"stdout","time":1758.507383505,"data":"不效召予治死其之脈脊沉伏西尺絕無日乃結囊在\n"}
+,{"stream_name":"stdout","time":1758.507387237,"data":"下焦作痛耳非死血也用金核極囊米炭灰淋濃汁盜\n"}
+,{"stream_name":"stdout","time":1758.507391086,"data":"腹之过時許馬板實導滯凡一百粒僅之下皇貴如板\n"}
+,{"stream_name":"stdout","time":1758.507395962,"data":"粒者一碗許痛逆止後與生血潤腸之蓑十效鑑詞\n"}
+,{"stream_name":"stdout","time":1758.50740028,"data":"理平安\n"}
+,{"stream_name":"stdout","time":1758.507404047,"data":"法年男子寒月入水涸魚觸甚遇凉殘食之腹大痛\n"}
+,{"stream_name":"stdout","time":1758.507408228,"data":"二昼夜不止一臍先与大黃且不通又与大軍長保下盡\n"}
+,{"stream_name":"stdout","time":1758.507413271,"data":"水而痛愈甚各予治於其脉皆流伏而突面青黑色\n"}
+,{"stream_name":"stdout","time":1758.507417878,"data":"予曰此大寒証及下魚有燥尿作痛先与丁附治中\n"}
+,{"stream_name":"stdout","time":1758.507421928,"data":"陽一則又与灸長海穴二十法痛厥半然以江子加沉香\n"}
+,{"stream_name":"stdout","time":1758.50742625,"data":"作氏如氯豆大生姜汁還下五粒下五七次平安\n"}
+,{"stream_name":"stdout","time":1758.507430568,"data":"\n"}
+,{"stream_name":"stdout","time":1758.50743477,"data":"--- Đan_Khê_tâm_pháp — trang 55 (46.4s) ---\n"}
+,{"stream_name":"stdout","time":1758.507443244,"data":"腎主精，精竭血燥則勞生焉，故傳變不同，骨蒸殗殜復連尸疰，夫疰者，注也，自上至下相傳骨肉，乃至滅門者有之，其證藏中有蟲嚙心肺間，名曰瘵疾，難以醫治。傳屍勞瘵寒熱交攻，久嗽咯血，日見羸瘦，先以三拗湯與蓮心散煎，萬一不失。==附方。連心散。治虛勞或大病後心虛脾弱盜汗遺精。人參，白茯苓，蓮肉（各二兩），白朮，甘草，白扁豆（炒），薏苡（炒），桔梗（炒），乾葛（炒），黃耆（各一兩炒），當歸（各半兩），桑皮，半夏，百合，乾薑（炮），山藥（炒），五味子，木香，丁香，杏仁（炒），白芷，神麯炒（各一兩），右剉，每服五錢。生薑三片，棗同煎，空心溫服。樂令建中湯。治臟腑虛損，身體消瘦，潮熱，自汗，將成勞瘵，此藥退虛熱生血氣。前胡（一兩），細辛，黃耆，人參，橘皮，麥門冬，桂心，當歸，白芍，茯苓，甘草（炙一兩），半夏（七錢）。右剉，每服四錢，薑三片，棗一枚，水煎服。黃耆鱉甲散。治虛勞客熱，肌肉消瘦，四肢煩熱，心悸，盜汗，減食多渴，欬嗽有血。生地（三兩），桑白，半夏（三兩半），天門冬（五兩），鱉甲（醋煮五兩），紫苑（二兩半），秦艽（三兩三錢），知母，赤芍，黃耆（各三兩半），人參，肉桂，桔梗（二兩六錢半），白茯苓，地\n"}
+,{"stream_name":"stdout","time":1758.507479779,"data":"\n"}
+,{"stream_name":"stdout","time":1758.507484063,"data":"--- Gia_giảm_thập_tam_phương — trang 39 (13.4s) ---\n"}
+,{"stream_name":"stdout","time":1758.507488377,"data":"生地羌活黄芩玄参大黄地骨皮荆芥\n"}
+,{"stream_name":"stdout","time":1758.50749263,"data":"痛如神崇痛如神崇此陰陽升降不和也宜服洗肝散\n"}
+,{"stream_name":"stdout","time":1758.50749746,"data":"玄參大黃桔梗知母支子生地黃苓甘草\n"}
+,{"stream_name":"stdout","time":1758.50750134,"data":"痛如針刺眼痛如針刺亦神崇之症也宜服瀉心湯\n"}
+,{"stream_name":"stdout","time":1758.507505321,"data":"大黃黃芩古更知母玄參防凡荆芥甘草\n"}
+,{"stream_name":"stdout","time":1758.507509995,"data":"傷寒热病後外障傷寒熱後外障此陰陽偏勝也宜服地\n"}
+,{"stream_name":"stdout","time":1758.507514479,"data":"黃湯生地羌活防凡人參白茯苓為黃連黃芩\n"}
+,{"stream_name":"stdout","time":1758.507518925,"data":"牽出臉\n"}
+,{"stream_name":"stdout","time":1758.507522829,"data":"凡牽出臉\n"}
+,{"stream_name":"stdout","time":1758.507526403,"data":"此脾胃受厄毒也\n"}
+,{"stream_name":"stdout","time":1758.507530479,"data":"宜服夜光散\n"}
+,{"stream_name":"stdout","time":1758.507534193,"data":"人參川芎荆芥石羔當為防尾羌活吉更石決明蒼术條草\n"}
+,{"stream_name":"stdout","time":1758.507538568,"data":"尾牽蝸科 尾牽蝸科者脾胃虛也宜服枓紅丸\n"}
+,{"stream_name":"stdout","time":1758.507542492,"data":"被物撐\n"}
+,{"stream_name":"stdout","time":1758.507546216,"data":"撞刺生翳\n"}
+,{"stream_name":"stdout","time":1758.507550015,"data":"共撞破一理\n"}
+,{"stream_name":"stdout","time":1758.507553581,"data":"也宜\n"}
+,{"stream_name":"stdout","time":1758.507557022,"data":"可散\n"}
+,{"stream_name":"stdout","time":1758.507560702,"data":"或没棄\n"}
+,{"stream_name":"stdout","time":1758.507564328,"data":"荆斧\n"}
+,{"stream_name":"stdout","time":1758.507568071,"data":"大黃真血竭没藥甘草防尾荆芥黃柏條\n"}
+,{"stream_name":"stdout","time":1758.507572224,"data":"血灌腫人此血八金井也宜服墜翳散\n"}
+,{"stream_name":"stdout","time":1758.507577095,"data":"石决明川芎知母山藥人參甘草支子\n"}
+,{"stream_name":"stdout","time":1758.50758121,"data":"\n"}
+,{"stream_name":"stdout","time":1878.620462076,"data":"[  2.0 phút]   return tensor( | [paddle#1] 3/178 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.10: 29.2s, 689 ký tự | còn ~82 phút\n"}
+,{"stream_name":"stdout","time":1998.622874273,"data":"[  4.0 phút]   return tensor( | [paddle#1] 7/178 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.18: 32.7s, 739 ký tự | còn ~88 phút\n"}
+,{"stream_name":"stdout","time":2118.624623782,"data":"[  6.0 phút] [paddle#0] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.3: LỖI TimeoutError: quá 300s | [paddle#1] 8/178 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.20: 33.3s, 775 ký tự | còn ~89 phút\n"}
+,{"stream_name":"stdout","time":2238.628725434,"data":"[  8.0 phút] [paddle#0] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.3: LỖI TimeoutError: quá 300s | [paddle#1] 9/178 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.22: 218.0s, 670 ký tự | còn ~147 phút\n"}
+,{"stream_name":"stdout","time":2358.632196546,"data":"[ 10.0 phút] [paddle#0] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.3: LỖI TimeoutError: quá 300s | [paddle#1] 13/178 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.32: 27.4s, 601 ký tự | còn ~125 phút\n"}
+,{"stream_name":"stdout","time":2478.633700795,"data":"[ 12.0 phút] [paddle#0] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.3: LỖI TimeoutError: quá 300s | [paddle#1] 17/178 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.40: 26.9s, 629 ký tự | còn ~111 phút\n"}
+,{"stream_name":"stdout","time":2598.63642152,"data":"[ 14.0 phút] [paddle#0] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.3: LỖI TimeoutError: quá 300s | [paddle#1] 21/178 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.48: 23.6s, 489 ký tự | còn ~100 phút\n"}
+,{"stream_name":"stdout","time":2718.640309862,"data":"[ 16.0 phút] [paddle#0] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.3: LỖI TimeoutError: quá 300s | [paddle#1] 26/178 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.58: 24.8s, 555 ký tự | còn ~91 phút\n"}
+,{"stream_name":"stdout","time":2838.640625648,"data":"[ 18.0 phút] [paddle#0] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.3: LỖI TimeoutError: quá 300s | [paddle#1] 31/178 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.68: 26.8s, 588 ký tự | còn ~85 phút\n"}
+,{"stream_name":"stdout","time":2958.646078155,"data":"[ 20.0 phút] [paddle#0] Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.3: LỖI TimeoutError: quá 300s | [paddle#1] 36/178 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.78: 14.0s, 281 ký tự | còn ~78 phút\n"}
+,{"stream_name":"stdout","time":2989.134347798,"data":"!!! _paddle_0.log: treo -\u003e khởi động lại, bỏ trang đang kẹt\n"}
+,{"stream_name":"stdout","time":3078.934699816,"data":"[ 22.0 phút] [paddle#0] 2/179 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.9: 26.3s, 617 ký tự | còn ~89 phút | [paddle#1] 39/178 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.84: 21.7s, 457 ký tự | còn ~74 phút\n"}
+,{"stream_name":"stdout","time":3198.935630334,"data":"[ 24.0 phút] [paddle#0] 7/179 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.19: 32.0s, 761 ký tự | còn ~80 phút | [paddle#1] 39/178 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.84: 21.7s, 457 ký tự | còn ~74 phút\n"}
+,{"stream_name":"stdout","time":3318.939828445,"data":"[ 26.0 phút] [paddle#0] 11/179 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.27: 30.7s, 713 ký tự | còn ~75 phút | [paddle#1] 46/178 Đan_Khê_tâm_pháp tr.10: 7.2s, 191 ký tự | còn ~73 phút\n"}
+,{"stream_name":"stdout","time":3438.942210168,"data":"[ 28.0 phút] [paddle#0] 16/179 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.37: 20.8s, 464 ký tự | còn ~73 phút | [paddle#1] 51/178 Đan_Khê_tâm_pháp tr.20: 35.6s, 942 ký tự | còn ~69 phút\n"}
+,{"stream_name":"stdout","time":3558.942924111,"data":"[ 30.0 phút] [paddle#0] 20/179 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.45: 27.2s, 594 ký tự | còn ~71 phút | [paddle#1] 54/178 Đan_Khê_tâm_pháp tr.26: 37.2s, 946 ký tự | còn ~68 phút\n"}
+,{"stream_name":"stdout","time":3678.946217626,"data":"[ 32.0 phút] [paddle#0] 24/179 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.53: 32.5s, 653 ký tự | còn ~71 phút | [paddle#1] 57/178 Đan_Khê_tâm_pháp tr.32: 33.7s, 890 ký tự | còn ~67 phút\n"}
+,{"stream_name":"stdout","time":3798.948589591,"data":"[ 34.0 phút] [paddle#0] 29/179 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.63: 31.4s, 601 ký tự | còn ~69 phút | [paddle#1] 60/178 Đan_Khê_tâm_pháp tr.38: 40.1s, 943 ký tự | còn ~65 phút\n"}
+,{"stream_name":"stdout","time":3918.952616308,"data":"[ 36.0 phút] [paddle#0] 33/179 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.71: 26.6s, 565 ký tự | còn ~66 phút | [paddle#1] 64/178 Đan_Khê_tâm_pháp tr.46: 36.8s, 950 ký tự | còn ~64 phút\n"}
+,{"stream_name":"stdout","time":4039.113924862,"data":"[ 38.0 phút] [paddle#0] 38/179 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.81: 19.1s, 449 ký tự | còn ~63 phút | [paddle#1] 67/178 Đan_Khê_tâm_pháp tr.52: 36.8s, 938 ký tự | còn ~62 phút\n"}
+,{"stream_name":"stdout","time":4158.958507196,"data":"[ 40.0 phút] [paddle#0] 45/179 Đan_Khê_tâm_pháp tr.7: 26.2s, 865 ký tự | còn ~57 phút | [paddle#1] 70/178 Đan_Khê_tâm_pháp tr.58: 32.2s, 950 ký tự | còn ~61 phút\n"}
+,{"stream_name":"stdout","time":4278.960673028,"data":"[ 42.0 phút] [paddle#0] 48/179 Đan_Khê_tâm_pháp tr.13: 41.4s, 969 ký tự | còn ~57 phút | [paddle#1] 73/178 Đan_Khê_tâm_pháp tr.64: 39.6s, 960 ký tự | còn ~59 phút\n"}
+,{"stream_name":"stdout","time":4398.964352764,"data":"[ 44.0 phút] [paddle#0] 52/179 Đan_Khê_tâm_pháp tr.21: 38.7s, 946 ký tự | còn ~57 phút | [paddle#1] 76/178 Đan_Khê_tâm_pháp tr.70: 37.4s, 949 ký tự | còn ~58 phút\n"}
+,{"stream_name":"stdout","time":4518.966635963,"data":"[ 46.0 phút] [paddle#0] 55/179 Đan_Khê_tâm_pháp tr.27: 38.4s, 958 ký tự | còn ~57 phút | [paddle#1] 80/178 Đan_Khê_tâm_pháp tr.78: 39.7s, 959 ký tự | còn ~56 phút\n"}
+,{"stream_name":"stdout","time":4638.969190743,"data":"[ 48.0 phút] [paddle#0] 58/179 Đan_Khê_tâm_pháp tr.33: 38.7s, 945 ký tự | còn ~56 phút | [paddle#1] 83/178 Đan_Khê_tâm_pháp tr.84: 37.4s, 949 ký tự | còn ~54 phút\n"}
+,{"stream_name":"stdout","time":4758.971858925,"data":"[ 50.0 phút] [paddle#0] 62/179 Đan_Khê_tâm_pháp tr.41: 39.1s, 946 ký tự | còn ~55 phút | [paddle#1] 86/178 Đan_Khê_tâm_pháp tr.90: 35.8s, 967 ký tự | còn ~53 phút\n"}
+,{"stream_name":"stdout","time":4878.974867165,"data":"[ 52.0 phút] [paddle#0] 65/179 Đan_Khê_tâm_pháp tr.47: 37.1s, 965 ký tự | còn ~55 phút | [paddle#1] 86/178 Đan_Khê_tâm_pháp tr.90: 35.8s, 967 ký tự | còn ~53 phút\n"}
+,{"stream_name":"stdout","time":4998.977802872,"data":"[ 54.0 phút] [paddle#0] 68/179 Đan_Khê_tâm_pháp tr.53: 35.0s, 964 ký tự | còn ~54 phút | [paddle#1] 88/178 Đan_Khê_tâm_pháp tr.94: 36.8s, 985 ký tự | còn ~55 phút\n"}
+,{"stream_name":"stdout","time":5118.980403256,"data":"[ 56.0 phút] [paddle#0] 71/179 Đan_Khê_tâm_pháp tr.61: 36.2s, 937 ký tự | còn ~53 phút | [paddle#1] 91/178 Đan_Khê_tâm_pháp tr.100: 37.3s, 966 ký tự | còn ~53 phút\n"}
+,{"stream_name":"stdout","time":5238.982574281,"data":"[ 58.0 phút] [paddle#0] 75/179 Đan_Khê_tâm_pháp tr.69: 37.1s, 953 ký tự | còn ~51 phút | [paddle#1] 95/178 Đan_Khê_tâm_pháp tr.108: 35.6s, 957 ký tự | còn ~50 phút\n"}
+,{"stream_name":"stdout","time":5358.985814973,"data":"[ 60.0 phút] [paddle#0] 78/179 Đan_Khê_tâm_pháp tr.75: 38.1s, 940 ký tự | còn ~50 phút | [paddle#1] 98/178 Đan_Khê_tâm_pháp tr.114: 38.2s, 941 ký tự | còn ~49 phút\n"}
+,{"stream_name":"stdout","time":5478.990968782,"data":"[ 62.0 phút] [paddle#0] 82/179 Đan_Khê_tâm_pháp tr.83: 38.8s, 949 ký tự | còn ~49 phút | [paddle#1] 101/178 Đan_Khê_tâm_pháp tr.120: 39.1s, 947 ký tự | còn ~47 phút\n"}
+,{"stream_name":"stdout","time":5598.992345142,"data":"[ 64.0 phút] [paddle#0] 85/179 Đan_Khê_tâm_pháp tr.89: 38.4s, 951 ký tự | còn ~48 phút | [paddle#1] 104/178 Đan_Khê_tâm_pháp tr.126: 36.7s, 947 ký tự | còn ~45 phút\n"}
+,{"stream_name":"stdout","time":5718.995795781,"data":"[ 66.0 phút] [paddle#0] 88/179 Đan_Khê_tâm_pháp tr.95: 37.2s, 969 ký tự | còn ~47 phút | [paddle#1] 107/178 Đan_Khê_tâm_pháp tr.132: 38.0s, 960 ký tự | còn ~43 phút\n"}
+,{"stream_name":"stdout","time":5838.998729952,"data":"[ 68.0 phút] [paddle#0] 91/179 Đan_Khê_tâm_pháp tr.101: 39.7s, 970 ký tự | còn ~46 phút | [paddle#1] 110/178 Đan_Khê_tâm_pháp tr.138: 38.8s, 943 ký tự | còn ~42 phút\n"}
+,{"stream_name":"stdout","time":5959.003318509,"data":"[ 70.0 phút] [paddle#0] 94/179 Đan_Khê_tâm_pháp tr.107: 36.5s, 963 ký tự | còn ~44 phút | [paddle#1] 114/178 Đan_Khê_tâm_pháp tr.146: 36.3s, 949 ký tự | còn ~39 phút\n"}
+,{"stream_name":"stdout","time":6079.005347837,"data":"[ 72.0 phút] [paddle#0] 97/179 Đan_Khê_tâm_pháp tr.113: 39.4s, 967 ký tự | còn ~43 phút | [paddle#1] 117/178 Đan_Khê_tâm_pháp tr.152: 37.4s, 937 ký tự | còn ~37 phút\n"}
+,{"stream_name":"stdout","time":6199.006263204,"data":"[ 74.0 phút] [paddle#0] 100/179 Đan_Khê_tâm_pháp tr.119: 39.0s, 950 ký tự | còn ~42 phút | [paddle#1] 120/178 Đan_Khê_tâm_pháp tr.158: 37.2s, 961 ký tự | còn ~36 phút\n"}
+,{"stream_name":"stdout","time":6319.010442207,"data":"[ 76.0 phút] [paddle#0] 103/179 Đan_Khê_tâm_pháp tr.125: 40.7s, 961 ký tự | còn ~40 phút | [paddle#1] 125/178 Gia_giảm_thập_tam_phương tr.5: 20.8s, 439 ký tự | còn ~32 phút\n"}
+,{"stream_name":"stdout","time":6439.014715084,"data":"[ 78.0 phút] [paddle#0] 107/179 Đan_Khê_tâm_pháp tr.133: 39.1s, 956 ký tự | còn ~39 phút | [paddle#1] 132/178 Gia_giảm_thập_tam_phương tr.19: 17.0s, 342 ký tự | còn ~27 phút\n"}
+,{"stream_name":"stdout","time":6559.014476623,"data":"[ 80.0 phút] [paddle#0] 110/179 Đan_Khê_tâm_pháp tr.139: 38.8s, 959 ký tự | còn ~37 phút | [paddle#1] 138/178 Gia_giảm_thập_tam_phương tr.31: 17.3s, 378 ký tự | còn ~23 phút\n"}
+,{"stream_name":"stdout","time":6679.017895333,"data":"[ 82.0 phút] [paddle#0] 113/179 Đan_Khê_tâm_pháp tr.145: 36.9s, 963 ký tự | còn ~36 phút | [paddle#1] 145/178 Gia_giảm_thập_tam_phương tr.47: 17.0s, 374 ký tự | còn ~19 phút\n"}
+,{"stream_name":"stdout","time":6799.021082103,"data":"[ 84.0 phút] [paddle#0] 116/179 Đan_Khê_tâm_pháp tr.151: 37.8s, 953 ký tự | còn ~34 phút | [paddle#1] 151/178 Gia_giảm_thập_tam_phương tr.59: 19.9s, 376 ký tự | còn ~15 phút\n"}
+,{"stream_name":"stdout","time":6919.023735429,"data":"[ 86.0 phút] [paddle#0] 119/179 Đan_Khê_tâm_pháp tr.157: 36.9s, 954 ký tự | còn ~33 phút | [paddle#1] 157/178 Gia_giảm_thập_tam_phương tr.71: 23.8s, 518 ký tự | còn ~11 phút\n"}
+,{"stream_name":"stdout","time":7039.028092435,"data":"[ 88.0 phút] [paddle#0] 124/179 Gia_giảm_thập_tam_phương tr.4: 21.1s, 373 ký tự | còn ~30 phút | [paddle#1] 162/178 Gia_giảm_thập_tam_phương tr.81: 18.6s, 368 ký tự | còn ~9 phút\n"}
+,{"stream_name":"stdout","time":7159.031093235,"data":"[ 90.0 phút] [paddle#0] 125/179 Gia_giảm_thập_tam_phương tr.6: 21.8s, 424 ký tự | còn ~29 phút | [paddle#1] 169/178 Gia_giảm_thập_tam_phương tr.95: 20.1s, 381 ký tự | còn ~5 phút\n"}
+,{"stream_name":"stdout","time":7279.032478346,"data":"[ 92.0 phút] [paddle#0] 126/179 Gia_giảm_thập_tam_phương tr.8: 213.0s, 141 ký tự | còn ~30 phút | [paddle#1] 175/178 Gia_giảm_thập_tam_phương tr.107: 13.2s, 255 ký tự | còn ~2 phút\n"}
+,{"stream_name":"stdout","time":7399.029359037,"data":"[ 94.0 phút] [paddle#0] 133/179 Gia_giảm_thập_tam_phương tr.22: 20.0s, 379 ký tự | còn ~25 phút | [paddle#1] 178/178 Gia_giảm_thập_tam_phương tr.113: 1.2s, 0 ký tự | còn ~0 phút\n"}
+,{"stream_name":"stdout","time":7519.025911581,"data":"[ 96.0 phút] [paddle#0] 139/179 Gia_giảm_thập_tam_phương tr.34: 22.5s, 446 ký tự | còn ~22 phút | [paddle#1] 178/178 Gia_giảm_thập_tam_phương tr.113: 1.2s, 0 ký tự | còn ~0 phút\n"}
+,{"stream_name":"stdout","time":7639.030260818,"data":"[ 98.0 phút] [paddle#0] 145/179 Gia_giảm_thập_tam_phương tr.46: 19.8s, 393 ký tự | còn ~18 phút | [paddle#1] 178/178 Gia_giảm_thập_tam_phương tr.113: 1.2s, 0 ký tự | còn ~0 phút\n"}
+,{"stream_name":"stdout","time":7759.031732071,"data":"[100.0 phút] [paddle#0] 151/179 Gia_giảm_thập_tam_phương tr.58: 22.6s, 452 ký tự | còn ~15 phút | [paddle#1] 178/178 Gia_giảm_thập_tam_phương tr.113: 1.2s, 0 ký tự | còn ~0 phút\n"}
+,{"stream_name":"stdout","time":7879.033851539,"data":"[102.0 phút] [paddle#0] 157/179 Gia_giảm_thập_tam_phương tr.70: 20.0s, 450 ký tự | còn ~11 phút | [paddle#1] 178/178 Gia_giảm_thập_tam_phương tr.113: 1.2s, 0 ký tự | còn ~0 phút\n"}
+,{"stream_name":"stdout","time":7999.035510975,"data":"[104.0 phút] [paddle#0] 162/179 Gia_giảm_thập_tam_phương tr.80: 20.2s, 365 ký tự | còn ~9 phút | [paddle#1] 178/178 Gia_giảm_thập_tam_phương tr.113: 1.2s, 0 ký tự | còn ~0 phút\n"}
+,{"stream_name":"stdout","time":8119.038718542,"data":"[106.0 phút] [paddle#0] 168/179 Gia_giảm_thập_tam_phương tr.92: 18.6s, 402 ký tự | còn ~6 phút | [paddle#1] 178/178 Gia_giảm_thập_tam_phương tr.113: 1.2s, 0 ký tự | còn ~0 phút\n"}
+,{"stream_name":"stdout","time":8239.041511319,"data":"[108.0 phút] [paddle#0] 174/179 Gia_giảm_thập_tam_phương tr.104: 17.3s, 340 ký tự | còn ~3 phút | [paddle#1] 178/178 Gia_giảm_thập_tam_phương tr.113: 1.2s, 0 ký tự | còn ~0 phút\n"}
+,{"stream_name":"stdout","time":8299.226705662,"data":"Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7       85/88 trang  -- THIẾU 3 trang\n"}
+,{"stream_name":"stdout","time":8299.226748781,"data":"Đan_Khê_tâm_pháp                                   163/163 trang\n"}
+,{"stream_name":"stdout","time":8299.226755494,"data":"Gia_giảm_thập_tam_phương                           114/114 trang\n"}
+,{"stream_name":"stdout","time":8299.226760169,"data":"\n"}
+,{"stream_name":"stdout","time":8299.226764363,"data":"Kết quả: /kaggle/working/txt/*.txt và txt.zip. Thiếu trang (hết giờ / lỗi): *Add Input* = Output của phiên này rồi Run All lại, trang đã xong không chạy lại.\n"}
+,{"stream_name":"stderr","time":8302.632269521,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":8302.632336685,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":8302.827035672,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":8302.827082003,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":8303.68332029,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":8303.821590349,"data":"[NbConvertApp] Writing 2445240 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":8306.602458917,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":8307.296355733,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":8307.296389534,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":8307.296773383,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":8307.297019713,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":8307.297298496,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":8307.297532638,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":8307.297915164,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":8307.298169633,"data":"[NbConvertApp] Writing 423919 bytes to __results__.html\n"}
+]

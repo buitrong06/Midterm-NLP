@@ -1,0 +1,226 @@
+{
+  "runtime_packages": {
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "transformers": "4.57.6",
+    "accelerate": "1.16.0",
+    "huggingface_hub": "0.36.2"
+  },
+  "pipeline_version": "hymt1_5_dankhe_v2_speed_20",
+  "prompt_style": "hymt",
+  "glossary": {
+    "丹溪心法": "Đan Khê tâm pháp",
+    "朱丹溪": "Chu Đan Khê",
+    "朱震亨": "Chu Chấn Hanh",
+    "戴思恭": "Đới Tư Cung",
+    "金匱鉤玄": "Kim quỹ câu huyền",
+    "內經": "Nội kinh",
+    "中風": "trúng phong",
+    "陰虛": "âm hư",
+    "陰虚": "âm hư",
+    "陽虛": "dương hư",
+    "血虛": "huyết hư",
+    "氣虛": "khí hư",
+    "氣血": "khí huyết",
+    "痰": "đàm",
+    "濕熱": "thấp nhiệt",
+    "滋陰": "tư âm",
+    "清熱": "thanh nhiệt",
+    "化痰": "hóa đàm",
+    "四物湯": "Tứ vật thang",
+    "四君子湯": "Tứ quân tử thang",
+    "二陳湯": "Nhị trần thang",
+    "理中湯": "Lý trung thang",
+    "潤腸丸": "Nhuận tràng hoàn",
+    "人參": "Nhân sâm",
+    "人参": "Nhân sâm",
+    "甘草": "Cam thảo",
+    "黃連": "Hoàng liên",
+    "黃芩": "Hoàng cầm",
+    "黃柏": "Hoàng bá",
+    "當歸": "Đương quy",
+    "茯苓": "Phục linh",
+    "白朮": "Bạch truật",
+    "白术": "Bạch truật",
+    "半夏": "Bán hạ",
+    "生薑": "Sinh khương",
+    "乾薑": "Can khương",
+    "川芎": "Xuyên khung",
+    "白芍": "Bạch thược",
+    "附子": "Phụ tử",
+    "烏頭": "Ô đầu",
+    "麥門冬": "Mạch môn đông",
+    "麻子仁": "Ma tử nhân",
+    "吳茱萸": "Ngô thù du",
+    "桃仁": "Đào nhân",
+    "枳殼": "Chỉ xác",
+    "熟地": "Thục địa",
+    "芍藥": "Thược dược",
+    "生地": "Sinh địa",
+    "為末": "nghiền thành bột",
+    "爲末": "nghiền thành bột",
+    "錢": "tiền (đơn vị cổ)",
+    "兩": "lạng (đơn vị cổ)",
+    "水煎": "sắc với nước",
+    "蜜丸": "làm viên với mật"
+  },
+  "benchmark_cases": [
+    {
+      "id": "dankhe_title",
+      "book": "dan_khe_tam_phap_han",
+      "zh": "丹溪心法卷一",
+      "reference": "Đan Khê tâm pháp, quyển một.",
+      "concepts": [
+        [
+          "đan khê"
+        ],
+        [
+          "quyển một",
+          "quyển 1",
+          "quyển nhất"
+        ]
+      ]
+    },
+    {
+      "id": "dankhe_prevention",
+      "book": "dan_khe_tam_phap_han",
+      "zh": "與其救療於有疾之後,不若攝養於無疾之\n先",
+      "reference": "Thay vì cứu chữa sau khi đã mắc bệnh, chi bằng chăm sóc dưỡng sinh khi chưa mắc bệnh.",
+      "concepts": [
+        [
+          "bệnh"
+        ],
+        [
+          "chưa",
+          "trước",
+          "còn khỏe mạnh",
+          "khi còn khỏe mạnh",
+          "chưa mắc bệnh"
+        ],
+        [
+          "dưỡng",
+          "chăm sóc",
+          "phòng",
+          "giữ gìn"
+        ]
+      ]
+    },
+    {
+      "id": "dankhe_stroke",
+      "book": "dan_khe_tam_phap_han",
+      "zh": "中風,大率主血虛,有痰,治痰為先,次養血,行血",
+      "reference": "Trúng phong phần nhiều thuộc huyết hư, có đàm; trước trị đàm, sau dưỡng huyết, hành huyết.",
+      "concepts": [
+        [
+          "trúng phong",
+          "trúng gió"
+        ],
+        [
+          "huyết hư"
+        ],
+        [
+          "đàm",
+          "đờm"
+        ],
+        [
+          "huyết"
+        ]
+      ]
+    },
+    {
+      "id": "dankhe_formula_lichung",
+      "book": "dan_khe_tam_phap_han",
+      "zh": "人參,甘草,乾薑,白朮(等分)。 右剉每服五錢,水煎溫服。",
+      "reference": "Nhân sâm, Cam thảo, Can khương, Bạch truật (mỗi vị lượng bằng nhau); thái nhỏ, mỗi lần dùng năm tiền, sắc nước uống ấm.",
+      "concepts": [
+        [
+          "nhân sâm"
+        ],
+        [
+          "cam thảo"
+        ],
+        [
+          "bạch truật"
+        ],
+        [
+          "sắc",
+          "nấu"
+        ]
+      ],
+      "numbers": [
+        [
+          "5",
+          "năm"
+        ]
+      ]
+    },
+    {
+      "id": "dankhe_bachtruat",
+      "book": "dan_khe_tam_phap_han",
+      "zh": "白朮丸。 白朮(一兩),芍藥(半兩)。 冬月不用芍藥,",
+      "reference": "Bạch truật hoàn: Bạch truật một lạng, Thược dược nửa lạng. Mùa đông không dùng Thược dược.",
+      "concepts": [
+        [
+          "bạch truật"
+        ],
+        [
+          "thược"
+        ],
+        [
+          "mùa đông",
+          "tháng đông",
+          "mùa lạnh"
+        ]
+      ]
+    },
+    {
+      "id": "dankhe_nhuantrang",
+      "book": "dan_khe_tam_phap_han",
+      "zh": "潤\n腸丸。 能潤血燥大便不通。 麻子仁,當歸,桃仁,生地,枳殼(各一\n兩)。 右為末,蜜丸。",
+      "reference": "Nhuận tràng hoàn: chữa táo khô làm đại tiện không thông; Ma tử nhân, Đương quy, Đào nhân, Sinh địa, Chỉ xác (mỗi vị một lạng), tán bột làm hoàn với mật.",
+      "concepts": [
+        [
+          "nhuận tràng"
+        ],
+        [
+          "đại tiện",
+          "táo bón",
+          "đi ngoài",
+          "đi cầu"
+        ],
+        [
+          "mật",
+          "mật ong"
+        ],
+        [
+          "đương quy"
+        ]
+      ]
+    }
+  ],
+  "benchmark_min_pass": 5,
+  "top_p": 0.6,
+  "top_k": 20,
+  "seed": 42,
+  "worker_sha256": "85f70ce9f5cb543ce1d297e1678a5efe8ae6855bba0d4943c56f0851e7d446bf",
+  "model": "tencent/HY-MT1.5-7B",
+  "revision": "397085d46158ad0b437ffd74228499e8c2a35c76",
+  "system": "",
+  "user": "",
+  "examples": [],
+  "load_4bit": false,
+  "gpu_per_model": 2,
+  "batch": 4,
+  "weight_memory_gib": 12,
+  "max_new_tokens": 1600,
+  "retry_max_new_tokens": 2200,
+  "generation_timeout_s": 300,
+  "temperature": 0.7,
+  "output_version": "source_aware_v4",
+  "repetition_penalty": 1.05,
+  "chunk_chars": 300,
+  "context_chars": 0,
+  "chunk_version": "page_sentence_v3",
+  "source": "test_chuoi_zh",
+  "run_id": "b8eeb8c61490449f"
+}

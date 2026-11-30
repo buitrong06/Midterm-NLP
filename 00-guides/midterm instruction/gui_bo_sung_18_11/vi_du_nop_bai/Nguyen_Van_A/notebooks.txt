@@ -1,0 +1,3 @@
+OCR:  https://www.kaggle.com/code/nguyenvana/ocr-paddle-dpi300
+Dịch: https://www.kaggle.com/code/nguyenvana/dich-han-viet-prompt-v2
+Test: https://www.kaggle.com/code/nguyenvana/dich-test

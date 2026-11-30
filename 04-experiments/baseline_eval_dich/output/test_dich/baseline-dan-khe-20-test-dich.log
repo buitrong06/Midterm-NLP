@@ -1,0 +1,88 @@
+[{"stream_name":"stderr","time":7.230558278,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.230640909,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.230646646,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.230655894,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.815346477,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.815406477,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.81541333,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.815417977,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.401617264,"data":"Đã xác nhận 20 trang trong test_dich_zh\n"}
+,{"stream_name":"stdout","time":26.382356029,"data":"\u003e /usr/bin/python3 -m pip install -q -U transformers accelerate\n"}
+,{"stream_name":"stdout","time":26.382404314,"data":"\n"}
+,{"stream_name":"stderr","time":27.266332794,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":27.266364677,"data":"\n"}
+,{"stream_name":"stderr","time":27.266369196,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":100.034925347,"data":"Writing /kaggle/working/dich_worker.py\n"}
+,{"stream_name":"stdout","time":100.234406369,"data":"Đan_Khê_tâm_pháp__p2                                    719 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":100.388445118,"data":"Đan_Khê_tâm_pháp__p7                                    825 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":100.388495238,"data":"Đan_Khê_tâm_pháp__p18                                   139 ký tự -\u003e     1 đoạn\n"}
+,{"stream_name":"stdout","time":100.388503676,"data":"Đan_Khê_tâm_pháp__p24                                   959 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":100.388509426,"data":"Đan_Khê_tâm_pháp__p35                                   964 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":100.444935058,"data":"Đan_Khê_tâm_pháp__p40                                   959 ký tự -\u003e     5 đoạn\n"}
+,{"stream_name":"stdout","time":100.643986442,"data":"Đan_Khê_tâm_pháp__p51                                   954 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":100.644025995,"data":"Đan_Khê_tâm_pháp__p57                                   956 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":100.644032759,"data":"Đan_Khê_tâm_pháp__p69                                   962 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":100.686748034,"data":"Đan_Khê_tâm_pháp__p74                                   971 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":100.846851319,"data":"Đan_Khê_tâm_pháp__p85                                   950 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":100.846888581,"data":"Đan_Khê_tâm_pháp__p91                                   962 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":100.846894542,"data":"Đan_Khê_tâm_pháp__p102                                  905 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":100.846913022,"data":"Đan_Khê_tâm_pháp__p107                                  968 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":101.094655203,"data":"Đan_Khê_tâm_pháp__p118                                  964 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":101.094693358,"data":"Đan_Khê_tâm_pháp__p124                                  953 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":101.094699029,"data":"Đan_Khê_tâm_pháp__p135                                  971 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":101.094706214,"data":"Đan_Khê_tâm_pháp__p140                                  975 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":101.094710189,"data":"Đan_Khê_tâm_pháp__p151                                  954 ký tự -\u003e     4 đoạn\n"}
+,{"stream_name":"stdout","time":101.336341413,"data":"Đan_Khê_tâm_pháp__p163                                  317 ký tự -\u003e     2 đoạn\n"}
+,{"stream_name":"stdout","time":191.46388857,"data":"ZH: 本書簡介\n"}
+,{"stream_name":"stdout","time":191.463924045,"data":"本書簡介：\n"}
+,{"stream_name":"stdout","time":191.463939014,"data":"《丹溪心法》成書於元末明初，由朱震亨、戴思恭著，成書於西元1347年。這部叢書輯錄了朱丹溪的主要著作和他的私淑弟子戴思恭的一些著作。元·朱震亨著《丹溪心法》，凡書5卷。元·朱震亨著《醫學發明》，凡書1卷。元·朱震亨著《脈訣指掌》又名《脈訣指掌病式圖說》，凡書1卷。明·戴思恭錄《金匱鉤玄》，凡書3卷。明·戴思恭述《証治要訣》，凡書12卷。元·朱震亨著《活法機要》，凡書1卷。明·\n"}
+,{"stream_name":"stdout","time":191.463946946,"data":"VI: 本书简介：\n"}
+,{"stream_name":"stdout","time":191.463950571,"data":"《丹溪心法》成书于元末明初，由朱震亨、戴思恭著，成书于公元1347年。这部丛书辑录了朱丹溪的主要著作和他的私淑弟子戴思恭的一些著作。元代朱震亨著《丹溪心法》，共五卷。元代朱震亨著《医学发明》，共一卷。元代朱震亨著《脉诀指掌》又称《脉诀指掌病式图说》，共一卷。明代戴思恭录《金匮钩玄》，共三卷。明代戴思恭述《证治要诀》，共十二卷。元代朱震亨著《活法机要》，共一卷。明代戴思恭辑《证治要诀类方》，共四卷。附录有宋濂撰《故丹溪先生朱公石表辞》。戴九灵撰《丹溪翁传》。\n"}
+,{"stream_name":"stdout","time":191.463955532,"data":"\n"}
+,{"stream_name":"stdout","time":191.463958681,"data":"ZH: 《丹溪心法》並非朱氏手筆，而是由其門人根據丹翁先生平素所述及臨床治驗記錄整理纂輯成編的。書中首列十二經見証，不治已病治未病，亢則害承則制，審察病機無失氣宜，能合色脈可以萬全，治病必求於本等6篇醫論。而後以內科雜病為主，兼及外、婦、兒等科，先後分述百餘種病証，並逐一闡發其証治，是一本既有理論又有豐富臨床經驗的綜合性著作。\n"}
+,{"stream_name":"stdout","time":191.463964212,"data":"VI: 《丹溪心法》并非朱氏手笔，而是由其门人根据丹翁先生平素所述及临床治验记录整理纂辑而成的。书中首先列出十二经见证，包括“不治已病治未病”、“亢则害承则制”、“审察病机无失气宜”、“能合色脉可以万全”、“治病必求于本”等六篇医论。而后以内科杂病为主，兼及外科、妇科、儿科等科，先后分述百余种病证，并逐一阐发其证治，是一部既有理论又有丰富临床经验的综合性著作。\n"}
+,{"stream_name":"stdout","time":191.463976786,"data":"\n"}
+,{"stream_name":"stdout","time":311.484645373,"data":"[  2.0 phút]\n"}
+,{"stream_name":"stdout","time":311.48471688,"data":"[dich#0] 16/74 đoạn | còn ~5 phút\n"}
+,{"stream_name":"stdout","time":311.484724258,"data":"   ZH: 桂心,白朮(各一兩),豆豉,乾葛,杏仁,甘草(各半兩),枳實(去穰麩炒)。右㕮咀,每服四錢, 水一盞煎七分,食前服。三因\n"}
+,{"stream_name":"stdout","time":311.484729255,"data":"   VI: Cửu tâm, bạch术(各有壹兩), đậu chi, quánh葛, ấn仁,甘草(各有半兩), chích实(去穰麸炒)。右㕮咀, mỗi lần dùng bốn钱, nước một chén sắc còn bảy phần\n"}
+,{"stream_name":"stdout","time":431.487004983,"data":"[  4.0 phút]\n"}
+,{"stream_name":"stdout","time":431.487082151,"data":"[dich#0] 40/74 đoạn | còn ~3 phút\n"}
+,{"stream_name":"stdout","time":431.487088479,"data":"   ZH: 附錄，健忘者，此證皆由憂思過度損其心胞，以致神舍不清，遇事多忘，乃思慮過度，病在心脾，又云，思傷脾，亦令朝夕遺忘，治之以\n"}
+,{"stream_name":"stdout","time":431.487093474,"data":"   VI: Kết hợp, người quên lãng, các chứng này đều do lo nghĩ quá độ tổn thương tâm bào, khiến thần trí không thanh tịnh, gặp s\n"}
+,{"stream_name":"stdout","time":551.489288387,"data":"[  6.0 phút]\n"}
+,{"stream_name":"stdout","time":551.489326064,"data":"[dich#0] 64/74 đoạn | còn ~1 phút\n"}
+,{"stream_name":"stdout","time":551.489332476,"data":"   ZH: 牛膝,蓯蓉,附子,川椒(各四兩),地龍,木鱉子(各二兩),覆盆子,白附子,菟絲子,赤豆,南星,骨碎補,羌活,何首烏,狗脊\n"}
+,{"stream_name":"stdout","time":551.489338043,"data":"   VI: Nhục khí, Ưng tông, Phụ tử, Tứ hương tiêu (cada một 4 li), Độc lang, Mộc đế tử (cada một 2 li), Phù bồn tử, Bái phụ tử,\n"}
+,{"stream_name":"stdout","time":641.517933196,"data":"Đan_Khê_tâm_pháp__p2                               4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.517971511,"data":"Đan_Khê_tâm_pháp__p7                               4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.517978362,"data":"Đan_Khê_tâm_pháp__p18                              1/1 đoạn\n"}
+,{"stream_name":"stdout","time":641.517984043,"data":"Đan_Khê_tâm_pháp__p24                              4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.517989169,"data":"Đan_Khê_tâm_pháp__p35                              4/4 đoạn, 1 đoạn chạm MAX_NEW_TOKENS (có thể bị cụt)\n"}
+,{"stream_name":"stdout","time":641.517994756,"data":"Đan_Khê_tâm_pháp__p40                              5/5 đoạn\n"}
+,{"stream_name":"stdout","time":641.5179995,"data":"Đan_Khê_tâm_pháp__p51                              4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.518004118,"data":"Đan_Khê_tâm_pháp__p57                              4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.518008822,"data":"Đan_Khê_tâm_pháp__p69                              4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.518015064,"data":"Đan_Khê_tâm_pháp__p74                              4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.518038923,"data":"Đan_Khê_tâm_pháp__p85                              4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.51804444,"data":"Đan_Khê_tâm_pháp__p91                              4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.518048875,"data":"Đan_Khê_tâm_pháp__p102                             4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.518054242,"data":"Đan_Khê_tâm_pháp__p107                             4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.518071494,"data":"Đan_Khê_tâm_pháp__p118                             4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.518075402,"data":"Đan_Khê_tâm_pháp__p124                             4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.51807963,"data":"Đan_Khê_tâm_pháp__p135                             4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.518083291,"data":"Đan_Khê_tâm_pháp__p140                             4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.518086787,"data":"Đan_Khê_tâm_pháp__p151                             4/4 đoạn\n"}
+,{"stream_name":"stdout","time":641.51809029,"data":"Đan_Khê_tâm_pháp__p163                             2/2 đoạn\n"}
+,{"stream_name":"stdout","time":641.518093846,"data":"\n"}
+,{"stream_name":"stdout","time":641.518097274,"data":"Kết quả: /kaggle/working/test_dich/*.txt và test_dich.zip\n"}
+,{"stream_name":"stdout","time":641.518101618,"data":"Đã dịch đủ 20 trang, 76 đoạn.\n"}
+,{"stream_name":"stderr","time":644.42541472,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":644.42544622,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":644.565065005,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":644.565102015,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":645.320180696,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":645.410674621,"data":"[NbConvertApp] Writing 67779 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":648.079798301,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":648.666698322,"data":"[NbConvertApp] Writing 394357 bytes to __results__.html\n"}
+]

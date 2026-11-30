@@ -1,0 +1,18 @@
+{
+  "id": "trongbui06/translate-full-3-han-viet-books",
+  "title": "Translate Full 3 Han Viet Books",
+  "code_file": "2_dich_han_viet.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "machine_shape": "NvidiaTeslaT4",
+  "dataset_sources": [],
+  "kernel_sources": [
+    "trongbui06/ocr-voting-3-han-viet-books"
+  ],
+  "competition_sources": [],
+  "model_sources": []
+}

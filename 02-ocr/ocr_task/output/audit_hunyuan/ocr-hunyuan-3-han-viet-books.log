@@ -1,0 +1,102 @@
+[{"stream_name":"stderr","time":12.563808643,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.563853561,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.563860179,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.563865049,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.324836598,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.324899073,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.324905687,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.324909556,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":35.315191408,"data":"\u003e /usr/bin/python3 -m pip install -q -U \"transformers\u003e=4.57\" accelerate pypdfium2\n"}
+,{"stream_name":"stdout","time":35.315234365,"data":"\n"}
+,{"stream_name":"stderr","time":36.592205655,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":36.592260069,"data":"\n"}
+,{"stream_name":"stderr","time":36.592265316,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":52.239561105,"data":"Writing /kaggle/working/ocr_worker.py\n"}
+,{"stream_name":"stdout","time":53.280974873,"data":"Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7          88 trang\n"}
+,{"stream_name":"stdout","time":53.551837727,"data":"Đan_Khê_tâm_pháp                                     163 trang\n"}
+,{"stream_name":"stdout","time":54.019661579,"data":"Gia_giảm_thập_tam_phương                             114 trang\n"}
+,{"stream_name":"stdout","time":54.019721161,"data":"Tổng 365 trang, 2 GPU\n"}
+,{"stream_name":"stdout","time":54.064549431,"data":"Nạp lại 0 file kết quả cũ\n"}
+,{"stream_name":"stdout","time":174.290696627,"data":"[  2.0 phút] [hunyuan_layout#0] 2/2 Gia_giảm_thập_tam_phương tr.39: 22.3s, 1233 ký tự | còn ~0 phút | [hunyuan_layout#1] 1/1 Đan_Khê_tâm_pháp tr.55: 20.3s, 218 ký tự | còn ~0 phút\n"}
+,{"stream_name":"stdout","time":175.23335268,"data":"Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 — trang 30: 19 khung: 1.page, 2.para_title, 3.para_title, 4.paragraph, 5.paragraph, 6.paragraph, 7.paragraph, 8.paragraph, 9.paragraph, 10.paragraph, 11.paragraph, 12.paragraph, 13.paragraph, 14.paragraph, 15.paragraph, 16.para_title, 17.paragraph, 18.paragraph, 19.paragraph\n"}
+,{"stream_name":"stdout","time":175.571233893,"data":"Đan_Khê_tâm_pháp — trang 55: 3 khung: 1.header, 2.paragraph, 3.page\n"}
+,{"stream_name":"stdout","time":176.282260577,"data":"Gia_giảm_thập_tam_phương — trang 39: 16 khung: 1.paragraph, 2.paragraph, 3.paragraph, 4.paragraph, 5.paragraph, 6.paragraph, 7.paragraph, 8.paragraph, 9.paragraph, 10.paragraph, 11.paragraph, 12.paragraph, 13.paragraph, 14.paragraph, 15.paragraph, 16.paragraph\n"}
+,{"stream_name":"stdout","time":236.427126226,"data":"--- Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 — trang 1 (13.9s) ---\n"}
+,{"stream_name":"stdout","time":236.427193722,"data":"内托破毒湯治楊橋或破玉壞或破身仳殊頭破𦕨舊度天麻胡麻姜活独活生姜蜃膾掸阿凡荆芥萹荷廿麻川萬當為自事各五分草一升煑服\n"}
+,{"stream_name":"stdout","time":236.427215092,"data":"\n"}
+,{"stream_name":"stdout","time":236.427219693,"data":"治白寸虫症韶榴核皮忌鉄每君桉榔十曷丁六二十卯小人十五个茴六十花右各味散末水煮一夜飲\n"}
+,{"stream_name":"stdout","time":236.42722361,"data":"\n"}
+,{"stream_name":"stdout","time":356.581065848,"data":"[  2.0 phút] [hunyuan#0] 3/182 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.7: 36.5s, 735 ký tự | còn ~94 phút | [hunyuan#1] 3/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.8: 35.9s, 643 ký tự | còn ~106 phút\n"}
+,{"stream_name":"stdout","time":476.584165245,"data":"[  4.0 phút] [hunyuan#0] 7/182 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.15: 32.5s, 576 ký tự | còn ~95 phút | [hunyuan#1] 6/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.14: 30.3s, 554 ký tự | còn ~101 phút\n"}
+,{"stream_name":"stdout","time":596.584588805,"data":"[  6.0 phút] [hunyuan#0] 11/182 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.23: 16.8s, 189 ký tự | còn ~89 phút | [hunyuan#1] 9/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.20: 40.8s, 812 ký tự | còn ~102 phút\n"}
+,{"stream_name":"stdout","time":716.589175886,"data":"[  8.0 phút] [hunyuan#0] 14/182 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.29: 33.8s, 670 ký tự | còn ~92 phút | [hunyuan#1] 12/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.26: 35.0s, 647 ký tự | còn ~102 phút\n"}
+,{"stream_name":"stdout","time":836.594298741,"data":"[ 10.0 phút] [hunyuan#0] 17/182 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.35: 33.9s, 637 ký tự | còn ~91 phút | [hunyuan#1] 16/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.34: 34.0s, 616 ký tự | còn ~97 phút\n"}
+,{"stream_name":"stdout","time":956.593411977,"data":"[ 12.0 phút] [hunyuan#0] 21/182 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.43: 32.4s, 603 ký tự | còn ~88 phút | [hunyuan#1] 20/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.42: 25.9s, 408 ký tự | còn ~92 phút\n"}
+,{"stream_name":"stdout","time":1076.600106843,"data":"[ 14.0 phút] [hunyuan#0] 25/182 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.51: 36.1s, 660 ký tự | còn ~87 phút | [hunyuan#1] 24/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.50: 34.7s, 653 ký tự | còn ~90 phút\n"}
+,{"stream_name":"stdout","time":1196.597605825,"data":"[ 16.0 phút] [hunyuan#0] 28/182 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.57: 34.6s, 667 ký tự | còn ~85 phút | [hunyuan#1] 27/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.56: 32.5s, 576 ký tự | còn ~88 phút\n"}
+,{"stream_name":"stdout","time":1316.599750929,"data":"[ 18.0 phút] [hunyuan#0] 32/182 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.65: 33.9s, 602 ký tự | còn ~82 phút | [hunyuan#1] 31/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.64: 32.4s, 565 ký tự | còn ~85 phút\n"}
+,{"stream_name":"stdout","time":1436.601371129,"data":"[ 20.0 phút] [hunyuan#0] 35/182 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.71: 31.0s, 551 ký tự | còn ~81 phút | [hunyuan#1] 35/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.72: 32.2s, 569 ký tự | còn ~82 phút\n"}
+,{"stream_name":"stdout","time":1556.603360926,"data":"[ 22.0 phút] [hunyuan#0] 39/182 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.79: 32.6s, 556 ký tự | còn ~79 phút | [hunyuan#1] 39/181 Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7 tr.80: 32.0s, 508 ký tự | còn ~78 phút\n"}
+,{"stream_name":"stdout","time":1676.605643429,"data":"[ 24.0 phút] [hunyuan#0] 45/182 Đan_Khê_tâm_pháp tr.3: 29.8s, 749 ký tự | còn ~72 phút | [hunyuan#1] 45/181 Đan_Khê_tâm_pháp tr.4: 16.6s, 378 ký tự | còn ~71 phút\n"}
+,{"stream_name":"stdout","time":1796.608883061,"data":"[ 26.0 phút] [hunyuan#0] 49/182 Đan_Khê_tâm_pháp tr.11: 38.1s, 890 ký tự | còn ~70 phút | [hunyuan#1] 50/181 Đan_Khê_tâm_pháp tr.14: 38.5s, 976 ký tự | còn ~67 phút\n"}
+,{"stream_name":"stdout","time":1916.610155883,"data":"[ 28.0 phút] [hunyuan#0] 52/182 Đan_Khê_tâm_pháp tr.17: 38.8s, 943 ký tự | còn ~69 phút | [hunyuan#1] 54/181 Đan_Khê_tâm_pháp tr.22: 38.7s, 966 ký tự | còn ~65 phút\n"}
+,{"stream_name":"stdout","time":2036.611795304,"data":"[ 30.0 phút] [hunyuan#0] 55/182 Đan_Khê_tâm_pháp tr.23: 38.1s, 950 ký tự | còn ~68 phút | [hunyuan#1] 57/181 Đan_Khê_tâm_pháp tr.28: 40.0s, 961 ký tự | còn ~65 phút\n"}
+,{"stream_name":"stdout","time":2156.614856974,"data":"[ 32.0 phút] [hunyuan#0] 58/182 Đan_Khê_tâm_pháp tr.29: 39.4s, 946 ký tự | còn ~67 phút | [hunyuan#1] 60/181 Đan_Khê_tâm_pháp tr.34: 39.6s, 947 ký tự | còn ~64 phút\n"}
+,{"stream_name":"stdout","time":2276.617645646,"data":"[ 34.0 phút] [hunyuan#0] 62/182 Đan_Khê_tâm_pháp tr.37: 39.6s, 947 ký tự | còn ~65 phút | [hunyuan#1] 63/181 Đan_Khê_tâm_pháp tr.40: 40.4s, 956 ký tự | còn ~63 phút\n"}
+,{"stream_name":"stdout","time":2396.619223954,"data":"[ 36.0 phút] [hunyuan#0] 65/182 Đan_Khê_tâm_pháp tr.43: 38.3s, 996 ký tự | còn ~64 phút | [hunyuan#1] 66/181 Đan_Khê_tâm_pháp tr.46: 40.2s, 965 ký tự | còn ~62 phút\n"}
+,{"stream_name":"stdout","time":2516.621645006,"data":"[ 38.0 phút] [hunyuan#0] 68/182 Đan_Khê_tâm_pháp tr.49: 38.7s, 960 ký tự | còn ~63 phút | [hunyuan#1] 69/181 Đan_Khê_tâm_pháp tr.52: 40.3s, 938 ký tự | còn ~61 phút\n"}
+,{"stream_name":"stdout","time":2636.624095674,"data":"[ 40.0 phút] [hunyuan#0] 71/182 Đan_Khê_tâm_pháp tr.55: 38.4s, 960 ký tự | còn ~62 phút | [hunyuan#1] 72/181 Đan_Khê_tâm_pháp tr.58: 40.0s, 1008 ký tự | còn ~60 phút\n"}
+,{"stream_name":"stdout","time":2756.625147836,"data":"[ 42.0 phút] [hunyuan#0] 74/182 Đan_Khê_tâm_pháp tr.61: 37.5s, 945 ký tự | còn ~61 phút | [hunyuan#1] 75/181 Đan_Khê_tâm_pháp tr.64: 40.3s, 961 ký tự | còn ~59 phút\n"}
+,{"stream_name":"stdout","time":2876.628462604,"data":"[ 44.0 phút] [hunyuan#0] 78/182 Đan_Khê_tâm_pháp tr.69: 38.7s, 955 ký tự | còn ~58 phút | [hunyuan#1] 78/181 Đan_Khê_tâm_pháp tr.70: 39.6s, 950 ký tự | còn ~57 phút\n"}
+,{"stream_name":"stdout","time":2996.630836049,"data":"[ 46.0 phút] [hunyuan#0] 81/182 Đan_Khê_tâm_pháp tr.75: 39.8s, 962 ký tự | còn ~57 phút | [hunyuan#1] 81/181 Đan_Khê_tâm_pháp tr.76: 38.5s, 949 ký tự | còn ~56 phút\n"}
+,{"stream_name":"stdout","time":3116.634539607,"data":"[ 48.0 phút] [hunyuan#0] 84/182 Đan_Khê_tâm_pháp tr.81: 37.9s, 943 ký tự | còn ~55 phút | [hunyuan#1] 84/181 Đan_Khê_tâm_pháp tr.82: 38.2s, 956 ký tự | còn ~55 phút\n"}
+,{"stream_name":"stdout","time":3236.63582159,"data":"[ 50.0 phút] [hunyuan#0] 87/182 Đan_Khê_tâm_pháp tr.87: 40.6s, 950 ký tự | còn ~54 phút | [hunyuan#1] 87/181 Đan_Khê_tâm_pháp tr.88: 38.9s, 956 ký tự | còn ~53 phút\n"}
+,{"stream_name":"stdout","time":3356.640075322,"data":"[ 52.0 phút] [hunyuan#0] 90/182 Đan_Khê_tâm_pháp tr.93: 38.9s, 966 ký tự | còn ~53 phút | [hunyuan#1] 90/181 Đan_Khê_tâm_pháp tr.94: 38.1s, 988 ký tự | còn ~52 phút\n"}
+,{"stream_name":"stdout","time":3476.64018338,"data":"[ 54.0 phút] [hunyuan#0] 93/182 Đan_Khê_tâm_pháp tr.99: 39.4s, 962 ký tự | còn ~51 phút | [hunyuan#1] 93/181 Đan_Khê_tâm_pháp tr.100: 39.9s, 969 ký tự | còn ~50 phút\n"}
+,{"stream_name":"stdout","time":3596.642134793,"data":"[ 56.0 phút] [hunyuan#0] 96/182 Đan_Khê_tâm_pháp tr.105: 39.2s, 954 ký tự | còn ~50 phút | [hunyuan#1] 96/181 Đan_Khê_tâm_pháp tr.106: 39.3s, 949 ký tự | còn ~49 phút\n"}
+,{"stream_name":"stdout","time":3716.646072286,"data":"[ 58.0 phút] [hunyuan#0] 99/182 Đan_Khê_tâm_pháp tr.111: 40.1s, 950 ký tự | còn ~48 phút | [hunyuan#1] 100/181 Đan_Khê_tâm_pháp tr.114: 38.8s, 942 ký tự | còn ~47 phút\n"}
+,{"stream_name":"stdout","time":3836.650061253,"data":"[ 60.0 phút] [hunyuan#0] 102/182 Đan_Khê_tâm_pháp tr.117: 38.6s, 948 ký tự | còn ~46 phút | [hunyuan#1] 103/181 Đan_Khê_tâm_pháp tr.120: 39.1s, 950 ký tự | còn ~45 phút\n"}
+,{"stream_name":"stdout","time":3956.651122355,"data":"[ 62.0 phút] [hunyuan#0] 105/182 Đan_Khê_tâm_pháp tr.123: 38.5s, 959 ký tự | còn ~45 phút | [hunyuan#1] 106/181 Đan_Khê_tâm_pháp tr.126: 38.8s, 947 ký tự | còn ~44 phút\n"}
+,{"stream_name":"stdout","time":4076.652725595,"data":"[ 64.0 phút] [hunyuan#0] 109/182 Đan_Khê_tâm_pháp tr.131: 37.9s, 951 ký tự | còn ~43 phút | [hunyuan#1] 109/181 Đan_Khê_tâm_pháp tr.132: 38.3s, 967 ký tự | còn ~42 phút\n"}
+,{"stream_name":"stdout","time":4196.655812334,"data":"[ 66.0 phút] [hunyuan#0] 112/182 Đan_Khê_tâm_pháp tr.137: 38.9s, 948 ký tự | còn ~41 phút | [hunyuan#1] 112/181 Đan_Khê_tâm_pháp tr.138: 40.7s, 946 ký tự | còn ~40 phút\n"}
+,{"stream_name":"stdout","time":4316.659180211,"data":"[ 68.0 phút] [hunyuan#0] 115/182 Đan_Khê_tâm_pháp tr.143: 39.0s, 952 ký tự | còn ~39 phút | [hunyuan#1] 115/181 Đan_Khê_tâm_pháp tr.144: 39.5s, 943 ký tự | còn ~39 phút\n"}
+,{"stream_name":"stdout","time":4436.660972994,"data":"[ 70.0 phút] [hunyuan#0] 118/182 Đan_Khê_tâm_pháp tr.149: 38.5s, 950 ký tự | còn ~38 phút | [hunyuan#1] 118/181 Đan_Khê_tâm_pháp tr.150: 40.4s, 960 ký tự | còn ~37 phút\n"}
+,{"stream_name":"stdout","time":4556.663873557,"data":"[ 72.0 phút] [hunyuan#0] 121/182 Đan_Khê_tâm_pháp tr.155: 39.3s, 941 ký tự | còn ~36 phút | [hunyuan#1] 121/181 Đan_Khê_tâm_pháp tr.156: 39.9s, 940 ký tự | còn ~35 phút\n"}
+,{"stream_name":"stdout","time":4676.664365776,"data":"[ 74.0 phút] [hunyuan#0] 125/182 Đan_Khê_tâm_pháp tr.163: 16.5s, 316 ký tự | còn ~34 phút | [hunyuan#1] 124/181 Đan_Khê_tâm_pháp tr.162: 38.5s, 956 ký tự | còn ~34 phút\n"}
+,{"stream_name":"stdout","time":4796.668618886,"data":"[ 76.0 phút] [hunyuan#0] 130/182 Gia_giảm_thập_tam_phương tr.10: 23.2s, 377 ký tự | còn ~30 phút | [hunyuan#1] 130/181 Gia_giảm_thập_tam_phương tr.11: 23.3s, 384 ký tự | còn ~30 phút\n"}
+,{"stream_name":"stdout","time":4916.672025233,"data":"[ 78.0 phút] [hunyuan#0] 135/182 Gia_giảm_thập_tam_phương tr.20: 22.7s, 396 ký tự | còn ~27 phút | [hunyuan#1] 135/181 Gia_giảm_thập_tam_phương tr.21: 21.5s, 381 ký tự | còn ~26 phút\n"}
+,{"stream_name":"stdout","time":5036.671895242,"data":"[ 80.0 phút] [hunyuan#0] 140/182 Gia_giảm_thập_tam_phương tr.30: 23.2s, 401 ký tự | còn ~24 phút | [hunyuan#1] 140/181 Gia_giảm_thập_tam_phương tr.31: 22.3s, 401 ký tự | còn ~23 phút\n"}
+,{"stream_name":"stdout","time":5156.675321154,"data":"[ 82.0 phút] [hunyuan#0] 146/182 Gia_giảm_thập_tam_phương tr.42: 19.3s, 304 ký tự | còn ~20 phút | [hunyuan#1] 146/181 Gia_giảm_thập_tam_phương tr.43: 20.5s, 300 ký tự | còn ~20 phút\n"}
+,{"stream_name":"stdout","time":5276.677741906,"data":"[ 84.0 phút] [hunyuan#0] 151/182 Gia_giảm_thập_tam_phương tr.52: 26.0s, 469 ký tự | còn ~17 phút | [hunyuan#1] 151/181 Gia_giảm_thập_tam_phương tr.53: 24.3s, 362 ký tự | còn ~17 phút\n"}
+,{"stream_name":"stdout","time":5396.680623303,"data":"[ 86.0 phút] [hunyuan#0] 156/182 Gia_giảm_thập_tam_phương tr.62: 24.6s, 440 ký tự | còn ~14 phút | [hunyuan#1] 156/181 Gia_giảm_thập_tam_phương tr.63: 23.5s, 416 ký tự | còn ~14 phút\n"}
+,{"stream_name":"stdout","time":5516.681969554,"data":"[ 88.0 phút] [hunyuan#0] 160/182 Gia_giảm_thập_tam_phương tr.70: 23.7s, 451 ký tự | còn ~12 phút | [hunyuan#1] 161/181 Gia_giảm_thập_tam_phương tr.73: 25.0s, 453 ký tự | còn ~11 phút\n"}
+,{"stream_name":"stdout","time":5636.684408958,"data":"[ 90.0 phút] [hunyuan#0] 166/182 Gia_giảm_thập_tam_phương tr.82: 20.3s, 351 ký tự | còn ~9 phút | [hunyuan#1] 166/181 Gia_giảm_thập_tam_phương tr.83: 28.9s, 401 ký tự | còn ~8 phút\n"}
+,{"stream_name":"stdout","time":5756.686988524,"data":"[ 92.0 phút] [hunyuan#0] 171/182 Gia_giảm_thập_tam_phương tr.92: 23.5s, 418 ký tự | còn ~6 phút | [hunyuan#1] 171/181 Gia_giảm_thập_tam_phương tr.93: 22.4s, 415 ký tự | còn ~5 phút\n"}
+,{"stream_name":"stdout","time":5876.690519484,"data":"[ 94.0 phút] [hunyuan#0] 176/182 Gia_giảm_thập_tam_phương tr.102: 23.1s, 376 ký tự | còn ~3 phút | [hunyuan#1] 176/181 Gia_giảm_thập_tam_phương tr.103: 23.2s, 380 ký tự | còn ~3 phút\n"}
+,{"stream_name":"stdout","time":5996.676746761,"data":"[ 96.0 phút] [hunyuan#0] 181/182 Gia_giảm_thập_tam_phương tr.112: 15.0s, 185 ký tự | còn ~1 phút | [hunyuan#1] 181/181 Gia_giảm_thập_tam_phương tr.113: 6.0s, 18 ký tự | còn ~0 phút\n"}
+,{"stream_name":"stdout","time":6116.678449596,"data":"[ 98.0 phút] [hunyuan#0] 181/182 Gia_giảm_thập_tam_phương tr.112: 15.0s, 185 ký tự | còn ~1 phút | [hunyuan#1] 181/181 Gia_giảm_thập_tam_phương tr.113: 6.0s, 18 ký tự | còn ~0 phút\n"}
+,{"stream_name":"stdout","time":6236.682698378,"data":"[100.0 phút] [hunyuan#0] 181/182 Gia_giảm_thập_tam_phương tr.112: 15.0s, 185 ký tự | còn ~1 phút | [hunyuan#1] 181/181 Gia_giảm_thập_tam_phương tr.113: 6.0s, 18 ký tự | còn ~0 phút\n"}
+,{"stream_name":"stdout","time":6296.854327276,"data":"Bổ_di_chân_truyền_y_học_nguyên_lưu_-_quyển_7       88/88 trang\n"}
+,{"stream_name":"stdout","time":6296.854379994,"data":"Đan_Khê_tâm_pháp                                   163/163 trang\n"}
+,{"stream_name":"stdout","time":6296.854386216,"data":"Gia_giảm_thập_tam_phương                           113/114 trang  -- THIẾU 1 trang\n"}
+,{"stream_name":"stdout","time":6296.85439113,"data":"\n"}
+,{"stream_name":"stdout","time":6296.854395434,"data":"Kết quả: /kaggle/working/txt/*.txt và txt.zip. Thiếu trang (hết giờ / lỗi): *Add Input* = Output của phiên này rồi Run All lại, trang đã xong không chạy lại.\n"}
+,{"stream_name":"stderr","time":6296.897143208,"data":"The following object was still open and will be closed now: \u003cPdfDocument 0x78f34c542f90 from '/kaggle/input/datasets/trongbui06/raw-books-pdf/Gia giam thap tam phuong.pdf'\u003e\n"}
+,{"stream_name":"stderr","time":6296.897719571,"data":"The following object was still open and will be closed now: \u003cPdfDocument 0x78f34ca45cd0 from '/kaggle/input/datasets/trongbui06/raw-books-pdf/Dan Khe tam phap.pdf'\u003e\n"}
+,{"stream_name":"stderr","time":6296.899130088,"data":"The following object was still open and will be closed now: \u003cPdfDocument 0x78f34ca47ce0 from '/kaggle/input/datasets/trongbui06/raw-books-pdf/Bo di chan truyen y hoc nguyen luu - quyen 7.pdf'\u003e\n"}
+,{"stream_name":"stderr","time":6299.886522332,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6299.886560966,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6300.113537812,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6300.113575902,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6301.060876626,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":6301.221745828,"data":"[NbConvertApp] Writing 2485086 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":6303.936131559,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6304.66714011,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":6304.667165803,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6304.667569344,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6304.668121112,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6304.668344723,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6304.668634759,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6304.66883586,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6304.669413361,"data":"[NbConvertApp] Writing 450952 bytes to __results__.html\n"}
+]

@@ -1,0 +1,24 @@
+{
+  "worker_seconds": 4151.8,
+  "generation_seconds": {
+    "initial": 600.1,
+    "retry": 3402.4
+  },
+  "completed_generation_calls": {
+    "initial_batch_4": 7,
+    "retry_batch_1": 63,
+    "retry_batch_3": 20,
+    "retry_batch_4": 15,
+    "retry_batch_2": 7,
+    "initial_batch_1": 1,
+    "initial_batch_2": 1
+  },
+  "oom_fallbacks": 0,
+  "source": "txt",
+  "requested_batch": 4,
+  "extra_passes": 1,
+  "attempted": 465,
+  "accepted": 457,
+  "total": 465,
+  "notebook_seconds": 4292.9
+}

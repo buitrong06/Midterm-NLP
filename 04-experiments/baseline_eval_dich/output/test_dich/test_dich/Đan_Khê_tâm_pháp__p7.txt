@@ -1,0 +1,20 @@
+Nhưng dù như thế nào, trước khi có một chuẩn mực xuất hiện, tất cả những điều này chỉ là cách chữa bệnh tạm thời mà không triệt để, sẽ gây ra sự hỗn loạn về ký tự nhiều hơn nữa. Mọi người hoặc các nhà phát triển font chữ chắc chắn vẫn phải thực hiện việc di chuyển, tốn kém và mất thời gian.
+
+Đối với việc xử lý các chữ古難字（gǔ nán zì） trong y học cổ truyền, chúng tôi đã đề xuất phương pháp sau:
+
+Chúng ta cần chuyển đổi hơn 4000 chữ古難字（gǔ nán zì） thành Unicode và tạo ra hình ảnh cho chúng.
+1. Sử dụng Unicode cho các ký tự từ 0x8140 đến 0x8DFE và từ 0x8E40 đến 0xA0FE.
+2. Nếu không tồn tại trong Unicode, sử dụng hình ảnh từ chuẩn CNS hoặc tự tạo hình ảnh.
+
+Vấn đề thiếu hụt ký tự:
+
+Một số chữ古難字（gǔ nán zì） chưa được bao gồm trong Unicode, do đó cần sử dụng hình ảnh từ chuẩn CNS hoặc tự tạo hình ảnh để đảm bảo tính chính xác và đồng nhất trong quá trình sử dụng.
+
+Do thiếu mã ký tự, nhiều ký tự thuộc loại không có kích thước cố định và định dạng phức tạp. Để thống nhất quản lý, chúng ta sẽ sử dụng hình ảnh để chuyển đổi và lưu trữ dưới dạng mã nội thư mục gốc của ký tự. Sau này, chương trình sẽ đọc mã nội thư mục gốc, truy xuất hình ảnh từ Database và hiển thị. Hệ thống này sử dụng mã Unicode gồm 4112 ký tự, cụ thể như sau:
+- Mã Unicode 4 chữ số không cần hình ảnh (2181 ký tự)
+- Mã Unicode 5 chữ số cho tất cả các ký tự trong thư mục (227 ký tự)
+- Ký tự tự chế do không tìm thấy mã Unicode (1704 ký tự)
+
+Bước 3: Hệ thống sử dụng Java Zhcode để chuyển mã giữa chữ Hán giản thể và chữ Hán truyền thống, nhưng chỉ có khoảng từ 0xA140 đến 0xF9FE của mã Đại ngũ tự có thể được đối ứng hoàn chỉnh, trong khi các đoạn tự tạo của người dùng không thể đối ứng. Để hệ thống có thể đối ứng được, cần kết hợp với Win32API và thư viện DLL bên ngoài cùng với JNI để xử lý hiệu quả các đoạn này. Ngoài ra, để giúp người dùng tìm kiếm các ký tự cần thiết nhanh chóng, chúng ta đã xây dựng chỉ mục chính cho khoảng 2000 ký tự thường dùng, và liên kết từ từ khóa với nội dung tương ứng của nó. Nếu từ khóa người dùng nhập không tồn tại trong chỉ mục này, hệ thống sẽ ngay lập tức chuyển sang chế độ tìm kiếm động và tái tạo chỉ mục mới.
+
+Chúng tôi chân thành mong muốn có thể xây dựng một nền tảng đọc trực tuyến miễn phí, cho phép mọi người có thể tiếp cận và tìm kiếm các tác phẩm y học cổ truyền qua nhiều cách như đọc tại chỗ trực tuyến, tra cứu trực tuyến hoặc tải về in ra để nghiên cứu kỹ lưỡng. Điều này sẽ giúp mọi người có thể gần gũi với kinh nghiệm quý giá và tinh hoa của nhiều thế hệ tiền nhân trong lịch sử Trung Quốc, để những kinh nghiệm đó không còn giống như một giọt nước đổ vào dòng sông lịch sử nhân loại hay một sợi tóc đặt giữa vạn cổ hư không, mà là... có thể truyền thừa lại cho thế hệ sau này!

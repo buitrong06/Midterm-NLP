@@ -1,0 +1,358 @@
+% !TeX program = xelatex
+% Biên dịch hai lần bằng XeLaTeX từ thư mục chứa tệp này.
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\setsansfont{Calibri}
+\setmonofont{Consolas}[Scale=MatchLowercase]
+\newfontfamily\hanfont{SimSun}
+\newcommand{\han}[1]{{\hanfont #1}}
+\usepackage[a4paper,top=24mm,bottom=23mm,left=23mm,right=23mm,headheight=15pt]{geometry}
+\usepackage{array,booktabs,longtable,graphicx,xcolor,hyperref,fancyhdr}
+\definecolor{ink}{HTML}{17324A}
+\definecolor{muted}{HTML}{43596C}
+\definecolor{pending}{HTML}{903C16}
+\definecolor{ruleline}{HTML}{C4D1DD}
+\definecolor{flowfill}{HTML}{EDF3F7}
+\hypersetup{unicode,colorlinks=true,linkcolor=ink,urlcolor=ink,pdftitle={Báo cáo đồ án giữa kỳ NLP - Nhóm CV07},pdfauthor={Nhóm CV07}}
+\renewcommand{\contentsname}{Mục lục}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcolumntype{R}[1]{>{\raggedleft\arraybackslash}p{#1}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt}
+\setlength{\LTpre}{5pt}
+\setlength{\LTpost}{7pt}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.20}
+\setcounter{tocdepth}{1}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily\color{muted} Nhóm CV07}
+\fancyhead[R]{\small\sffamily\color{muted} Nhập môn Xử lý ngôn ngữ tự nhiên}
+\fancyfoot[C]{\small\thepage}
+\newcommand{\todo}[1]{\par\smallskip{\color{pending}\textbf{[CHỜ BỔ SUNG]}}\enspace #1\par\smallskip}
+\newcommand{\flowbox}[1]{\fcolorbox{ruleline}{flowfill}{\parbox[c][14mm][c]{.15\linewidth}{\centering\small\sffamily #1}}}
+\newcommand{\artifact}[1]{\texttt{\small #1}}
+\newcommand{\spacerequired}[1]{\par\ifdim\dimexpr\pagegoal-\pagetotal\relax<#1\relax\expandafter\newpage\fi}
+\setlength{\emergencystretch}{2em}
+\begin{document}
+\begin{titlepage}
+  \thispagestyle{empty}
+  {\sffamily\bfseries\color{ink} TRƯỜNG ĐẠI HỌC KHOA HỌC TỰ NHIÊN\par}
+  {\sffamily\color{muted} Nhập môn Xử lý ngôn ngữ tự nhiên \enspace / \enspace Lớp 24A01\par}
+  \vspace{14mm}
+  {\color{ruleline}\hrule height 1pt}
+  \vspace{7mm}
+  {\sffamily\bfseries\color{ink}\LARGE Báo cáo đồ án giữa kỳ\par}
+  \vspace{4mm}
+  {\sffamily\bfseries\Huge Xây dựng ngữ liệu song song Hán–Việt từ sách y học cổ truyền Việt Nam\par}
+  \vspace{9mm}
+  {\sffamily\bfseries\color{ink} NHÓM CV07\par}
+  Bùi Nguyễn Đức Trọng · Nguyễn Chánh Chương\par
+  Phạm Hữu Nam · Huỳnh Chí Tôn\par
+  \vspace{9mm}
+  {\small\color{muted} Bản dự thảo ngày 29/11/2026. Các mục chờ bổ sung ghi rõ dữ liệu hoặc minh chứng cần hoàn thiện.\par}
+  \vspace{10mm}
+  \tableofcontents
+\end{titlepage}
+\setcounter{page}{1}
+
+
+\section{Quy trình và lý do lựa chọn}
+
+Nhóm xử lý 10 cuốn với 1.233 trang PDF. Ba nguồn OCR là \textbf{HunyuanOCR}, \textbf{PaddleOCR‑VL} và \textbf{API CLC}. Nhóm giữ shard gốc theo model và theo trang để có thể thay quy tắc voting trên cùng đầu vào. Ba sách của Trọng đã được xử lý trong các lượt Hunyuan khoảng \textbf{1 giờ 45 phút}, Paddle \textbf{2 giờ 18 phút}, CLC \textbf{1 giờ 3 phút}. Lượt voting ba sách mất dưới một phút. Log OCR của ba sách (\texttt{sources}) · Log voting (\texttt{voting.log}) Worker Hunyuan và Paddle lưu cùng giá trị mặc định: render PDF ở 200 DPI, chuyển RGB và giới hạn cạnh dài ở 1.600 px.
+
+\begin{itemize}
+\item \textbf{Voting mặc định B0.} Loại đầu ra rỗng, chạm trần sinh hoặc có tỷ lệ lặp trên 0,30. Khi còn đủ ba nguồn, chuẩn hóa ký tự rồi lấy chuỗi có tổng khoảng cách chỉnh sửa nhỏ nhất làm trục. Căn hai chuỗi còn lại vào trục để bỏ phiếu, giữ chữ của trục ở vị trí hòa. Thứ tự ưu tiên \texttt{Hunyuan \ensuremath{\rightarrow} CLC \ensuremath{\rightarrow} Paddle} dùng khi hòa ở bước chọn trục hoặc chỉ có hai nguồn hợp lệ. Nếu chỉ còn một nguồn, giữ kết quả đó.
+\item \textbf{Voting được chọn \texttt{low-agreement}.} Tính trục và độ đồng ý của B0 trước. Với đúng ba nguồn hợp lệ, độ đồng ý dưới \textbf{55\%} và trục gốc là CLC hoặc Paddle, căn lại theo Hunyuan rồi để \textbf{cả ba model bỏ phiếu lại}. Chọn quy tắc này vì có CER thấp nhất trên dev và mức giảm lặp lại trên tập test. Phần 4 trình bày các trang xấu đi và giới hạn của phép đo. Mã và kết quả đối chứng (\texttt{CV07\_\allowbreak{}submission\_\allowbreak{}OCR (1).zip}) · Output voting đã chọn (\texttt{low\_\allowbreak{}agreement\_\allowbreak{}final.zip})
+\item \textbf{Dịch HY‑MT v2.} Dùng \texttt{tencent/\allowbreak{}HY-MT1.5-7B}, checkpoint \texttt{397085d461\allowbreak{}58ad0b437f\allowbreak{}fd74228499\allowbreak{}e8c2a35c76}, FP16 trên T4 ×2, \texttt{BATCH = 4}, chia đoạn khoảng 300 ký tự, \texttt{temperature = 0,7}, \texttt{top\_\allowbreak{}p = 0,6}, \texttt{top\_\allowbreak{}k = 20}, seed 42. Prompt và bảng thuật ngữ yêu cầu giữ tên riêng, số lượng và đơn vị gốc. Bộ lọc đánh dấu đoạn rỗng, cụt, quá ngắn, rò chữ Hán hoặc có lời dẫn. Đoạn lỗi được thử lại với prompt sửa lỗi. Chọn HY‑MT v2 theo đối chiếu 20 trang ở mục 3. Cấu hình batch 4 đã chạy đủ hai lượt 20 trang mà không phải hạ batch vì thiếu VRAM. Notebook và hướng dẫn chạy cuối (\texttt{final-run.zip})
+\item \textbf{Hai lượt chấm dịch.} \texttt{test\_\allowbreak{}dich} nhận chữ Hán tham chiếu. \texttt{test\_\allowbreak{}chuoi} nhận chữ Hán từ voting cho cùng 161 trang Đan Khê. Dùng cùng cấu hình dịch và cùng bản tham chiếu Việt để chấm. Khi đối chiếu bản \texttt{low-agreement} với bản bàn giao cũ, Đan Khê chỉ khác ở trang 1. Cả 161 trang dùng cho \texttt{test\_\allowbreak{}chuoi} có cùng nội dung chữ Hán trong hai bản voting. Voting cuối (\texttt{low\_\allowbreak{}agreement\_\allowbreak{}final.zip}) · Input 161 trang từ voting (\texttt{low\_\allowbreak{}agreement\_\allowbreak{}test\_\allowbreak{}chuoi\_\allowbreak{}input.zip})
+\end{itemize}
+
+\todo{Xác nhận tham số render của CLC và các phiên khác, điền thời gian theo từng sách và trạng thái của các lượt OCR, dịch do các thành viên khác phụ trách. Thêm link các notebook đã chạy và kiểm tra quyền xem cho giảng viên.}
+
+\begin{figure}[htbp]
+\centering
+\flowbox{Ảnh scan\\và tiền xử lý}\hfill $\to$ \hfill
+\flowbox{OCR đa mô hình\\và shard theo trang}\hfill $\to$ \hfill
+\flowbox{Voting\\low-agreement}\hfill $\to$ \hfill
+\flowbox{Chuẩn bị văn bản\\và chia đoạn}\hfill $\to$ \hfill
+\flowbox{Dịch HY-MT v2\\và kiểm tra}\par
+\caption{Quy trình tạo bản dịch từ ảnh scan. Lượt \texttt{test\_dich} dùng chữ Hán tham chiếu ở bước chuẩn bị văn bản.}
+\end{figure}
+
+\section{Kết quả OCR và voting}
+
+\subsection{Độ phủ và CER theo sách}
+
+Bản \texttt{low-agreement} có \textbf{1.231/1.233 trang có bản ghi và có văn bản}. Gia giảm thiếu bản voting ở trang 113 và 114 do không còn đầu ra hợp lệ sau khi lọc. Trang 113 có tham chiếu rỗng sau khi chuẩn hóa. Trang 114 có 28 ký tự tham chiếu và chịu đủ 28 lỗi. Để tính CER, thực hiện NFKC, đổi phồn thể sang giản thể, loại dấu câu, ký hiệu và khoảng trắng. CER toàn tập lấy tổng số lỗi chia cho tổng số ký tự tham chiếu. Số lỗi mỗi trang được giới hạn ở độ dài tham chiếu. Bỏ các trang có tham chiếu rỗng sau chuẩn hóa.
+
+\begingroup\small\renewcommand{\arraystretch}{1.08}
+\begin{longtable}{@{}L{0.405\linewidth}R{0.123\linewidth}R{0.105\linewidth}R{0.13\linewidth}R{0.139\linewidth}@{}}
+\caption{Độ phủ và CER của bản voting theo sách.}\\
+\toprule
+\textbf{Sách} & \textbf{Trang có vote / phân công} & \textbf{Trang tính CER} & \textbf{CER bản bàn giao cũ} & \textbf{CER low-agreement} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Sách} & \textbf{Trang có vote / phân công} & \textbf{Trang tính CER} & \textbf{CER bản bàn giao cũ} & \textbf{CER low-agreement} \\
+\midrule
+\endhead
+\midrule\endfoot
+\bottomrule\endlastfoot
+Bổ di chân truyền y học nguyên lưu, quyển 7 & 88/88 & 73 & 44,75\% & \textbf{35,62\%} \\
+Gia giảm thập tam phương & 112/114 & 112 & 10,12\% & 10,00\% \\
+Hoạt thế lương phương & 101/101 & 100 & 13,35\% & 13,05\% \\
+Kinh trị phụ nhân tiểu nhi chư chứng tổng lược & 85/85 & 84 & 29,82\% & 29,14\% \\
+Thiên kim bảo yếu & 211/211 & 211 & 1,06\% & 1,48\% \\
+Tân san phổ tế lương phương & 124/124 & 124 & 7,47\% & 8,33\% \\
+Tĩnh Vân Trai tập nghiệm phương & 123/123 & 123 & 21,39\% & 21,15\% \\
+Y học thuyết nghi & 139/139 & 138 & 7,13\% & 6,88\% \\
+Đan Khê tâm pháp & 163/163 & 162 & 0,29\% & \textbf{0,29\%} \\
+Đậu trúng tạp chứng & 85/85 & 84 & 22,45\% & 22,91\% \\
+\textbf{Toàn tập} & \textbf{1.231/1.233} & \textbf{1.211} & \textbf{12,9521\%} & \textbf{12,2425\%} \\
+\end{longtable}
+\endgroup
+
+Nhóm tái lập \texttt{low-agreement} trên cùng shard và golden, thu được \textbf{57.761 lỗi trên 471.807 ký tự} và đối chiếu khớp cả 1.231 bản ghi trong gói vote mới. So với B0 tái lập (\textbf{12,9502\%}), CER toàn tập giảm \textbf{0,7077 điểm phần trăm}. So với bản bàn giao cũ, giảm \textbf{0,7096 điểm phần trăm}. Ba sách Thiên kim, Tân san và Đậu trúng có CER cao hơn bản bàn giao cũ. Gói shard và mã tái lập (\texttt{CV07\_\allowbreak{}submission\_\allowbreak{}OCR (1).zip}) · Gói vote cuối (\texttt{low\_\allowbreak{}agreement\_\allowbreak{}final.zip})
+
+\subsection{So model trên cùng tập trang}
+
+Trong B0, bảng đối chiếu trên \textbf{1.194 trang có đủ ba nguồn hợp lệ và có tham chiếu} cho CER \textbf{11,60\% Hunyuan}, \textbf{18,86\% Paddle}, \textbf{24,50\% CLC}, \textbf{12,79\% voting}. Tỷ lệ đồng ý trung bình theo trang của B0 là \textbf{73,86\%}. Trên tập chung, Hunyuan có CER thấp nhất trong ba model riêng lẻ. Hai nguồn còn lại vẫn có thể bổ sung ký tự đúng mà Hunyuan đọc sai. Chữ Hán tham chiếu được tạo bằng HunyuanOCR, nên các vị trí bất đồng cần kiểm chứng với ảnh gốc. Bảng \texttt{doi\_\allowbreak{}chieu/\allowbreak{}baseline/\allowbreak{}common.csv} trong gói CV07 (\texttt{CV07\_\allowbreak{}submission\_\allowbreak{}OCR (1).zip})
+
+\begingroup\small\renewcommand{\arraystretch}{1.08}
+\begin{longtable}{@{}L{0.155\linewidth}R{0.09\linewidth}R{0.105\linewidth}R{0.105\linewidth}R{0.093\linewidth}R{0.153\linewidth}R{0.15\linewidth}@{}}
+\caption{CER trên tập trang chung và độ đồng ý của voting cuối.}\\
+\toprule
+\textbf{Sách} & \textbf{Trang chung} & \textbf{Hunyuan} & \textbf{Paddle} & \textbf{CLC} & \textbf{Vote low-agreement} & \textbf{Đồng ý cuối} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Sách} & \textbf{Trang chung} & \textbf{Hunyuan} & \textbf{Paddle} & \textbf{CLC} & \textbf{Vote low-agreement} & \textbf{Đồng ý cuối} \\
+\midrule
+\endhead
+\midrule\endfoot
+\bottomrule\endlastfoot
+Bổ di & 70 & 33,63\% & 49,44\% & 88,11\% & 34,41\% & 25,72\% \\
+Gia giảm & 111 & 9,34\% & 18,82\% & 18,33\% & 9,94\% & 75,80\% \\
+Hoạt thế & 98 & 12,71\% & 24,98\% & 21,60\% & 13,04\% & 71,46\% \\
+Kinh trị & 83 & 28,15\% & 47,28\% & 50,18\% & 29,14\% & 44,03\% \\
+Thiên kim & 206 & 1,44\% & 3,51\% & 2,95\% & 1,48\% & 95,10\% \\
+Tân san & 123 & 7,29\% & 13,35\% & 17,31\% & 8,33\% & 81,25\% \\
+Tĩnh Vân Trai & 121 & 20,38\% & 30,75\% & 37,00\% & 21,13\% & 58,16\% \\
+Y học thuyết nghi & 137 & 6,47\% & 10,38\% & 17,07\% & 6,88\% & 82,70\% \\
+Đan Khê & 162 & 0,31\% & 0,48\% & 4,96\% & 0,29\% & 95,67\% \\
+Đậu trúng & 83 & 22,13\% & 31,69\% & 31,90\% & 22,90\% & 62,76\% \\
+\textbf{Toàn tập} & \textbf{1.194} & \textbf{11,60\%} & \textbf{18,86\%} & \textbf{24,50\%} & \textbf{12,08\%} & \textbf{74,27\%} \\
+\end{longtable}
+\endgroup
+
+CER toàn tập của bảng trên dùng 470.395 ký tự tham chiếu. Cột đồng ý lấy trung bình trên các trang có kết quả vote trong mỗi sách. Trường hợp chỉ có một nguồn hợp lệ được tính đồng ý 100\% theo quy ước của notebook. Đọc cột này cùng số trang có đủ nguồn để đánh giá mức đồng thuận giữa các model.
+
+\subsection{Kiểm ảnh và phân tích lỗi}
+
+Mẫu kiểm tay của \textbf{bản bàn giao trước khi đổi quy tắc} gồm 20 vị trí Bổ di và 10 vị trí Gia giảm. Kết quả là \textbf{9 voting đúng, 9 tham chiếu đúng, 11 cả hai sai, 1 không rõ}. Mẫu lấy từ các vị trí bất đồng, vì vậy số đếm chỉ mô tả mẫu đó. CSV kiểm tay bản bàn giao (\texttt{kiem\_\allowbreak{}tay.csv})
+
+\begingroup\small
+\begin{longtable}{@{}L{0.39\linewidth}L{0.57\linewidth}@{}}
+\caption{Ví dụ đối chiếu mắt đọc với kết quả OCR trên bản bàn giao trước.}\\
+\toprule
+\textbf{Ví dụ đã kiểm ảnh trên bản bàn giao} & \textbf{Nhận xét} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Ví dụ đã kiểm ảnh trên bản bàn giao} & \textbf{Nhận xét} \\
+\midrule
+\endhead
+\midrule\endfoot
+\bottomrule\endlastfoot
+\textbf{Bổ di, trang 65} · Ảnh ghi \han{再煎一劑服之}. Voting giữ \han{劑}, Hunyuan đọc \han{覓}, tham chiếu ghi \han{剉}. & CLC và Paddle đọc đúng \han{劑}, giúp voting sửa lỗi của Hunyuan dù đáp án tham chiếu vẫn tính khác. \\
+\textbf{Bổ di, trang 17} · Ảnh ghi \han{血虚宜用川芎}. Voting giữ \han{慶}, ba nguồn cho \han{虔}, \han{慶} và \han{清}. & Không nguồn nào đề xuất chữ đúng \han{虚}, nên bỏ phiếu vẫn giữ lỗi. \\
+\textbf{Gia giảm, trang 50} · Ảnh có chú thích nhỏ \han{炒} sau \han{薏苡仁}. Hunyuan giữ chữ này, Paddle và CLC bỏ sót. & Hai nguồn cùng bỏ một chú thích nhỏ có thể làm mất thông tin khi bỏ phiếu. \\
+\textbf{Gia giảm, trang 70} · Ảnh có \han{浸} trong \han{乾又浸三日}. Hunyuan và Paddle giữ chữ, CLC bỏ sót. & Paddle hỗ trợ Hunyuan để giữ chữ ở vị trí này. \\
+\textbf{Gia giảm, trang 84} · Ghi chú kiểm ảnh đọc \han{望轔羅妬} tại chỗ chuyển cột. & CLC cung cấp cách đọc khớp ghi chú trong ví dụ này. Voting, tham chiếu và hai model còn lại có sai khác. \\
+\end{longtable}
+\endgroup
+
+Bổ di có độ đồng ý B0 \textbf{25,06\%}, thấp hơn nhiều so với Đan Khê (\textbf{95,69\%}). Mẫu Bổ di trang 21 có cả lỗi nhận dạng mặt chữ và lỗi mất cụm ở cột kế bên, minh họa vì sao độ khó cao hơn. Gia giảm trang 76 có nhầm chữ \han{蜜} thành \han{密}. Hoạt thế trang 100 có kiểu lỗi sinh chữ Hán trên bìa gần như trống. Ghi chú từng ảnh (\texttt{kiem\_\allowbreak{}tay.csv}) · Báo cáo trước, mục 2 và hình Hoạt thế trang 100 (\texttt{report\_\allowbreak{}v0.1.pdf})
+
+\todo{Kiểm 30 vị trí bất đồng từ output \texttt{low-agreement} trên ảnh gốc, điền \texttt{ben\_\allowbreak{}dung} và \texttt{ghi\_\allowbreak{}chu} trong \texttt{kiem\_\allowbreak{}tay.csv}. Tổng hợp bốn nhãn và nhận xét tác động đến cách đọc CER. Bổ sung ảnh và phân tích cho đủ năm trang có CER cao nhất theo bản voting cuối.}
+
+\clearpage
+
+\section{Kết quả dịch}
+
+\spacerequired{195pt}
+
+\subsection{Đối chứng trên 20 trang Đan Khê}
+
+Hai pipeline được đo trên cùng 20 ID và cùng tham chiếu tiếng Việt nguyên trang. Hai lượt HY‑MT hoàn thành \textbf{74/74 đoạn} mỗi lượt. \texttt{test\_\allowbreak{}dich} mất khoảng \textbf{31 phút 37 giây} và \texttt{test\_\allowbreak{}chuoi} \textbf{30 phút 9 giây} trên Kaggle. Tỷ lệ độ dài là số âm tiết của bản dịch chia cho số âm tiết của tham chiếu.
+
+\spacerequired{110pt}
+
+\begingroup\small
+\begin{longtable}{@{}L{0.227\linewidth}L{0.125\linewidth}R{0.128\linewidth}R{0.13\linewidth}R{0.121\linewidth}R{0.135\linewidth}@{}}
+\caption{So sánh hai pipeline trên cùng 20 trang Đan Khê.}\\
+\toprule
+\textbf{Nguồn chữ Hán} & \textbf{Pipeline} & \textbf{chrF++ toàn tập} & \textbf{chrF++ trung bình theo trang} & \textbf{Rò chữ Hán} & \textbf{Tỷ lệ độ dài} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Nguồn chữ Hán} & \textbf{Pipeline} & \textbf{chrF++ toàn tập} & \textbf{chrF++ trung bình theo trang} & \textbf{Rò chữ Hán} & \textbf{Tỷ lệ độ dài} \\
+\midrule
+\endhead
+\midrule\endfoot
+\bottomrule\endlastfoot
+Tham chiếu · \texttt{test\_\allowbreak{}dich} & Qwen2.5 & 16,49 & 17,99 & 36,23\% & 0,338 \\
+Tham chiếu · \texttt{test\_\allowbreak{}dich} & HY‑MT v2 & \textbf{47,89} & \textbf{47,26} & \textbf{0\%} & 1,316 \\
+Voting · \texttt{test\_\allowbreak{}chuoi} & Qwen2.5 & 19,51 & 20,61 & 30,48\% & 0,369 \\
+Voting · \texttt{test\_\allowbreak{}chuoi} & HY‑MT v2 & \textbf{48,26} & \textbf{47,62} & \textbf{0\%} & 1,308 \\
+\end{longtable}
+\endgroup
+
+Ở trang 151, \texttt{test\_\allowbreak{}dich} của Qwen gần như chép lại chữ Hán và đạt chrF++ \textbf{0,00}. HY‑MT tạo bản dịch tiếng Việt và đạt \textbf{43,52} trên cùng trang. Kiểm tra từ khóa của HY‑MT vẫn bỏ sót một tên bài thuốc. Ở mẫu \han{潤腸丸}, đầu ra dùng cụm “Viên bổ ruột” thay tên “Nhuận tràng hoàn”. Ví dụ này cho thấy cần đối chiếu thuật ngữ bên cạnh các chỉ số tự động. Điểm từng trang (\texttt{dich\_\allowbreak{}trang.csv}) · Kết quả kiểm tra từ khóa của HY‑MT (\texttt{dich\_\allowbreak{}tool\_\allowbreak{}chuong.zip})
+
+\subsection{Bản dịch toàn cuốn}
+
+Lượt dịch đầu của Bổ di và Gia giảm mất khoảng \textbf{4 giờ 13 phút}. Lượt chạy tiếp mất khoảng \textbf{47 phút}, tăng độ phủ từ 441 lên 444 đoạn. Lượt sửa dùng checkpoint và thử chia nhỏ các đoạn khó, mất khoảng \textbf{1 giờ 12 phút} và khôi phục thêm 13 đoạn. Trong 8 đoạn bị loại cuối cùng, 6 còn chữ Hán và 2 quá ngắn. Tám đoạn này được dịch bổ sung thủ công, đối chiếu với bản voting và ảnh scan. Hai đoạn lời giải \emph{Tiền Xích Bích phú} được đối chiếu thêm với nguyên tác của Tô Thức. Những chỗ chưa đọc chắc được đánh dấu trong văn bản. \href{\detokenize{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-books-repair}}{Lượt chạy lại} · \href{\detokenize{https://digitalarchive.npm.gov.tw/Collection/Detail?dep=P&id=882}}{Nguyên tác tại Bảo tàng Cố cung}
+
+\begingroup\small
+\begin{longtable}{@{}L{0.137\linewidth}R{0.083\linewidth}R{0.107\linewidth}R{0.143\linewidth}R{0.149\linewidth}R{0.118\linewidth}R{0.131\linewidth}@{}}
+\caption{Độ phủ bản dịch Bổ di và Gia giảm qua các lượt.}\\
+\toprule
+\textbf{Sách} & \textbf{Tổng đoạn} & \textbf{Lượt đầu} & \textbf{Lượt chạy tiếp} & \textbf{HY-MT sau sửa} & \textbf{Bổ sung tay} & \textbf{Bản bàn giao} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Sách} & \textbf{Tổng đoạn} & \textbf{Lượt đầu} & \textbf{Lượt chạy tiếp} & \textbf{HY-MT sau sửa} & \textbf{Bổ sung tay} & \textbf{Bản bàn giao} \\
+\midrule
+\endhead
+\midrule\endfoot
+\bottomrule\endlastfoot
+Bổ di & 236 & 228 & 229 & 233 & 3 & \textbf{236} \\
+Gia giảm & 229 & 213 & 215 & 224 & 5 & \textbf{229} \\
+\textbf{Tổng} & \textbf{465} & \textbf{441} & \textbf{444} & \textbf{457} & \textbf{8} & \textbf{465} \\
+\end{longtable}
+\endgroup
+
+ZIP bàn giao của hai sách có đủ nội dung ở 465 vị trí, gồm 457 đoạn từ HY-MT v2 và 8 đoạn dịch thủ công. Hai TXT không còn dấu \texttt{[chưa dịch]}. Một số đoạn tự động đã qua bộ lọc vẫn lặp lại lời chỉ dẫn trong prompt, nên độ phủ chỉ phản ánh số đoạn đã có văn bản. Hai sách này không có bản dịch tham chiếu chính thức để tính chrF++ theo quy trình chấm của nhóm. ZIP mới (\texttt{dich.zip}) · Tám đoạn bổ sung (\texttt{ban\_\allowbreak{}dich\_\allowbreak{}bo\_\allowbreak{}sung.json})
+
+\todo{Nhận và kiểm tra bản dịch toàn cuốn của bảy sách do các thành viên còn lại phụ trách. Bổ sung thời gian riêng từng sách, soát các đoạn lặp prompt và đính kèm ví dụ đối chiếu thuật ngữ với ảnh hoặc nguyên văn.}
+
+\spacerequired{195pt}
+
+\subsection{Hai lượt đánh giá trên 161 trang Đan Khê}
+
+Mỗi ZIP có đúng 161 ID của golden. Tính chrF++ bằng SacreBLEU với \texttt{CHRF(word\_\allowbreak{}order=2)} trên cùng bản Việt tham chiếu. chrF++ toàn tập tổng hợp thống kê n-gram trên cả tập. Cột trung bình trang lấy trung bình điểm của 161 trang. Giữ các trang có đoạn thiếu trong phép tính để phản ánh đầu ra thực tế.
+
+\spacerequired{110pt}
+
+\begingroup\small
+\begin{longtable}{@{}L{0.22\linewidth}R{0.12\linewidth}R{0.112\linewidth}R{0.09\linewidth}R{0.105\linewidth}R{0.116\linewidth}R{0.105\linewidth}@{}}
+\caption{Kết quả chấm dịch trên 161 trang Đan Khê.}\\
+\toprule
+\textbf{Đầu ra} & \textbf{Đoạn có dịch} & \textbf{chrF++ toàn tập} & \textbf{TB trang} & \textbf{Rò chữ Hán} & \textbf{Tỷ lệ độ dài} & \textbf{Trang thiếu} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Đầu ra} & \textbf{Đoạn có dịch} & \textbf{chrF++ toàn tập} & \textbf{TB trang} & \textbf{Rò chữ Hán} & \textbf{Tỷ lệ độ dài} & \textbf{Trang thiếu} \\
+\midrule
+\endhead
+\midrule\endfoot
+\bottomrule\endlastfoot
+\texttt{test\_\allowbreak{}dich} trước sửa & 617/620 & 46,13 & 46,17 & 0\% & 1,3758 & 3 \\
+\texttt{test\_\allowbreak{}dich} đã sửa & \textbf{620/620} & \textbf{46,22} & \textbf{46,30} & 0\% & 1,3818 & \textbf{0} \\
+\texttt{test\_\allowbreak{}chuoi} hiện có & 617/619 & 46,04 & 46,08 & 0\% & 1,3761 & 2 \\
+\end{longtable}
+\endgroup
+
+Lượt bổ sung \texttt{test\_\allowbreak{}dich} mất khoảng \textbf{10 phút 43 giây} và khôi phục ba đoạn ở các trang 6, 111 và 155. Chữ Hán tham chiếu ở trang 6 có văn bản về bảng mã Big5, nên kết quả đủ đoạn vẫn phụ thuộc chất lượng dữ liệu nguồn. \texttt{test\_\allowbreak{}chuoi} còn thiếu ở trang 6 và 116. Các lượt đầu của \texttt{test\_\allowbreak{}dich} và \texttt{test\_\allowbreak{}chuoi} mất lần lượt khoảng \textbf{4 giờ 34 phút} và \textbf{4 giờ 24 phút}. Bảng chấm trước sửa (\texttt{tong\_\allowbreak{}hop.csv}) · \href{\detokenize{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-final-test-dich-repair}}{Lượt sửa test\_dich} · \href{\detokenize{https://www.kaggle.com/code/trongbui06/cv07-hymt-v2-final-test-chuoi-repair}}{Lượt sửa test\_chuoi}
+
+\todo{Lượt sửa \texttt{test\_\allowbreak{}chuoi} vẫn chờ GPU ở lần kiểm tra gần nhất. Khi có đầu ra, kiểm tra 161 ID, xác minh số đoạn đã phục hồi và chấm lại cùng bản tham chiếu Việt. Chạy \texttt{4\_\allowbreak{}danh\_\allowbreak{}gia.ipynb} bản bổ sung trên chính bộ đầu ra đóng gói để đối chiếu số liệu.}
+
+\section{Thử nghiệm và cải tiến}
+
+\subsection{Thử từng thay đổi trong voting}
+
+Nhóm giữ cố định shard OCR thô, bộ lọc và cách chấm. Tập dev có \textbf{559 trang chấm được}. Mỗi dòng thay một yếu tố so với B0. Sau khi chọn cấu hình bằng CER dev, nhóm kiểm tra lại trên \textbf{652 trang test giữ lại}. Kế hoạch và mã tái lập (\texttt{CV07\_\allowbreak{}submission\_\allowbreak{}OCR (1).zip}) · Số đo đối chiếu trong báo cáo trước (\texttt{report\_\allowbreak{}v0.1.pdf})
+
+\begingroup\small
+\begin{longtable}{@{}L{0.205\linewidth}L{0.58\linewidth}R{0.15\linewidth}@{}}
+\caption{Ablation voting trên tập dev với 559 trang.}\\
+\toprule
+\textbf{Cấu hình} & \textbf{Thay đổi so với B0} & \textbf{CER dev} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Cấu hình} & \textbf{Thay đổi so với B0} & \textbf{CER dev} \\
+\midrule
+\endhead
+\midrule\endfoot
+\bottomrule\endlastfoot
+B0 & Voting mặc định & 12,7676\% \\
+Đảo ưu tiên & \texttt{Paddle \ensuremath{\rightarrow} CLC \ensuremath{\rightarrow} Hunyuan} & 12,7965\% \\
+\textbf{Low-agreement} & Đổi trục sang Hunyuan khi độ đồng ý B0 dưới 55\% và đủ điều kiện & \textbf{12,0022\%} \\
+Chuẩn hóa khoảng cách & Chia khoảng cách chỉnh sửa cho độ dài chuỗi dài hơn khi chọn trục & 12,1978\% \\
+Chỉ lấy trục & Giữ văn bản trục, bỏ bước sửa theo phiếu & 12,8804\% \\
+\end{longtable}
+\endgroup
+
+Đảo ưu tiên khiến CER tăng \textbf{0,0289 điểm phần trăm}. Quy tắc ưu tiên chỉ can thiệp khi hai nguồn còn hợp lệ hoặc khi hòa lúc chọn trục. Bỏ bước sửa theo phiếu làm CER tăng \textbf{0,1128 điểm phần trăm}, cho thấy phiếu từ các nguồn khác có tác dụng trên mốc gốc. Chuẩn hóa khoảng cách cải thiện CER dev nhưng \texttt{low-agreement} cho mức giảm lớn hơn. Trên test, \texttt{low-agreement} giảm CER từ \textbf{13,0936\% xuống 12,4311\%}, tương đương \textbf{1.751 lỗi ít hơn}, với \textbf{41 trang giảm lỗi, 609 giữ nguyên và 2 tăng lỗi}. Bổ di đóng góp \textbf{1.519 lỗi giảm}. Tân san trang 83 tăng từ \textbf{18 lên 195 lỗi}, cho thấy đổi trục có thể làm mất nội dung ở một số trang.
+
+\todo{Đính kèm bảng và ảnh của lượt kiểm độc lập các vị trí khác nhau giữa B0 và \texttt{low-agreement}. Ghi số vị trí phân xử được cùng tiêu chí chọn ảnh.}
+
+\subsection{Cải tiến pipeline dịch so với baseline}
+
+Trên đúng 20 trang, \texttt{test\_\allowbreak{}dich} tăng \textbf{31,40 điểm chrF++ toàn tập}, hoặc \textbf{29,27 điểm} khi lấy trung bình theo trang. Tỷ lệ rò chữ Hán giảm từ \textbf{36,23\% xuống 0\%}. \texttt{test\_\allowbreak{}chuoi} tăng \textbf{28,75 điểm chrF++ toàn tập}. Thay đổi bao gồm model, prompt, bảng thuật ngữ, cách chia đoạn và retry, nên đây là phép đo của \textbf{cả pipeline dịch}. Hai thử nghiệm đổi ưu tiên và đổi trục ở mục 4.1 cung cấp so sánh một yếu tố.
+
+\section{Trả lời bốn câu hỏi thảo luận}
+
+\subsection{Trang nào có CER cao nhất và vì sao OCR sai?}
+
+Trang 100 của \textbf{Hoạt thế lương phương} là một ví dụ đạt \textbf{CER 100\%}. Ảnh bìa có nhãn lưu trữ \texttt{R.1788}. Model Hunyuan và CLC có đầu ra hợp lệ nhưng không đồng ý, nên quy tắc hai nguồn chọn Hunyuan và cho \han{己亥歲} \han{陰陽}. Có năm ký tự tham chiếu sau chuẩn hóa, và trang chịu cả năm lỗi. Ví dụ cho thấy CER theo trang cao có thể đến từ một nhãn ngắn bị đọc sai. Ảnh và phân tích ở mục 5.1 của báo cáo trước (\texttt{report\_\allowbreak{}v0.1.pdf}) · Vote shard cuối (\texttt{low\_\allowbreak{}agreement\_\allowbreak{}final.zip})
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[height=45mm]{figures/hoat-the-p100.png}
+\caption{Hoạt thế lương phương, trang 100 theo bản ghi OCR. Bìa có nhãn lưu trữ R.1788. Ảnh trích từ báo cáo OCR của nhóm.}
+\end{figure}
+
+\subsection{Bản dịch còn sót chữ Hán ở đâu và nhóm xử lý thế nào?}
+
+Qwen để sót nhiều chữ Hán ngay cả khi đầu vào là tham chiếu, ví dụ trang 151 Đan Khê đã nêu ở mục 3. HY‑MT dùng bộ lọc và retry để giảm rò chữ Hán. Trên 161 trang, hai lượt đều có \textbf{0\% rò chữ Hán} theo dải ký tự mà notebook chấm. Bản \texttt{test\_\allowbreak{}dich} đã sửa giữ tỷ lệ rò chữ Hán 0\%. Bản \texttt{test\_\allowbreak{}chuoi} hiện có còn hai dấu \texttt{[chưa dịch]}. Kiểm tra thủ công bản dịch sách còn phát hiện lỗi lặp chỉ dẫn dù đầu ra bằng tiếng Việt. Kết quả trên 161 trang (\texttt{tong\_\allowbreak{}hop.csv})
+
+\subsection{Lỗi OCR ảnh hưởng đến bản dịch thế nào?}
+
+Trong cặp kết quả trước khi chạy bổ sung, trên 161 trang, \texttt{test\_\allowbreak{}chuoi} thấp hơn \texttt{test\_\allowbreak{}dich} \textbf{0,09 điểm} chrF++ toàn tập. Khi chỉ đo trên cùng 157 trang đã dịch đủ ở cả hai lượt, chênh lệch vẫn nhỏ, \textbf{46,14 so với 46,24}. Trong phép thử 20 trang trước đó, trang 57 có CER voting khoảng \textbf{0,3\%} nhưng Qwen giảm từ \textbf{17,19} xuống \textbf{4,00} và chép lại nhiều chữ Hán từ OCR. HY‑MT trên mẫu 20 trang đạt \textbf{48,39} và \textbf{47,59} ở trang này. Chênh lệch theo trang cũng có thể xuất hiện khi đầu vào giống hệt nhau. Trong lượt 161 trang, hai đầu vào trang 18 có cùng một đoạn chữ Hán, nhưng hai kết quả đạt \textbf{39,14} và \textbf{34,78}. HY‑MT dùng sampling nên cần đối chiếu chữ Hán và bản Việt cụ thể trước khi quy chênh lệch điểm cho OCR. Điểm trên 20 trang (\texttt{dich\_\allowbreak{}trang.csv}) · Điểm trên 161 trang (\texttt{dich\_\allowbreak{}trang.csv})
+
+\subsection{Nếu có thêm một tuần GPU, nhóm sẽ thử gì?}
+
+Nhóm sẽ ưu tiên xử lý các đoạn còn bị bộ lọc loại bằng thử nghiệm kiểm soát, giữ cố định model và đầu vào rồi chỉ chỉnh một yếu tố như kích thước đoạn. So tỷ lệ đoạn đạt, rò chữ Hán, chrF++ và thời gian trên cùng tập. Đọc soát các trang có biến động lớn và danh sách tên thuốc, đơn vị cổ để kiểm tra liệu thay đổi giữ được nội dung gốc.
+
+\section{Phân công và bài học rút ra}
+
+\begingroup\small
+\begin{longtable}{@{}L{0.19\linewidth}L{0.37\linewidth}L{0.4\linewidth}@{}}
+\caption{Phân công và nội dung cần cập nhật của từng thành viên.}\\
+\toprule
+\textbf{Thành viên} & \textbf{Phần việc đã xác minh} & \textbf{Bài học cá nhân} \\
+\midrule
+\endfirsthead
+\toprule
+\textbf{Thành viên} & \textbf{Phần việc đã xác minh} & \textbf{Bài học cá nhân} \\
+\midrule
+\endhead
+\midrule\endfoot
+\bottomrule\endlastfoot
+\textbf{Bùi Nguyễn Đức Trọng} & OCR Bổ di, Gia giảm, Đan Khê, kiểm tay mẫu 30 vị trí, chuẩn bị đầu vào và chạy so sánh pipeline dịch trên 20 trang, dịch toàn cuốn Bổ di và Gia giảm, bổ sung thủ công 8 đoạn. & {\color{pending}\textbf{[CHỜ BỔ SUNG]}} Thành viên viết 3–5 câu về kiểm tay, so hai nguồn đầu vào dịch và kết quả chạy bổ sung. \\
+\textbf{Nguyễn Chánh Chương} & OCR Tân san phổ tế lương phương và Tĩnh Vân Trai tập nghiệm phương theo hồ sơ bàn giao. & {\color{pending}\textbf{[CHỜ BỔ SUNG]}} Xác nhận phần dịch và viết 3–5 câu về các trang bổ sung hoặc lỗi đã gặp. \\
+\textbf{Phạm Hữu Nam} & OCR Kinh trị phụ nhân tiểu nhi chư chứng tổng lược và Y học thuyết nghi theo hồ sơ bàn giao. & {\color{pending}\textbf{[CHỜ BỔ SUNG]}} Xác nhận phần dịch và viết 3–5 câu về bài học của mình. \\
+\textbf{Huỳnh Chí Tôn} & OCR Hoạt thế lương phương, Thiên kim bảo yếu, Đậu trúng tạp chứng. Tổng hợp OCR và khảo sát quy tắc voting theo báo cáo trước. & {\color{pending}\textbf{[CHỜ BỔ SUNG]}} Xác nhận để chuyển phần hồi cứu cá nhân từ mục 6.1 của bản trước và cập nhật kết quả dịch toàn cuốn mới nhất. \\
+\end{longtable}
+\endgroup
+
+Nguồn quy định Hướng dẫn nộp bài giữa kỳ (\texttt{HUONG\_\allowbreak{}DAN\_\allowbreak{}NOP\_\allowbreak{}BAI.md}) · Bản bổ sung 18/11 (\texttt{HUONG\_\allowbreak{}DAN\_\allowbreak{}BO\_\allowbreak{}SUNG.md}) · Hướng dẫn tổng hợp (\texttt{HUONG\_\allowbreak{}DAN\_\allowbreak{}TONG\_\allowbreak{}HOP.md})
+
+\end{document}

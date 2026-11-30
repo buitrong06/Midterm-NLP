@@ -1,0 +1,367 @@
+[{"stream_name":"stderr","time":7.614822751,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.614868426,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.614873506,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.614876444,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.198745962,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.198777392,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.198781241,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.198784186,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.370328274,"data":"PIPELINE: hymt1_5_cv07_final MODEL: tencent/HY-MT1.5-7B LIMIT: None\n"}
+,{"stream_name":"stdout","time":20.846445592,"data":"Đã chọn 161 file trong test_dich_zh/\n"}
+,{"stream_name":"stdout","time":20.846482689,"data":"Đã kiểm tra nội dung của 161 trang Đan Khê.\n"}
+,{"stream_name":"stderr","time":24.087133596,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":24.087160317,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":24.289507409,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":24.289531131,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":24.289535429,"data":"\n"}
+,{"stream_name":"stderr","time":24.289538675,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":24.289541895,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":24.426959839,"data":"pip 26.2.2 from /tmp/han_viet_runtime_v2/13a49305725c/lib/python3.13/site-packages/pip (python 3.13)\n"}
+,{"stream_name":"stdout","time":24.457463895,"data":"pip 26.2.2 from /tmp/han_viet_runtime_v2/13a49305725c/lib/python3.13/site-packages/pip (python 3.13)\n"}
+,{"stream_name":"stdout","time":24.457485494,"data":"Đang chuẩn bị runtime dịch riêng: /tmp/han_viet_runtime_v2/13a49305725c/bin/python\n"}
+,{"stream_name":"stderr","time":24.503425318,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":24.503446747,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":24.705865072,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":24.705890007,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":24.705894332,"data":"\n"}
+,{"stream_name":"stderr","time":24.705897681,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":24.705901158,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":55.149352552,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":55.149384476,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":55.354969672,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":55.354994021,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stderr","time":55.355010575,"data":"\n"}
+,{"stream_name":"stderr","time":55.355014374,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stderr","time":55.355017956,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":55.441675493,"data":"No broken requirements found.\n"}
+,{"stream_name":"stdout","time":55.643928901,"data":"No broken requirements found.\n"}
+,{"stream_name":"stdout","time":70.646915286,"data":"Runtime dịch: {'torch': '2.11.0+cu130', 'cuda': '13.0', 'transformers': '4.57.6', 'accelerate': '1.16.0', 'huggingface_hub': '0.36.2'}\n"}
+,{"stream_name":"stdout","time":70.647843732,"data":"Đang tải/kiểm tra model trong cache: tencent/HY-MT1.5-7B\n"}
+,{"stream_name":"stdout","time":141.739277848,"data":"Snapshot: 397085d46158ad0b437ffd74228499e8c2a35c76\n"}
+,{"stream_name":"stdout","time":141.73932661,"data":"Ngân sách còn lại: 597.8 phút\n"}
+,{"stream_name":"stdout","time":141.767393641,"data":"Writing /kaggle/working/dich_worker.py\n"}
+,{"stream_name":"stdout","time":141.794400119,"data":"Writing /kaggle/working/dich_repair_worker.py\n"}
+,{"stream_name":"stdout","time":156.487588792,"data":"Đã khôi phục 617 đoạn; chọn 3 đoạn còn thiếu.\n"}
+,{"stream_name":"stdout","time":156.487620756,"data":"Cấu hình 964064ea49d19ffe: chọn 3 đoạn mới, tổng 620 đoạn trong 161 tệp.\n"}
+,{"stream_name":"stdout","time":156.508648923,"data":"Đan_Khê_tâm_pháp__p6 — trang 6, đoạn 1\n"}
+,{"stream_name":"stdout","time":156.508670683,"data":"\n"}
+,{"stream_name":"stdout","time":156.508676241,"data":"步驟2：以下為大五碼的內碼位置配置表\n"}
+,{"stream_name":"stdout","time":156.508680823,"data":"0x8140 0x8DFE（使用者造字區）\n"}
+,{"stream_name":"stdout","time":156.508685249,"data":"0x8E40 0xA0FE（使用者造字區）\n"}
+,{"stream_name":"stdout","time":156.508689704,"data":"0xA140 0xF9FE（大五碼主要字集區）\n"}
+,{"stream_name":"stdout","time":156.508694378,"data":"保留：0xA3C0 ~ 0xA3FE\n"}
+,{"stream_name":"stdout","time":156.508699515,"data":"保留：0xC6A1 ~ 0xC8FE\n"}
+,{"stream_name":"stdout","time":156.508704347,"data":"0xFA40 0xFEFE（使用者造字區）\n"}
+,{"stream_name":"stdout","time":156.508710399,"data":"0x8140 ~ 0x8DFE 與 0x8E40 ~ 0xA0FE 並不需要去進行處理，因為Java 或 Win32 API 並不會使用到這一個區塊的內碼段，若使用者沒有下載或安裝「中醫藥委員會的字型檔」，有些文字將會顯示為『  』空白字串，而使用者若使用16-Hex Editor 觀看文字時將會發現這些空白並非內碼為 0xA140 的空白字串，而是因為 Unicode 與 Big5皆沒有這些內碼字符的原故。\n"}
+,{"stream_name":"stdout","time":156.508719809,"data":"\n"}
+,{"stream_name":"stdout","time":156.508724687,"data":"Đan_Khê_tâm_pháp__p111 — trang 111, đoạn 2\n"}
+,{"stream_name":"stdout","time":156.508732587,"data":"鵬砂，膽礬，白殭蠶，陳霜梅。右為末和噙。==頭風六十六。屬痰者多，有熱有風有血虛，在左屬風荊芥，薄荷；屬血虛川芎，當歸；在右屬痰蒼朮，半夏；屬熱酒芩為主；又屬濕痰川芎，南星，蒼朮；偏頭風在左而屬風者用荊芥，薄荷，此二味即是治之主藥，有君臣佐使之分，凡主病者為君而多，臣次之，佐又次之，須要察其兼見何症而佐使之，如有痰即以二陳湯治痰而佐之，他症皆倣此，又須察識病情，全在活法出入加減，不可執方。入方。酒片芩（一兩），蒼朮，羌活，防風（各五錢），細辛（二錢），蒼耳（三錢）。右為末，每服三錢，生薑一大片，同擂勻，茶湯盪起服之。又方。\n"}
+,{"stream_name":"stdout","time":156.508755453,"data":"\n"}
+,{"stream_name":"stdout","time":156.508758484,"data":"Đan_Khê_tâm_pháp__p155 — trang 155, đoạn 3\n"}
+,{"stream_name":"stdout","time":156.508762497,"data":"秘結則與犀角地黃湯，或人參敗毒散輩，又或紫草飲多服亦能利之，故前說大便不通者少與大黃，尤宜仔細斟酌之，慎之可也，若小便赤少者，分利小便 ，則熱氣有所滲而出，凡熱不可驟遏，但輕解之，若無熱則瘡又不能發也，凡已發 未發並與紫蘇飲為當，虛者益之，實者損之，冷者溫之，熱者平之，是為權度借\n"}
+,{"stream_name":"stdout","time":156.50876583,"data":"\n"}
+,{"stream_name":"stdout","time":156.508768048,"data":"Sẽ dịch 3 đoạn còn thiếu trong ngân sách chung; LIMIT=None.\n"}
+,{"stream_name":"stdout","time":156.598489454,"data":"Bắt đầu worker; 3 đoạn. Log: /kaggle/working/dich_raw/964064ea49d19ffe/_dich.log\n"}
+,{"stream_name":"stdout","time":161.600774706,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":161.600816469,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":166.601641151,"data":"Đã import torch; đang import Transformers...\n"}
+,{"stream_name":"stdout","time":166.601672387,"data":"Torch 2.11.0+cu130; CUDA 13.0; GPU: 2\n"}
+,{"stream_name":"stdout","time":166.601686635,"data":"GPU 0: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB\n"}
+,{"stream_name":"stdout","time":166.601691631,"data":"GPU 1: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB\n"}
+,{"stream_name":"stdout","time":166.601696224,"data":"Đang nạp tokenizer...\n"}
+,{"stream_name":"stdout","time":166.601700487,"data":"Đang nạp model lên GPU...\n"}
+,{"stream_name":"stdout","time":171.602611143,"data":"\n"}
+,{"stream_name":"stdout","time":176.603979964,"data":"Loading checkpoint shards:   0%|          | 0/4 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":186.610287543,"data":"Loading checkpoint shards:  25%|██▌       | 1/4 [00:06\u003c00:19,  6.42s/it]\n"}
+,{"stream_name":"stdout","time":196.606805295,"data":"Loading checkpoint shards:  50%|█████     | 2/4 [00:14\u003c00:15,  7.57s/it]\n"}
+,{"stream_name":"stdout","time":201.60796467,"data":"Loading checkpoint shards:  75%|███████▌  | 3/4 [00:26\u003c00:09,  9.41s/it]\n"}
+,{"stream_name":"stdout","time":201.607996932,"data":"Loading checkpoint shards: 100%|██████████| 4/4 [00:31\u003c00:00,  7.62s/it]\n"}
+,{"stream_name":"stdout","time":201.60800317,"data":"Loading checkpoint shards: 100%|██████████| 4/4 [00:31\u003c00:00,  7.82s/it]\n"}
+,{"stream_name":"stdout","time":201.608011562,"data":"Đã nạp model. Device map: {'model.embed_tokens': 0, 'lm_head': 0, 'model.layers.0': 0, 'model.layers.1': 0, 'model.layers.2': 0, 'model.layers.3': 0, 'model.layers.4': 0, 'model.layers.5': 0, 'model.layers.6': 0, 'model.layers.7': 0, 'model.layers.8': 0, 'model.layers.9': 0, 'model.layers.10': 0, 'model.layers.11': 0, 'model.layers.12': 0, 'model.layers.13': 0, 'model.layers.14': 0, 'model.layers.15': 1, 'model.layers.16': 1, 'model.layers.17': 1, 'model.layers.18': 1, 'model.layers.19': 1, 'model.layers.20': 1, 'model.layers.21': 1, 'model.layers.22': 1, 'model.layers.23': 1, 'model.layers.24': 1, 'model.layers.25': 1, 'model.layers.26': 1, 'model.layers.27': 1, 'model.layers.28': 1, 'model.layers.29': 1, 'model.layers.30': 1, 'model.layers.31': 1, 'model.norm': 1, 'model.rotary_emb': 1}\n"}
+,{"stream_name":"stdout","time":201.608019795,"data":"Kiểm tra mẫu sách: dankhe_title\n"}
+,{"stream_name":"stdout","time":201.608024177,"data":"Sinh 1 đoạn, input=117 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":201.608046543,"data":"Sinh xong sau 3.1s; tokens=[14]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":201.608049224,"data":"Mẫu dankhe_title: Đan Khê tâm pháp quyển một | đạt=True\n"}
+,{"stream_name":"stdout","time":201.608051719,"data":"Kiểm tra mẫu sách: dankhe_prevention\n"}
+,{"stream_name":"stdout","time":201.608054092,"data":"Sinh 1 đoạn, input=108 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":206.609271487,"data":"Sinh xong sau 3.7s; tokens=[49]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":206.609322863,"data":"Mẫu dankhe_prevention: Thay vì điều trị khi đã mắc bệnh, tốt hơn hết là chăm sóc sức khỏe ngay từ khi còn khỏe mạnh. | đạt=True\n"}
+,{"stream_name":"stdout","time":206.609338703,"data":"Kiểm tra mẫu sách: dankhe_stroke\n"}
+,{"stream_name":"stdout","time":206.609343523,"data":"Sinh 1 đoạn, input=151 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":211.610257341,"data":"Sinh xong sau 5.9s; tokens=[78]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":211.610292265,"data":"Mẫu dankhe_stroke: Trúng phong thường do huyết hư và có đàm gây ra; việc điều trị đàm phải được ưu tiên hàng đầu, sau đó mới bồi dưỡng huyết và thúc đẩy sự lưu thông của huyết. | đạt=True\n"}
+,{"stream_name":"stdout","time":211.610316542,"data":"Kiểm tra mẫu sách: dankhe_formula_lichung\n"}
+,{"stream_name":"stdout","time":211.6103295,"data":"Sinh 1 đoạn, input=204 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":216.615551965,"data":"Sinh xong sau 5.4s; tokens=[70]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":216.615584412,"data":"Mẫu dankhe_formula_lichung: Nhân sâm, Cam thảo, Can khương, Bạch truật (lấy lượng bằng nhau). Mỗi lần uống, dùng 5 tiền (đơn vị cổ), sắc với nước rồi uống ấm. | đạt=True\n"}
+,{"stream_name":"stdout","time":216.615591937,"data":"Kiểm tra mẫu sách: dankhe_bachtruat\n"}
+,{"stream_name":"stdout","time":216.615596522,"data":"Sinh 1 đoạn, input=162 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":221.613005233,"data":"Sinh xong sau 3.9s; tokens=[51]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":221.613035081,"data":"Mẫu dankhe_bachtruat: Viên Bạch truật. Bạch truật (1 lạng), Thược dược (nửa lạng). Vào tháng đông không sử dụng Thược dược. | đạt=True\n"}
+,{"stream_name":"stdout","time":221.613042365,"data":"Kiểm tra mẫu sách: dankhe_nhuantrang\n"}
+,{"stream_name":"stdout","time":221.613046808,"data":"Sinh 1 đoạn, input=249 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":231.614450574,"data":"Sinh xong sau 8.9s; tokens=[115]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":231.614485561,"data":"Sinh 1 đoạn, input=240 token, max_new=768, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":241.616438563,"data":"Sinh xong sau 9.0s; tokens=[115]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":241.616479477,"data":"Mẫu dankhe_nhuantrang: Viên bổ ruột dùng để giúp dưỡng ẩm máu, điều trị tình trạng táo bón do máu khô. Nguyên liệu gồm Ma tử nhân, Đương quy, Đào nhân, Sinh địa, Chỉ xác (mỗi loại 1 lạng (đơn vị cổ)). Nghiền các nguyên liệu thành bột rồi làm viên với mật. | đạt=False\n"}
+,{"stream_name":"stdout","time":241.616488062,"data":"Mẫu sách: 6/6 sinh được tiếng Việt; 5/6 qua từ khóa/số; chế độ=continue.\n"}
+,{"stream_name":"stdout","time":241.616493327,"data":"Đang dịch batch 1-3/3...\n"}
+,{"stream_name":"stdout","time":241.616511263,"data":"Sinh 3 đoạn, input=492 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":316.625875091,"data":"Sinh xong sau 75.1s; tokens=[476, 767, 527]; cờ=[['possible_commentary'], ['han_outside_uncertainty_marker'], ['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":316.625912619,"data":"Đã lưu Đan_Khê_tâm_pháp__p6 tr.6; đạt=True, cờ=[]: Bước 2: bảng sau trình bày bảng phân bổ vị trí mã nội bộ cho bảng mã Big5:\n"}
+,{"stream_name":"stdout","time":316.625920402,"data":"\n"}
+,{"stream_name":"stdout","time":316.625936792,"data":"0x8140 0x8DFE (Khu vực tạo ký tự cho người dùng)\n"}
+,{"stream_name":"stdout","time":316.625941686,"data":"0x8E40 0xA0FE (Khu vực tạo ký tự cho người dùng)\n"}
+,{"stream_name":"stdout","time":316.625946508,"data":"0xA140 0xF9FE (Khu vực chứa bộ ký tự chính của bảng mã Big5)\n"}
+,{"stream_name":"stdout","time":316.625951689,"data":"Giữ nguyên các khoảng mã từ 0xA3C0 đến 0xA3FE\n"}
+,{"stream_name":"stdout","time":316.62595679,"data":"Giữ nguyên các khoả\n"}
+,{"stream_name":"stdout","time":316.625961418,"data":"Sinh 1 đoạn, input=483 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":376.633185071,"data":"Sinh xong sau 60.4s; tokens=[713]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":376.633222777,"data":"Sinh 3 đoạn, input=254 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":411.636048552,"data":"Sinh xong sau 35.3s; tokens=[253, 390, 198]; cờ=[[], [], []]\n"}
+,{"stream_name":"stdout","time":411.636091021,"data":"Đã lưu Đan_Khê_tâm_pháp__p111 tr.111; đạt=True, cờ=[]: Bột Phượng sa, đá mật, sâu trắng, quả mai sương già. Phần bên phải được nghiền thành bột và dùng để ngậm. == Chứng đau đầu loại 66. Nếu thuộc nhóm đàm thì thường kèm theo triệu chứng nóng, gió hoặc huyết hư; nếu thuộc nhóm do gió gây ra thì sử dụng các vị như Kinh giới, Bạc hà; nếu do huyết hư thì d\n"}
+,{"stream_name":"stdout","time":411.636117894,"data":"Sinh 1 đoạn, input=229 token, max_new=2200, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":451.639362438,"data":"Sinh xong sau 38.3s; tokens=[481]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":451.639397739,"data":"Sinh 2 đoạn, input=209 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":481.638858863,"data":"Sinh xong sau 32.3s; tokens=[386, 96]; cờ=[['han_outside_uncertainty_marker'], []]\n"}
+,{"stream_name":"stdout","time":481.638930591,"data":"Sinh 1 đoạn, input=209 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":511.645182184,"data":"Sinh xong sau 32.0s; tokens=[407]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":511.645218621,"data":"Sinh 3 đoạn, input=157 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":536.643445519,"data":"Sinh xong sau 21.2s; tokens=[210, 243, 85]; cờ=[['han_outside_uncertainty_marker'], [], []]\n"}
+,{"stream_name":"stdout","time":536.643482984,"data":"Sinh 1 đoạn, input=157 token, max_new=1024, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":551.625845924,"data":"Sinh xong sau 15.5s; tokens=[203]; cờ=[['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":551.625883257,"data":"Đã lưu Đan_Khê_tâm_pháp__p155 tr.155; đạt=False, cờ=['han_outside_uncertainty_marker']: Trường hợp táo bón nặng, có thể sử dụng bài thuốc犀角地黃 thang hoặc Nhân sâm Bại độc tán; hoặc uống nhiều bài thuốc từ cỏ tím cũng có thể giúp cải thiện tình trạng này. Do đó, đối với những người bị táo bón, nên hạn chế sử dụng đại hoàng, đặc biệt là cần phải cân nhắc kỹ lưỡng và thận trọng khi áp dụng\n"}
+,{"stream_name":"stdout","time":551.625904269,"data":"3/3 đoạn; còn ~0.0 phút; VRAM peak GiB=[8.05, 7.22]; cờ batch: [[], [], ['han_outside_uncertainty_marker']]\n"}
+,{"stream_name":"stdout","time":552.01414143,"data":"Chạy thêm một lượt cho các đoạn còn thiếu hoặc chưa đạt.\n"}
+,{"stream_name":"stdout","time":552.080933963,"data":"Bắt đầu worker; 3 đoạn. Log: /kaggle/working/dich_raw/964064ea49d19ffe/_dich.log\n"}
+,{"stream_name":"stdout","time":557.082603967,"data":"Error in sitecustomize; set PYTHONVERBOSE for traceback:\n"}
+,{"stream_name":"stdout","time":557.082645283,"data":"ModuleNotFoundError: No module named 'wrapt'\n"}
+,{"stream_name":"stdout","time":557.082650059,"data":"Đã import torch; đang import Transformers...\n"}
+,{"stream_name":"stdout","time":557.082654574,"data":"Torch 2.11.0+cu130; CUDA 13.0; GPU: 2\n"}
+,{"stream_name":"stdout","time":557.082658233,"data":"GPU 0: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB\n"}
+,{"stream_name":"stdout","time":557.082662034,"data":"GPU 1: trống 14.5/14.6 GiB; ngân sách trọng số 12.0 GiB\n"}
+,{"stream_name":"stdout","time":557.082665723,"data":"Đang nạp tokenizer...\n"}
+,{"stream_name":"stdout","time":557.082669256,"data":"Đang nạp model lên GPU...\n"}
+,{"stream_name":"stdout","time":562.084420671,"data":"\n"}
+,{"stream_name":"stdout","time":562.084460667,"data":"Loading checkpoint shards:   0%|          | 0/4 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stdout","time":567.08517709,"data":"Loading checkpoint shards:  25%|██▌       | 1/4 [00:04\u003c00:13,  4.44s/it]\n"}
+,{"stream_name":"stdout","time":572.086831699,"data":"Loading checkpoint shards:  50%|█████     | 2/4 [00:08\u003c00:08,  4.34s/it]\n"}
+,{"stream_name":"stdout","time":572.086869045,"data":"Loading checkpoint shards:  75%|███████▌  | 3/4 [00:12\u003c00:04,  4.28s/it]\n"}
+,{"stream_name":"stdout","time":572.086879311,"data":"Loading checkpoint shards: 100%|██████████| 4/4 [00:14\u003c00:00,  3.04s/it]\n"}
+,{"stream_name":"stdout","time":572.086884845,"data":"Loading checkpoint shards: 100%|██████████| 4/4 [00:14\u003c00:00,  3.51s/it]\n"}
+,{"stream_name":"stdout","time":572.086893218,"data":"Đã nạp model. Device map: {'model.embed_tokens': 0, 'lm_head': 0, 'model.layers.0': 0, 'model.layers.1': 0, 'model.layers.2': 0, 'model.layers.3': 0, 'model.layers.4': 0, 'model.layers.5': 0, 'model.layers.6': 0, 'model.layers.7': 0, 'model.layers.8': 0, 'model.layers.9': 0, 'model.layers.10': 0, 'model.layers.11': 0, 'model.layers.12': 0, 'model.layers.13': 0, 'model.layers.14': 0, 'model.layers.15': 1, 'model.layers.16': 1, 'model.layers.17': 1, 'model.layers.18': 1, 'model.layers.19': 1, 'model.layers.20': 1, 'model.layers.21': 1, 'model.layers.22': 1, 'model.layers.23': 1, 'model.layers.24': 1, 'model.layers.25': 1, 'model.layers.26': 1, 'model.layers.27': 1, 'model.layers.28': 1, 'model.layers.29': 1, 'model.layers.30': 1, 'model.layers.31': 1, 'model.norm': 1, 'model.rotary_emb': 1}\n"}
+,{"stream_name":"stdout","time":572.086900921,"data":"Kiểm tra mẫu sách: dankhe_title\n"}
+,{"stream_name":"stdout","time":572.086905551,"data":"Sinh 1 đoạn, input=117 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":577.087740852,"data":"Sinh xong sau 1.9s; tokens=[14]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":577.087791142,"data":"Mẫu dankhe_title: Đan Khê tâm pháp quyển một | đạt=True\n"}
+,{"stream_name":"stdout","time":577.087798559,"data":"Kiểm tra mẫu sách: dankhe_prevention\n"}
+,{"stream_name":"stdout","time":577.087803726,"data":"Sinh 1 đoạn, input=108 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":577.087807376,"data":"Sinh xong sau 3.7s; tokens=[49]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":577.087811273,"data":"Mẫu dankhe_prevention: Thay vì điều trị khi đã mắc bệnh, tốt hơn hết là chăm sóc sức khỏe ngay từ khi còn khỏe mạnh. | đạt=True\n"}
+,{"stream_name":"stdout","time":577.087816274,"data":"Kiểm tra mẫu sách: dankhe_stroke\n"}
+,{"stream_name":"stdout","time":577.087819813,"data":"Sinh 1 đoạn, input=151 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":587.093776253,"data":"Sinh xong sau 6.0s; tokens=[78]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":587.093815713,"data":"Mẫu dankhe_stroke: Trúng phong thường do huyết hư và có đàm gây ra; việc điều trị đàm phải được ưu tiên hàng đầu, sau đó mới bồi dưỡng huyết và thúc đẩy sự lưu thông của huyết. | đạt=True\n"}
+,{"stream_name":"stdout","time":587.093825106,"data":"Kiểm tra mẫu sách: dankhe_formula_lichung\n"}
+,{"stream_name":"stdout","time":587.093829165,"data":"Sinh 1 đoạn, input=204 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":592.090093073,"data":"Sinh xong sau 5.5s; tokens=[70]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":592.090132427,"data":"Mẫu dankhe_formula_lichung: Nhân sâm, Cam thảo, Can khương, Bạch truật (lấy lượng bằng nhau). Mỗi lần uống, dùng 5 tiền (đơn vị cổ), sắc với nước rồi uống ấm. | đạt=True\n"}
+,{"stream_name":"stdout","time":592.090139118,"data":"Kiểm tra mẫu sách: dankhe_bachtruat\n"}
+,{"stream_name":"stdout","time":592.090142965,"data":"Sinh 1 đoạn, input=162 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":597.091103357,"data":"Sinh xong sau 4.0s; tokens=[51]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":597.091157706,"data":"Mẫu dankhe_bachtruat: Viên Bạch truật. Bạch truật (1 lạng), Thược dược (nửa lạng). Vào tháng đông không sử dụng Thược dược. | đạt=True\n"}
+,{"stream_name":"stdout","time":597.091167104,"data":"Kiểm tra mẫu sách: dankhe_nhuantrang\n"}
+,{"stream_name":"stdout","time":597.091171989,"data":"Sinh 1 đoạn, input=249 token, max_new=512, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":602.092490444,"data":"Sinh xong sau 9.1s; tokens=[115]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":602.092532255,"data":"Sinh 1 đoạn, input=240 token, max_new=768, attention=sdpa, retry=True\n"}
+,{"stream_name":"stdout","time":612.09397115,"data":"Sinh xong sau 9.1s; tokens=[115]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":612.094018193,"data":"Mẫu dankhe_nhuantrang: Viên bổ ruột dùng để giúp dưỡng ẩm máu, điều trị tình trạng táo bón do máu khô. Nguyên liệu gồm Ma tử nhân, Đương quy, Đào nhân, Sinh địa, Chỉ xác (mỗi loại 1 lạng (đơn vị cổ)). Nghiền các nguyên liệu thành bột rồi làm viên với mật. | đạt=False\n"}
+,{"stream_name":"stdout","time":612.094027702,"data":"Mẫu sách: 6/6 sinh được tiếng Việt; 5/6 qua từ khóa/số; chế độ=continue.\n"}
+,{"stream_name":"stdout","time":612.094033244,"data":"Đang dịch batch 1-1/1...\n"}
+,{"stream_name":"stdout","time":612.094038972,"data":"Sinh 1 đoạn, input=238 token, max_new=1600, attention=sdpa, retry=False\n"}
+,{"stream_name":"stdout","time":651.52844171,"data":"Sinh xong sau 40.0s; tokens=[499]; cờ=[[]]\n"}
+,{"stream_name":"stdout","time":651.528489824,"data":"Đã lưu Đan_Khê_tâm_pháp__p155 tr.155; đạt=True, cờ=[]: Trường hợp táo bón nặng, có thể sử dụng bài thuốc Nhân sâm Bại độc tán, hoặc bài thuốc Địa hoàng Thang kết hợp với Nhân sâm; hoặc uống nhiều bài thuốc Tử thảo cũng có thể giúp cải thiện tình trạng này. Do đó, đối với những người bị táo bón, nên hạn chế sử dụng Đại hoàng, đặc biệt cần phải cân nhắc k\n"}
+,{"stream_name":"stdout","time":651.52850173,"data":"1/1 đoạn; còn ~0.0 phút; VRAM peak GiB=[8.05, 7.0]; cờ batch: [[]]\n"}
+,{"stream_name":"stdout","time":651.724449711,"data":"Đan_Khê_tâm_pháp__p2: 3/3 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.724485258,"data":"Đan_Khê_tâm_pháp__p3: 3/3 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.724491626,"data":"Đan_Khê_tâm_pháp__p4: 2/2 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.724496067,"data":"Đan_Khê_tâm_pháp__p5: 2/2 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.724500388,"data":"Đan_Khê_tâm_pháp__p6: 3/3 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.724504767,"data":"Đan_Khê_tâm_pháp__p7: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.724513919,"data":"Đan_Khê_tâm_pháp__p8: 1/1 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.724539256,"data":"Đan_Khê_tâm_pháp__p9: 3/3 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.72454528,"data":"Đan_Khê_tâm_pháp__p10: 1/1 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.724550492,"data":"Đan_Khê_tâm_pháp__p11: 3/3 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.724555144,"data":"Đan_Khê_tâm_pháp__p12: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.724560509,"data":"Đan_Khê_tâm_pháp__p13: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.724565042,"data":"Đan_Khê_tâm_pháp__p14: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.724569356,"data":"Đan_Khê_tâm_pháp__p15: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.724574145,"data":"Đan_Khê_tâm_pháp__p16: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.724579236,"data":"Đan_Khê_tâm_pháp__p17: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864818653,"data":"Đan_Khê_tâm_pháp__p18: 1/1 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864844038,"data":"Đan_Khê_tâm_pháp__p19: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864849888,"data":"Đan_Khê_tâm_pháp__p20: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864855044,"data":"Đan_Khê_tâm_pháp__p21: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864860056,"data":"Đan_Khê_tâm_pháp__p22: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864875935,"data":"Đan_Khê_tâm_pháp__p23: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864880014,"data":"Đan_Khê_tâm_pháp__p24: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864883513,"data":"Đan_Khê_tâm_pháp__p25: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864886998,"data":"Đan_Khê_tâm_pháp__p26: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864890776,"data":"Đan_Khê_tâm_pháp__p27: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864894568,"data":"Đan_Khê_tâm_pháp__p28: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864898502,"data":"Đan_Khê_tâm_pháp__p29: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864902163,"data":"Đan_Khê_tâm_pháp__p30: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864906081,"data":"Đan_Khê_tâm_pháp__p31: 2/2 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864910024,"data":"Đan_Khê_tâm_pháp__p32: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864913937,"data":"Đan_Khê_tâm_pháp__p33: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864917868,"data":"Đan_Khê_tâm_pháp__p34: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864921728,"data":"Đan_Khê_tâm_pháp__p35: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864925655,"data":"Đan_Khê_tâm_pháp__p36: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864929564,"data":"Đan_Khê_tâm_pháp__p37: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864933489,"data":"Đan_Khê_tâm_pháp__p38: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864937363,"data":"Đan_Khê_tâm_pháp__p39: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864941331,"data":"Đan_Khê_tâm_pháp__p40: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864945719,"data":"Đan_Khê_tâm_pháp__p41: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.864949505,"data":"Đan_Khê_tâm_pháp__p42: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.927789562,"data":"Đan_Khê_tâm_pháp__p43: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.927813132,"data":"Đan_Khê_tâm_pháp__p44: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.927818342,"data":"Đan_Khê_tâm_pháp__p45: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.927822783,"data":"Đan_Khê_tâm_pháp__p46: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.927827222,"data":"Đan_Khê_tâm_pháp__p47: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.927831619,"data":"Đan_Khê_tâm_pháp__p48: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.927845368,"data":"Đan_Khê_tâm_pháp__p49: 3/3 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.927849995,"data":"Đan_Khê_tâm_pháp__p50: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.927854381,"data":"Đan_Khê_tâm_pháp__p51: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.927858754,"data":"Đan_Khê_tâm_pháp__p52: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":651.927863041,"data":"Đan_Khê_tâm_pháp__p53: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.07565349,"data":"Đan_Khê_tâm_pháp__p54: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075684949,"data":"Đan_Khê_tâm_pháp__p55: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075690324,"data":"Đan_Khê_tâm_pháp__p56: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075694459,"data":"Đan_Khê_tâm_pháp__p57: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075699954,"data":"Đan_Khê_tâm_pháp__p58: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075703681,"data":"Đan_Khê_tâm_pháp__p59: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075707697,"data":"Đan_Khê_tâm_pháp__p60: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075711782,"data":"Đan_Khê_tâm_pháp__p61: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075717319,"data":"Đan_Khê_tâm_pháp__p62: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075721254,"data":"Đan_Khê_tâm_pháp__p63: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.07572526,"data":"Đan_Khê_tâm_pháp__p64: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075729805,"data":"Đan_Khê_tâm_pháp__p65: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075733981,"data":"Đan_Khê_tâm_pháp__p66: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075738066,"data":"Đan_Khê_tâm_pháp__p68: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075742092,"data":"Đan_Khê_tâm_pháp__p69: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075746255,"data":"Đan_Khê_tâm_pháp__p70: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075750776,"data":"Đan_Khê_tâm_pháp__p71: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075754474,"data":"Đan_Khê_tâm_pháp__p72: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075758169,"data":"Đan_Khê_tâm_pháp__p73: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075761798,"data":"Đan_Khê_tâm_pháp__p74: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075765482,"data":"Đan_Khê_tâm_pháp__p75: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075781058,"data":"Đan_Khê_tâm_pháp__p76: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075785815,"data":"Đan_Khê_tâm_pháp__p77: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075791261,"data":"Đan_Khê_tâm_pháp__p78: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075795488,"data":"Đan_Khê_tâm_pháp__p79: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.075799345,"data":"Đan_Khê_tâm_pháp__p80: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.137618846,"data":"Đan_Khê_tâm_pháp__p81: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.1376435,"data":"Đan_Khê_tâm_pháp__p82: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.137647873,"data":"Đan_Khê_tâm_pháp__p83: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.137651656,"data":"Đan_Khê_tâm_pháp__p84: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.137655368,"data":"Đan_Khê_tâm_pháp__p85: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.137659125,"data":"Đan_Khê_tâm_pháp__p86: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.13766284,"data":"Đan_Khê_tâm_pháp__p87: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.13766645,"data":"Đan_Khê_tâm_pháp__p88: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.137669974,"data":"Đan_Khê_tâm_pháp__p89: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.137673587,"data":"Đan_Khê_tâm_pháp__p90: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.137677205,"data":"Đan_Khê_tâm_pháp__p91: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288358959,"data":"Đan_Khê_tâm_pháp__p92: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288379249,"data":"Đan_Khê_tâm_pháp__p93: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288384034,"data":"Đan_Khê_tâm_pháp__p94: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288388139,"data":"Đan_Khê_tâm_pháp__p95: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288392068,"data":"Đan_Khê_tâm_pháp__p96: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288396215,"data":"Đan_Khê_tâm_pháp__p97: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288400196,"data":"Đan_Khê_tâm_pháp__p98: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288404443,"data":"Đan_Khê_tâm_pháp__p99: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288408189,"data":"Đan_Khê_tâm_pháp__p100: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288411995,"data":"Đan_Khê_tâm_pháp__p101: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288424315,"data":"Đan_Khê_tâm_pháp__p102: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288428323,"data":"Đan_Khê_tâm_pháp__p103: 3/3 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288432132,"data":"Đan_Khê_tâm_pháp__p104: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288435965,"data":"Đan_Khê_tâm_pháp__p105: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288439696,"data":"Đan_Khê_tâm_pháp__p106: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288443501,"data":"Đan_Khê_tâm_pháp__p107: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.28844722,"data":"Đan_Khê_tâm_pháp__p108: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288451061,"data":"Đan_Khê_tâm_pháp__p109: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288454841,"data":"Đan_Khê_tâm_pháp__p110: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288458638,"data":"Đan_Khê_tâm_pháp__p111: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288462477,"data":"Đan_Khê_tâm_pháp__p112: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288466389,"data":"Đan_Khê_tâm_pháp__p113: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288470313,"data":"Đan_Khê_tâm_pháp__p114: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288474949,"data":"Đan_Khê_tâm_pháp__p115: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288478891,"data":"Đan_Khê_tâm_pháp__p116: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288482899,"data":"Đan_Khê_tâm_pháp__p117: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.288486765,"data":"Đan_Khê_tâm_pháp__p118: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.351721202,"data":"Đan_Khê_tâm_pháp__p119: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.35173874,"data":"Đan_Khê_tâm_pháp__p120: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.351743241,"data":"Đan_Khê_tâm_pháp__p121: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.3517473,"data":"Đan_Khê_tâm_pháp__p122: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.351751264,"data":"Đan_Khê_tâm_pháp__p123: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.35175505,"data":"Đan_Khê_tâm_pháp__p124: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.351758856,"data":"Đan_Khê_tâm_pháp__p125: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.351762735,"data":"Đan_Khê_tâm_pháp__p126: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.351766544,"data":"Đan_Khê_tâm_pháp__p127: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.351777874,"data":"Đan_Khê_tâm_pháp__p128: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.499959022,"data":"Đan_Khê_tâm_pháp__p129: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.499982645,"data":"Đan_Khê_tâm_pháp__p130: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.499986968,"data":"Đan_Khê_tâm_pháp__p131: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.499990899,"data":"Đan_Khê_tâm_pháp__p132: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.499994612,"data":"Đan_Khê_tâm_pháp__p133: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.499998341,"data":"Đan_Khê_tâm_pháp__p134: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500001925,"data":"Đan_Khê_tâm_pháp__p135: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500005607,"data":"Đan_Khê_tâm_pháp__p136: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500009292,"data":"Đan_Khê_tâm_pháp__p137: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500012941,"data":"Đan_Khê_tâm_pháp__p138: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500016416,"data":"Đan_Khê_tâm_pháp__p139: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500020047,"data":"Đan_Khê_tâm_pháp__p140: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500023592,"data":"Đan_Khê_tâm_pháp__p141: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500027175,"data":"Đan_Khê_tâm_pháp__p142: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500030847,"data":"Đan_Khê_tâm_pháp__p143: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500034506,"data":"Đan_Khê_tâm_pháp__p144: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500038155,"data":"Đan_Khê_tâm_pháp__p145: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500041882,"data":"Đan_Khê_tâm_pháp__p146: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.50004552,"data":"Đan_Khê_tâm_pháp__p147: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500049163,"data":"Đan_Khê_tâm_pháp__p148: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500052742,"data":"Đan_Khê_tâm_pháp__p149: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500056341,"data":"Đan_Khê_tâm_pháp__p150: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500059766,"data":"Đan_Khê_tâm_pháp__p151: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500064381,"data":"Đan_Khê_tâm_pháp__p152: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500067972,"data":"Đan_Khê_tâm_pháp__p153: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500080555,"data":"Đan_Khê_tâm_pháp__p154: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.500084273,"data":"Đan_Khê_tâm_pháp__p155: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.553382188,"data":"Đan_Khê_tâm_pháp__p156: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.553412205,"data":"Đan_Khê_tâm_pháp__p157: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.553417386,"data":"Đan_Khê_tâm_pháp__p158: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.553421758,"data":"Đan_Khê_tâm_pháp__p159: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.553425839,"data":"Đan_Khê_tâm_pháp__p160: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.553429114,"data":"Đan_Khê_tâm_pháp__p161: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.553432641,"data":"Đan_Khê_tâm_pháp__p162: 4/4 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.553436525,"data":"Đan_Khê_tâm_pháp__p163: 2/2 đoạn đạt kiểm tra định dạng tiếng Việt\n"}
+,{"stream_name":"stdout","time":652.707871146,"data":"Đã xuất test_dich.zip; xem translation_summary.json và đối chiếu với nguồn.\n"}
+,{"stream_name":"stdout","time":652.793532641,"data":"ĐÃ DỊCH HẾT: 620/620 đoạn đạt kiểm tra định dạng tiếng Việt.\n"}
+,{"stream_name":"stdout","time":652.793569591,"data":"{'worker_seconds': 495.1, 'generation_seconds': {'initial': 115.1, 'retry': 235.0}, 'completed_generation_calls': {'initial_batch_3': 1, 'retry_batch_1': 4, 'retry_batch_3': 2, 'retry_batch_2': 1, 'initial_batch_1': 1}, 'oom_fallbacks': 0, 'source': 'test_dich_zh', 'requested_batch': 4, 'extra_passes': 1, 'attempted': 620, 'accepted': 620, 'total': 620, 'notebook_seconds': 643.4}\n"}
+,{"stream_name":"stdout","time":652.891989663,"data":"\n"}
+,{"stream_name":"stdout","time":652.892026542,"data":"Nguồn: 本書簡介\n"}
+,{"stream_name":"stdout","time":652.89203201,"data":"本書簡介：\n"}
+,{"stream_name":"stdout","time":652.892039246,"data":"《丹溪心法》成書於元末明初，由朱震亨、戴思恭著，成書於西元1347年。這部叢書輯錄了朱丹溪的主要著作和他的私淑弟子戴思恭的一些著作。元·朱震亨著《丹溪心法》，凡書5卷。元·朱震亨著《醫學發明》，凡書1卷。元·朱震亨著《脈訣指掌》又名《脈訣指掌病式圖說》，凡書1卷。明·戴思恭錄《金匱鉤玄》，凡書3卷。明·戴思恭述《証治要訣》，凡書12卷。元·朱震亨著《活法機要》，凡書1卷。明·戴思恭輯《証治要訣類方》，凡書4卷。附錄宋濂撰《故丹溪先生朱公石表辭》。戴九靈撰《丹溪翁傳》。\n"}
+,{"stream_name":"stdout","time":652.892048021,"data":"《丹溪心法》並非朱氏手筆，而是由其門人根據丹翁先生平素所述及臨床治驗記錄整理纂輯成編的。 \n"}
+,{"stream_name":"stdout","time":652.892052528,"data":"Tiếng Việt: Giới thiệu về cuốn sách này:\n"}
+,{"stream_name":"stdout","time":652.892059443,"data":"Đan Khê tâm pháp được biên soạn vào cuối thời Nguyên và đầu thời Minh, do Chu Chấn Hanh và Đới Tư Cung cùng nhau viết, hoàn thành vào năm 1347. Bộ sách này tập hợp các tác phẩm chính của Chu Đan Khê cùng một số tác phẩm của đệ tử thân cận của ông là Đới Tư Cung. Chu Chấn Hanh của triều Nguyên đã viết Đan Khê tâm pháp, gồm 5 quyển; ông cũng viết Y học phát minh, gồm 1 quyển; và Mạch giải chỉ chưởng, còn có tên khác là Mạch giải chỉ chưởng bệnh thức đồ thuyết, cũng gồm 1 quyển. Đới Tư Cung của triều Minh đã ghi chép Kim quỹ câu huyền, gồm 3 quyển; ông cũng soạn Thuyết trị yếu giải, gồm 12 quyển. Chu Chấn Hanh của triều Nguyên còn viết Hoạt pháp cơ yếu, gồm 1 quyển; Đới Tư Cung của triều Minh tổng hợp Thuyết trị yếu giải loại phương, gồm 4 quyển. Ngoài ra, còn có phụ lục gồm Lời từ biệt của Song Lian dành cho cụ Chu Đan Khê và Tiểu sử của Chu Đan Khê do Đới Cửu Linh viết.\n"}
+,{"stream_name":"stdout","time":652.892086609,"data":"\n"}
+,{"stream_name":"stdout","time":652.892090325,"data":"Đan Khê tâm pháp không phải là tác phẩm do chính Chu Đan Khê viết ra, mà là do các môn đệ của ông dựa trên những gì ông thường nói và các ghi chép về kinh nghiệm lâm sàng để biên soạn thành cuốn sách này.\n"}
+,{"stream_name":"stdout","time":652.892094943,"data":"Kiểm tra tự động chỉ lọc rỗng/cụt/sai ngôn ngữ/lời dẫn, không đánh giá đúng nghĩa.\n"}
+,{"stream_name":"stderr","time":655.797123223,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":655.797171478,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":655.973414959,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":655.973467046,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":656.776117449,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":656.87576281,"data":"[NbConvertApp] Writing 157972 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":659.492876384,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":660.347362471,"data":"[NbConvertApp] Writing 757939 bytes to __results__.html\n"}
+]

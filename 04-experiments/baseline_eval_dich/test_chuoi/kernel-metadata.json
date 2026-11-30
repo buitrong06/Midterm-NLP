@@ -1,0 +1,18 @@
+{
+  "id": "trongbui06/baseline-dan-khe-20-test-chuoi",
+  "title": "Baseline Dan Khe 20 Test Chuoi",
+  "code_file": "2_dich_han_viet.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "kernel_sources": [
+    "trongbui06/prepare-test-chuoi-voting"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

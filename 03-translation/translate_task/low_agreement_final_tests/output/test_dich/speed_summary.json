@@ -1,0 +1,20 @@
+{
+  "worker_seconds": 16286.8,
+  "generation_seconds": {
+    "initial": 15075.1,
+    "retry": 1054.6
+  },
+  "completed_generation_calls": {
+    "initial_batch_4": 156,
+    "retry_batch_1": 20,
+    "initial_batch_3": 1
+  },
+  "oom_fallbacks": 0,
+  "source": "test_dich_zh",
+  "requested_batch": 4,
+  "extra_passes": 1,
+  "attempted": 620,
+  "accepted": 617,
+  "total": 620,
+  "notebook_seconds": 16448.9
+}
