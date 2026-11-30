@@ -141,6 +141,27 @@
     }
   ],
   "test_pages_each": 161,
-  "whole_book_segments_present": 1952,
-  "whole_book_segments_total": 1962
+  "whole_book_segments_present": 1962,
+  "whole_book_segments_total": 1962,
+  "nam_translation_completion": {
+    "hymt_accepted_segments": 432,
+    "total_segments": 442,
+    "post_manual_completed_segments": 442,
+    "manual_completed_chunk_ids": {
+      "Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược": [
+        "c9309202202ec0f6|Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược|18|729be1648a946a6d",
+        "c9309202202ec0f6|Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược|19|175efd144290218c",
+        "c9309202202ec0f6|Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược|104|562f4f16e8f81e2b",
+        "c9309202202ec0f6|Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược|133|3ca55c7af56375c6",
+        "c9309202202ec0f6|Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược|151|2e936c9c5db53707",
+        "c9309202202ec0f6|Kinh_trị_phụ_nhân_tiểu_nhi_chư_chứng_tổng_lược|166|e3849848cffe141a"
+      ],
+      "Y_học_thuyết_nghi": [
+        "c9309202202ec0f6|Y_học_thuyết_nghi|7|ca5c8a9dbf63e2f7",
+        "c9309202202ec0f6|Y_học_thuyết_nghi|129|87169cd13b48d6f4",
+        "c9309202202ec0f6|Y_học_thuyết_nghi|143|b84ee1b705d7b3aa",
+        "c9309202202ec0f6|Y_học_thuyết_nghi|273|761e7fae295d46bc"
+      ]
+    }
+  }
 }
