@@ -13,7 +13,10 @@
   \IfFontExistsTF{Noto Serif CJK TC}{\newfontfamily\hanfont{Noto Serif CJK TC}}{%
     \newfontfamily\hanfont{Noto Serif CJK SC}}}
 \newcommand{\han}[1]{{\hanfont #1}}
-\usepackage{amsmath,graphicx,xcolor,booktabs,tabularx,array,enumitem}
+\usepackage{amsmath,graphicx,xcolor,booktabs,tabularx,array,enumitem,tocloft}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\setlength{\cftbeforesecskip}{0.55em}
+\setlength{\cftbeforesubsecskip}{0.2em}
 \usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
 \usepackage{fancyhdr}
 \setlength{\parindent}{0pt}
@@ -44,11 +47,9 @@
 \input{content/title}
 \clearpage
 \pagenumbering{roman}
-\setcounter{tocdepth}{1}
-\tableofcontents
-\begin{abstract}
-We combined three OCR engines to transcribe ten historical medical books and translate their Hán text into Vietnamese. The selected vote yielded text for 1,231 of 1,233 pages and a corpus character error rate of 12.2425\%. On all 161 graded pages of Đan Khê tâm pháp, the final corpus chrF++ scores were 46.22 from reference Hán and 46.12 from voted OCR, with zero detected Han leakage. The nine full-book translations contain all 1,962 segments, including 46 filled after model filtering.
-\end{abstract}
+\setcounter{tocdepth}{2}
+{\hypersetup{linkcolor=black}
+\tableofcontents}
 \clearpage
 \pagenumbering{arabic}
 \input{content/report}
